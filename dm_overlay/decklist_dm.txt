@@ -1,0 +1,124 @@
+DECK AKTIF USER: !tachi — 2nd Place Cloudy City Weekly #81 (2 Des 2026)
+=========================================================================
+Sumber: https://www.duellinksmeta.com/top-decks/community-tournaments/cloudy-city-weekly/81/dark-magician/!tachi/rALD-
+Skill : The Eye of the United Dragon
+
+MAIN DECK (23 Kartu)
+--------------------
+Monster (14):
+  2x Dark Magician
+  1x Dark Magician Girl
+  1x Magician's Rod
+  1x Magicians' Souls
+  2x Illusion of Chaos
+  3x Timaeus the United Dragon
+  3x Lava Golem
+  2x The Winged Dragon of Ra - Sphere Mode
+
+Spell (7):
+  2x Dark Magic Curtain (Dark Magical Curtain)
+  1x Soul Servant
+  1x Dark Magical Circle
+  1x The Gaze of Timaeus
+  1x Dark Magic Attack
+
+Trap (2):
+  1x Eternal Soul
+  1x Tyrant's Tirade
+
+EXTRA DECK (9 Kartu)
+--------------------
+  1x Dark Magician of Destruction
+  1x Red-Eyes Dark Dragoon
+  1x Dark Magician the Dragon Knight
+  1x Master of Chaos
+  1x The Dark Magicians
+  1x Super Starslayer TY-PHON - Sky Crisis
+  1x Orea, the Sylvan High Arbiter
+  1x S:P Little Knight
+  1x Reprodocus
+
+Catatan Cara Main Deck !tachi:
+- Tidak memakai I:P Masquerena / Photon Lord / Salvation / Combination.
+- Going First: Buat Dragoon seawal mungkin (anti-Nibiru) + Dragon Knight +
+  Eternal Soul + Circle. Jika draw Tyrant's Tirade, simpan 2 Effect Monster
+  sebagai tumbal di turn lawan untuk mengunci total efek monster hand & field!
+- Going Second: Pakai Lava Golem (tribute 2) / Sphere Mode (tribute 3) tanpa
+  khawatir kehilangan Normal Summon (Curtain, Souls, Timaeus, Skill tetap jalan),
+  lalu hancurkan Lava Golem pakai efek Dragoon untuk 3000 burn damage + OTK!
+
+=========================================================================
+DARK MAGICIAN — DUEL LINKS GUIDE (Coolsy101, Des 2026)
+========================================================
+Sumber Video: https://www.youtube.com/watch?v=DqxBMd0QQ_o
+Sumber DLM  : https://www.duellinksmeta.com/articles/guides/deck-types/dark-magician-guide-by-coolsy101/
+
+Dua Skill utama yang dibahas di video (masing-masing punya 5 combo):
+
+1) MASTER OF THE DARK & CHAOS (Yami Yugi / Yami Yugi Street)
+-------------------------------------------------------------
+- Pembatasan Summon: hanya bisa Normal/Special Summon dari hand/Deck/GY/banishment:
+  * Monster Level 8 LIGHT atau Level 8 EARTH
+  * Monster DARK Spellcaster
+  * Monster Extra Deck apa saja (kecuali dari GY/banishment)
+- Efek 1 (1x/Duel): Reveal 1 DARK Spellcaster di tangan, kembalikan 1 kartu ke Deck,
+  kirim 1 "Dark Magician Girl" dari tangan/Deck ke GY -> add 2 kartu dari Deck
+  ("Dark Magician" atau kartu yang menyebut "Dark Magician").
+- Efek 2 (1x/Duel, jika hanya lawan yang punya monster): tambah Ultimate Fusion ke
+  tangan, set Blue-Eyes Ultimate Dragon / dll. dari luar Deck.
+
+Varian Decklist di Video:
+- F2P 22 Kartu / 30 Kartu:
+  Dark Magician (2-3), Dark Magician Girl (1), Magician's Rod (3),
+  Magicians' Souls (2-3), Illusion of Chaos (1-2), Apprentice Illusion Magician (1-3),
+  Timaeus the United Dragon (1-2), Dark Magic Curtain (1-3), Soul Servant (1-2),
+  Magician's Salvation (1), Dark Magical Circle (1), The Gaze of Timaeus (1),
+  Secrets of Dark Magic (1), Dark Magic Expanded (0-2), Eternal Soul (1),
+  Magicians' Combination (1).
+- Upgraded + Sinful Spoils Engine:
+  + Diabellstar the Black Witch (3), WANTED: Seeker of Sinful Spoils (1),
+    Sinful Spoils of Subversion - Snake-Eye (1), Sinful Spoils of Doom - Rciela (1).
+- Upgraded + Shining Sarcophagus Engine:
+  + Dark Magician Girl the Magician's Apprentice (3),
+    Dark Magician the Magician of Black Magic (1), Shining Sarcophagus (2),
+    Magicians' Combination (1).
+
+2) THE EYE OF THE UNITED DRAGON (MOST RECOMMENDED)
+--------------------------------------------------
+- Efek 2: Kembalikan 1 kartu dari tangan ke Deck & play "Timaeus the United Dragon"
+  dari tangan/Deck/GY ke field (bisa search 2 kartu tergantung build).
+- Efek 3: Play/Set "Dark Magician Girl" dari luar Deck/Deck ke field & tambah
+  "The Eye of Timaeus" ke tangan.
+
+Varian Decklist di Video:
+- F2P 22 Kartu / 30 Kartu:
+  Dark Magician (2), Magician's Rod (2-3), Magicians' Souls (1-2),
+  Illusion of Chaos (1-2), Senju of the Thousand Hands (1),
+  Timaeus the United Dragon (1-3), Dark Magic Curtain (1-3),
+  Preparation of Rites (1-2), Soul Servant (1-2), Magician's Salvation (1),
+  Dark Magical Circle (1), The Gaze of Timaeus (1), Dark Magic Expanded (1),
+  Eternal Soul (1), Magicians' Combination (1).
+- Upgraded + Sinful Spoils (Evolzar / Dolkka KOG Nov 2026):
+  + WANTED (3), Diabellstar the Black Witch (1),
+    Original Sinful Spoils - Snake-Eye (1), Evoltile Megachirella (1),
+    Evolsaur Lios (2), Evo-Singularity (1).
+  Extra Deck: Red-Eyes Dark Dragoon, Dark Magician the Dragon Knight,
+  Master of Chaos, Dark Paladin, Evolzar Dolkka, Evolzar Lars,
+  Number 90: Galaxy-Eyes Photon Lord, I:P Masquerena, S:P Little Knight /
+  Underworld Goddess of the Closed World.
+- Upgraded + Shining Sarcophagus:
+  + Dark Magician Girl the Magician's Apprentice (2-3),
+    Dark Magician the Magician of Black Magic (1), Shining Sarcophagus (1),
+    Gandora-G the Dragon of Destruction (1).
+
+EXTRA DECK UMUM (9 Kartu)
+-------------------------
+- Red-Eyes Dark Dragoon
+- Dark Magician the Dragon Knight (khusus The Eye of the United Dragon)
+- Master of Chaos
+- Dark Paladin
+- The Dark Magicians
+- Number 90: Galaxy-Eyes Photon Lord
+- I:P Masquerena
+- S:P Little Knight / Knightmare Unicorn
+- Underworld Goddess of the Closed World (atau Chaos Angel / Evolzar Dolkka & Lars)

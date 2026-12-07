@@ -1,0 +1,84 @@
+DECK MIZAR — Meta Weekly #451 (1st Place, 30 Nov 2026)
+================================
+Deck Memento Mizar, juara 1 Meta Weekly #451 Duel Links Meta.
+Sumber: https://www.duellinksmeta.com/top-decks/meta-weekly/451/memento/mizar/0xxPf
+Main Deck dibaca langsung dari halaman itu; Extra Deck dari screenshot
+deck user + daftar DLM. Kalau ada kartu yang berubah di game, edit file
+ini lalu restart overlay.
+
+Skill: Precious Cards of the Dark — 1x per turn, maks 2x per Duel (Deck 6+ monster DARK; deck ini punya 7). Main Phase: taruh 1 kartu dari tangan ke bawah Deck ATAU kirim ke GY, lalu draw 2 (going second turn pertama: draw 3). Opsi "kirim ke GY" bisa buang 1 Memento ke GY; opsi "bawah Deck" bisa kembalikan kartu mati (mis. Combined Creation ke-draw kepagian).
+
+MAIN DECK (30)
+--------------
+Monster (15)
+  2x Mementotlan Angwitch
+  1x Kumongous, the Sticky String Kaiju
+  1x Santa Claws
+  2x Mementotlan Tatsunootoshigo
+  1x Mementoal Tecuhtlica - Combined Creation
+  2x Mementotlan Dark Blade
+  1x Mementotlan Shleepy
+  1x Mementotlan-Horned Dragon
+  1x Mementotlan Akihiron
+  1x Mementotlan Ghattic
+  1x Mementotlan Goblin
+  1x Mementotlan Mace
+
+Spell (11)
+  2x Forbidden Droplet
+  2x Cosmic Cyclone
+  3x Mementotlan Bone Party
+  3x Mementotlan Fusion
+  1x Mementomictlan
+
+Trap (4)
+  3x Chain Close
+  1x Mementotlan Cranium Burst
+
+EXTRA DECK (9)
+--------------
+Fusion (4)
+  3x Mementomictlan Tecuhtlica - Creation King
+  1x Mementotlan Twin Dragon
+
+Xyz (2)
+  1x Number 60: Dugares the Timeless
+  1x Lyrilusc - Ensemblue Robin
+
+Link (3)
+  1x S:P Little Knight
+  1x I:P Masquerena
+  1x Knightmare Phoenix
+
+Catatan
+-------
+- Combined Creation adalah monster EFEK Main Deck (EARTH Level 11,
+  Wyrm, ATK 5000/DEF 5000), BUKAN kartu Extra Deck. Dia di-Special
+  Summon dari tangan/GY dengan shuffle 5 monster "Memento" nama beda
+  dari GY ke Deck. Karena dia di Main Deck, dia BISA ke-draw di opening
+  hand — dan di situ dia soft garnet: mati di tangan sampai GY berisi
+  5 nama Memento berbeda. Jangan panik kalau dia muncul di tangan.
+- Horned Dragon adalah monster EFEK Main Deck (DARK Level 8, Dragon,
+  ATK 2850/DEF 2350), BUKAN kartu Extra Deck. Efek: kalau GY ada 3+
+  monster "Memento" nama beda, bisa di-SS dari tangan; kalau di-Normal
+  / di-SS, bisa Fusion Summon 1 Fusion "Memento" dari Extra Deck pakai
+  material tangan/field.
+- Angwitch 2x, Tatsunootoshigo 2x (turun dari 3x), Shleepy 1x.
+  Starter tetap Angwitch / Dark Blade; extender Tatsunootoshigo
+  tetap jalan, tapi kiriman GY-nya lebih hemat.
+- Goblin & Mace masing-masing 1x — line Ensemblue Robin (Goblin +
+  Mace) adalah 1-of, jangan andalkan selalu ada. Line baru Dugares →
+  Robin (lihat combo #8) adalah cara kedua membuat Robin dari 2 Dark
+  Blade lewat Dugares.
+- Kumongous (1x) + Santa Claws (1x): Kaiju going-second. Berikan ke
+  monster lawan yang paling mengganggu, lalu mainkan engine seperti
+  biasa. Santa Claws memberi lawan draw 1 kartu — pakai saat
+  keuntungannya lebih besar dari draw itu.
+- Cosmic Cyclone 2x: banish Spell/Trap lawan (bayar 1000 LP).
+  Chain Close 3x: trap disruption going-second — hancurkan 1 kartu
+  lawan saat mereka mengaktifkan efek (lihat combo giliran lawan).
+- Bone Party 3x, Fusion 3x, Droplet 2x: engine dan board breaker.
+  Cranium Burst 1x + Chain Close 3x adalah paket trap — set kalau ada.
+- Deck ini TIDAK punya lagi: Droll & Lock Bird, Lightning Storm,
+  Underworld Goddess. Template gambar kartu-kartu itu masih ada di
+  card_templates/ (tidak berbahaya), tapi jangan dicari di decklist.

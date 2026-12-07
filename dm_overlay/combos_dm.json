@@ -1,0 +1,2327 @@
+{
+ "combos": [
+  {
+   "id": "tachi-g1-rod-curtain",
+   "nama": "!tachi Going 1st: Rod / Curtain — Dragoon + Dragon Knight + Eternal Soul",
+   "skill": "!tachi (Cloudy City #81)",
+   "tag": "!tachi (Cloudy City #81)",
+   "difficulty": "Menengah",
+   "starter": [
+    "Magician's Rod"
+   ],
+   "butuh": [
+    "Magician's Rod"
+   ],
+   "skor_endboard": 9,
+   "end_board": "Red-Eyes Dark Dragoon + Master of Chaos + Dark Magician the Dragon Knight + Dark Magical Circle + Eternal Soul (atau S:P Little Knight).",
+   "notes": "Line utama Going First deck !tachi (tanpa I:P & Photon Lord). Dragoon dibuat seawal mungkin agar kebal Nibiru; Dragon Knight melindungi Eternal Soul & Circle dari target/destroy.",
+   "steps": [
+    {
+     "judul": "1. NS Magician's Rod -> search Dark Magic Curtain (JANGAN pakai Skill dulu!)",
+     "penjelasan": "Mulai dengan Normal Summon Magician's Rod dan aktifkan efeknya untuk mencari Dark Magic Curtain. JANGAN pakai Skill Efek 2 dulu! Simpan Skill Efek 2 sebagai cadangan kalau Rod kena Effect Veiler / Imperm.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "2. Aktifkan Dark Magic Curtain -> SS Dark Magician + add Soul Servant",
+     "penjelasan": "Setelah Rod berhasil search, aktifkan Dark Magic Curtain (bayar setengah LP) untuk Special Summon Dark Magician dari Deck, lalu add Soul Servant ke tangan.",
+     "kartu": [
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "3. ▶ AKTIFKAN SKILL (Efek 3): Set DMG + add The Eye of Timaeus",
+     "penjelasan": "TEPAT SETELAH Dark Magician di-SS oleh Curtain, tekan Skill The Eye of the United Dragon (Efek ke-3)! Efek Skill langsung men-Set Dark Magician Girl ke field dan menambah The Eye of Timaeus ke tangan.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "skill"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "4. Aktifkan The Eye of Timaeus -> Fusion Red-Eyes Dark Dragoon (Anti-Nibiru!)",
+     "penjelasan": "Sebelum melakukan summon ke-5, langsung aktifkan The Eye of Timaeus (dari Skill tadi) menargetkan Dark Magician di field untuk Fusion Summon Red-Eyes Dark Dragoon. Mulai dari sini combo kamu kebal Nibiru & hand trap!",
+     "kartu": [
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "5. Flip DMG -> Soul Servant stack Timaeus -> Banish Soul Servant draw 2",
+     "penjelasan": "Flip Summon Dark Magician Girl ke posisi face-up. Aktifkan Soul Servant untuk menaruh Timaeus the United Dragon di atas Deck, lalu banish Soul Servant dari GY untuk draw 2 kartu.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "6. Banish DMG -> SS Dark Magician of Destruction (DMOD) -> search Eternal Soul",
+     "penjelasan": "Banish Dark Magician Girl di field untuk Special Summon Dark Magician of Destruction (untuk mengosongkan slot monster!), lalu search Eternal Soul dari Deck.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "7. ▶ AKTIFKAN SKILL (Efek 2): Kembalikan 1 kartu -> Play Timaeus + add 2 kartu",
+     "penjelasan": "SETELAH slot monster kosong (DMG sudah di-banish), baru tekan Skill Efek ke-2! Kembalikan 1 kartu tak terpakai ke Deck, play Timaeus the United Dragon ke field, lalu ambil The Gaze of Timaeus + Dark Magical Circle (atau cek banner hijau Skill di atas sesuai isi tanganmu!).",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "skill"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "8. Timaeus Fusion Dragon Knight -> Link S:P Little Knight (Dragon Knight + Rod)",
+     "penjelasan": "Pakai efek Timaeus the United Dragon untuk Fusion Summon Dark Magician the Dragon Knight (DMOD + Timaeus). Lalu Link Summon S:P Little Knight memakai Dragon Knight + Magician's Rod.",
+     "kartu": [
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "9. Gaze (DMOD) -> Master of Chaos -> revive Dragon Knight; Circle & Set Eternal Soul",
+     "penjelasan": "Aktifkan The Gaze of Timaeus target DMOD di GY untuk Fusion Master of Chaos, lalu revive Dragon Knight dari GY (lindungi backrow!). Aktifkan Circle dan Set Eternal Soul (+ Tyrant's Tirade jika ada).",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "tachi-g1-timaeus-draw",
+   "nama": "!tachi Going 1st: Timaeus + Curtain — Dragoon + The Dark Magicians (Draw Engine)",
+   "skill": "!tachi (Cloudy City #81)",
+   "tag": "!tachi (Cloudy City #81)",
+   "difficulty": "Menengah",
+   "starter": [
+    "Timaeus the United Dragon",
+    "Dark Magic Curtain"
+   ],
+   "butuh": [
+    "Timaeus the United Dragon",
+    "Dark Magic Curtain"
+   ],
+   "skor_endboard": 8,
+   "end_board": "Red-Eyes Dark Dragoon + The Dark Magicians + Dark Magician the Dragon Knight + Dark Magical Circle + Eternal Soul.",
+   "notes": "Line !tachi untuk menggali Deck mencari Tyrant's Tirade / Lava Golem / Sphere Mode lewat Soul Servant (draw 2) + The Dark Magicians (draw 1).",
+   "steps": [
+    {
+     "judul": "1. Aktifkan Dark Magic Curtain -> SS Dark Magician + add Soul Servant",
+     "penjelasan": "Mulai dengan Dark Magic Curtain (tanpa Normal Summon) untuk SS Dark Magician dari Deck dan add Soul Servant ke tangan.",
+     "kartu": [
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "2. ▶ AKTIFKAN SKILL (Efek 3): Set DMG + add The Eye of Timaeus",
+     "penjelasan": "TEPAT SETELAH Dark Magician di-SS oleh Curtain, tekan Skill Efek ke-3 untuk Set Dark Magician Girl ke field dan add The Eye of Timaeus.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "skill"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "3. ▶ AKTIFKAN SKILL (Efek 2): Play Timaeus -> add Rod + Dark Magical Circle",
+     "penjelasan": "Langsung lanjutkan dengan Skill Efek ke-2: kembalikan 1 kartu ke Deck, play Timaeus the United Dragon ke field, dan add Magician's Rod + Dark Magical Circle (atau sesuaikan dengan banner hijau Skill di atas).",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "skill"
+      },
+      {
+       "nama": "Magician's Rod",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "4. Timaeus Fusion Red-Eyes Dark Dragoon (Anti-Nibiru!)",
+     "penjelasan": "Gunakan efek Timaeus the United Dragon untuk Fusion Red-Eyes Dark Dragoon memakai Timaeus + Dark Magician.",
+     "kartu": [
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "5. NS Rod -> search Gaze of Timaeus; Flip DMG; Circle + Soul Servant draw 2",
+     "penjelasan": "Normal Summon Rod search The Gaze of Timaeus. Flip Summon Dark Magician Girl. Aktifkan Circle lalu chain Soul Servant (stack Magicians' Souls) dan banish Soul Servant untuk draw 2.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "draw"
+      }
+     ]
+    },
+    {
+     "judul": "6. Banish DMG -> SS DMOD -> search Eternal Soul",
+     "penjelasan": "Banish Dark Magician Girl untuk Special Summon Dark Magician of Destruction dan search Eternal Soul.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "7. Gaze (DMOD) -> The Dark Magicians; Eye of Timaeus -> Dragon Knight (+ Draw 1!)",
+     "penjelasan": "Aktifkan Gaze of Timaeus target DMOD di GY untuk Fusion The Dark Magicians. Lalu aktifkan The Eye of Timaeus pada DMOD/Souls untuk Fusion Dark Magician the Dragon Knight -> trigger The Dark Magicians draw 1! Set Eternal Soul.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "The Dark Magicians",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "tachi-g1-tirade-lock",
+   "nama": "!tachi Going 1st: Setup Tyrant's Tirade Lock (Floodgate Wincon)",
+   "skill": "!tachi (Cloudy City #81)",
+   "tag": "!tachi (Cloudy City #81)",
+   "difficulty": "Mahir",
+   "starter": [
+    "Tyrant's Tirade",
+    "Dark Magic Curtain"
+   ],
+   "butuh": [
+    "Tyrant's Tirade",
+    "Dark Magic Curtain"
+   ],
+   "skor_endboard": 10,
+   "end_board": "Dark Magician the Dragon Knight + Tyrant's Tirade (aktif) + Eternal Soul + Dark Magical Circle.",
+   "notes": "Wincon khas !tachi! Tyrant's Tirade men-tribute 2 Effect Monster untuk mengunci TOTAL aktivasi efek monster di hand & field kedua pemain. Eternal Soul + Dragon Knight + Circle tetap jalan karena itu Trap/Spell!",
+   "steps": [
+    {
+     "judul": "2. ▶ AKTIFKAN SKILL (Efek 3): Set DMG + add The Eye of Timaeus",
+     "penjelasan": "SETELAH Dark Magician di-SS oleh Curtain, tekan Skill Efek ke-3 untuk Set Dark Magician Girl dan mengambil The Eye of Timaeus.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "skill"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Eye of Timaeus (DM) -> Dragon Knight; Flip DMG; Soul Servant stack & draw",
+     "penjelasan": "Aktifkan The Eye of Timaeus target DM untuk Fusion Dark Magician the Dragon Knight (melindungi Tirade & Eternal Soul!). Flip DMG, aktifkan Soul Servant untuk draw tambahan.",
+     "kartu": [
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "draw"
+      }
+     ]
+    },
+    {
+     "judul": "Siapkan 2 Effect Monster tumbal (mis. DMG + Rod / Souls / DMOD)",
+     "penjelasan": "Pastikan ada 2 Effect Monster selain Dragon Knight di field (mis. Normal Summon Rod search Circle/Eternal Soul, atau SS Souls, atau banish DM -> DMOD search Eternal Soul).",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Aktifkan Circle; Set Eternal Soul & Tyrant's Tirade",
+     "penjelasan": "Aktifkan Dark Magical Circle, lalu Set Eternal Soul dan Tyrant's Tirade. Selesaikan semua efek monster kamu (DMOD/Rod/Dragoon) sebelum masuk turn lawan.",
+     "kartu": [
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Tyrant's Tirade",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "Turn Lawan (Toggle ON): aktifkan Tyrant's Tirade tribute 2 Effect Monster!",
+     "penjelasan": "Di awal Main Phase lawan, aktifkan Tyrant's Tirade dengan men-tribute 2 Effect Monster (mis. Rod + DMOD/DMG). Efek monster di hand & field lawan terkunci total; gunakan Eternal Soul + Circle untuk banish kartu lawan tiap turn!",
+     "kartu": [
+      {
+       "nama": "Tyrant's Tirade",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "banish"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "tachi-g2-lava-sphere-otk",
+   "nama": "!tachi Going 2nd: Lava Golem / Sphere Mode -> Dragoon 3000 Burn OTK!",
+   "skill": "!tachi (Cloudy City #81)",
+   "tag": "!tachi (Cloudy City #81)",
+   "difficulty": "Pemula",
+   "starter": [
+    "Lava Golem",
+    "Dark Magic Curtain"
+   ],
+   "butuh": [
+    "Lava Golem",
+    "Dark Magic Curtain"
+   ],
+   "skor_endboard": 10,
+   "end_board": "OTK 4000+ Damage! (3000 Burn dari Dragoon pop Lava Golem + serangan langsung Dragoon / Master of Chaos).",
+   "notes": "Keunggulan utama deck !tachi saat Going Second: Lava Golem/Sphere Mode memakan Normal Summon, tapi Curtain + Souls + Timaeus + Skill sama sekali TIDAK butuh Normal Summon!",
+   "steps": [
+    {
+     "judul": "1. Tribute 2 monster lawan -> SS Lava Golem (atau 3 monster -> Sphere Mode)",
+     "penjelasan": "Di awal Main Phase, korbankan 2 monster boss/negate lawan untuk Special Summon Lava Golem ke field lawan (atau 3 monster untuk Normal Summon Sphere Mode). Tidak bisa di-negate! Setelah ini Normal Summon memang habis, tapi combo DM tetap jalan penuh.",
+     "kartu": [
+      {
+       "nama": "Lava Golem",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Winged Dragon of Ra - Sphere Mode",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "2. Aktifkan Dark Magic Curtain -> SS Dark Magician + add Dark Magic Attack",
+     "penjelasan": "Aktifkan Dark Magic Curtain (tidak butuh Normal Summon!) untuk SS Dark Magician dari Deck dan add Dark Magic Attack (jika lawan punya backrow) atau Soul Servant.",
+     "kartu": [
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magic Attack",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "3. ▶ AKTIFKAN SKILL (Efek 3 & Efek 2): Set DMG + Eye of Timaeus -> Play Timaeus",
+     "penjelasan": "SETELAH Dark Magician di field (kalau lawan punya backrow, sapu dulu pakai Dark Magic Attack): aktifkan Skill Efek 3 (Set DMG + add The Eye of Timaeus), lalu aktifkan Skill Efek 2 (kembalikan 1 kartu tak terpakai -> play Timaeus the United Dragon + add 2 kartu sesuai banner Skill di atas).",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "skill"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "skill"
+      }
+     ]
+    },
+    {
+     "judul": "4. Fusion Red-Eyes Dark Dragoon (DM + Timaeus) -> Pop Lava Golem = 3000 Burn!",
+     "penjelasan": "Fusion Summon Red-Eyes Dark Dragoon memakai Dark Magician asli + Timaeus the United Dragon (wajib DM asli agar efek pop+burn aktif!). Aktifkan efek Dragoon menghancurkan Lava Golem -> 3000 damage burn langsung! Lanjutkan serangan lethal.",
+     "kartu": [
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Lava Golem",
+       "aksi": "hancurkan"
+      }
+     ]
+    },
+    {
+     "judul": "5. Jika butuh damage tambahan: Gaze of Timaeus -> Master of Chaos + serangan OTK",
+     "penjelasan": "Jika LP lawan masih tersisa, banish DMG -> DMOD atau pakai The Gaze of Timaeus untuk memanggil Master of Chaos (revive DM/Timaeus) dan akhiri duel di Battle Phase!",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      }
+     ]
+    }
+   ],
+   "turn": "second"
+  },
+  {
+   "id": "tachi-g2-typhon-orea",
+   "nama": "!tachi Going 2nd: Dark Magic Attack + S:P / TY-PHON / Orea Fallback",
+   "skill": "!tachi (Cloudy City #81)",
+   "tag": "!tachi (Cloudy City #81)",
+   "difficulty": "Menengah",
+   "starter": [
+    "Illusion of Chaos",
+    "Dark Magic Attack"
+   ],
+   "butuh": [
+    "Illusion of Chaos"
+   ],
+   "skor_endboard": 7,
+   "end_board": "Board lawan bersih (Dark Magic Attack + S:P Little Knight / Super Starslayer TY-PHON / Orea) + kontrol Dragoon.",
+   "notes": "Line fleksibel saat Going Second melawan deck berat backrow atau monster boss 3000+ ATK jika tidak draw Lava Golem/Sphere Mode.",
+   "steps": [
+    {
+     "judul": "Illusion of Chaos -> search Magicians' Souls / Timaeus",
+     "penjelasan": "Aktifkan Illusion of Chaos di tangan untuk search Magicians' Souls (jika butuh DM cepat) atau Timaeus the United Dragon, lalu kembalikan Illusion of Chaos ke top Deck.",
+     "kartu": [
+      {
+       "nama": "Illusion of Chaos",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Souls kirim DM -> SS DM; aktifkan Dark Magic Attack sapu backrow!",
+     "penjelasan": "Gunakan Magicians' Souls kirim DM ke GY dan SS DM ke field (atau Curtain SS DM). Aktifkan Dark Magic Attack untuk menghancurkan semua Spell/Trap lawan.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Dark Magic Attack",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "3. ▶ AKTIFKAN SKILL (Efek 3): Set DMG + Eye of Timaeus -> Fusion Dragoon",
+     "penjelasan": "SETELAH Dark Magician di field (dan backrow disapu pakai Dark Magic Attack), tekan Skill Efek ke-3 untuk Set Dark Magician Girl + add The Eye of Timaeus, lalu Fusion Red-Eyes Dark Dragoon untuk menghancurkan monster lawan + burn damage.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "skill"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Link Reprodocus -> S:P Little Knight (banish 1) atau Xyz Orea (Rank 7)",
+     "penjelasan": "Jika perlu menyingkirkan kartu bandel, Link 2 (Reprodocus atau langsung S:P Little Knight) untuk banish 1 kartu. Jika punya 2 monster Level 7 (DM + Dragon Knight/DMOD), Xyz Orea, the Sylvan High Arbiter.",
+     "kartu": [
+      {
+       "nama": "Reprodocus",
+       "aksi": "summon"
+      },
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Orea, the Sylvan High Arbiter",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Fallback Darurat: Super Starslayer TY-PHON - Sky Crisis",
+     "penjelasan": "Jika combo terganggu dan lawan sudah Special Summon 2+ monster dari Extra Deck turn ini/lalu, overlay 1 monster menjadi TY-PHON untuk bounce 1 monster lawan dan mengunci efek monster 3000+ ATK.",
+     "kartu": [
+      {
+       "nama": "Super Starslayer TY-PHON - Sky Crisis",
+       "aksi": "summon"
+      }
+     ]
+    }
+   ],
+   "turn": "second"
+  },
+  {
+   "id": "motdc-f2p-photon-lord",
+   "nama": "MotDC: F2P 22 Kartu — Dragoon + Photon Lord + I:P",
+   "skill": "Master of the Dark & Chaos",
+   "tag": "Master of the Dark & Chaos",
+   "difficulty": "Menengah",
+   "starter": [
+    "Dark Magician Girl",
+    "Magician's Rod"
+   ],
+   "butuh": [
+    "Dark Magician Girl",
+    "Magician's Rod"
+   ],
+   "skor_endboard": 7,
+   "end_board": "Red-Eyes Dark Dragoon + Number 90: Galaxy-Eyes Photon Lord + I:P Masquerena + Eternal Soul + Magicians' Combination + Dark Magical Circle.",
+   "notes": "Combo #1 video Coolsy101 (0:38:54). Bisa pakai deck F2P 22 kartu. Jika tidak buka DMG, bisa pakai DARK Spellcaster apa saja di tangan untuk memicu Skill Master of the Dark & Chaos.",
+   "steps": [
+    {
+     "judul": "Skill: Reveal DARK Spellcaster, kirim DMG ke GY -> add Salvation + Curtain",
+     "penjelasan": "Aktifkan Skill Master of the Dark & Chaos: reveal Dark Magician Girl (atau DARK Spellcaster lain), kembalikan 1 kartu ke Deck, kirim 1 Dark Magician Girl ke GY, lalu add Magician's Salvation dan Dark Magic Curtain.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Salvation set Eternal Soul; Curtain SS Dark Magician + add Soul Servant",
+     "penjelasan": "Aktifkan Magician's Salvation untuk Set Eternal Soul. Lalu aktifkan Dark Magic Curtain untuk Special Summon Dark Magician dari Deck dan add Soul Servant ke tangan.",
+     "kartu": [
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Salvation revive DMG; Soul Servant stack Timaeus lalu draw 2",
+     "penjelasan": "Salvation target Dark Magician untuk SS Dark Magician Girl dari GY. Aktifkan Soul Servant taruh Timaeus the United Dragon di top Deck, lalu banish Soul Servant dari GY untuk draw 2.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Normal Summon Rod -> search The Gaze of Timaeus",
+     "penjelasan": "Normal Summon Magician's Rod, aktifkan efeknya untuk mencari The Gaze of Timaeus dari Deck.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Banish DM -> SS Dark Magician of Destruction (DMOD)",
+     "penjelasan": "Banish Dark Magician di field untuk Special Summon Dark Magician of Destruction dari Extra Deck/tangan. Efek DMOD mencari Magicians' Souls (atau kartu DM lain jika sudah punya).",
+     "kartu": [
+      {
+       "nama": "Dark Magician",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Timaeus kirim Rod -> Fusion Red-Eyes Dark Dragoon",
+     "penjelasan": "Special Summon Timaeus the United Dragon dengan mengirim Magician's Rod ke GY, lalu pakai efek Timaeus untuk Fusion Summon Red-Eyes Dark Dragoon (DMOD + Timaeus).",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magician's Rod",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "SS Magicians' Souls (kirim DM), kirim Salvation draw 1 -> Link I:P Masquerena",
+     "penjelasan": "Magicians' Souls kirim Dark Magician dari Deck ke GY untuk SS diri sendiri, lalu kirim Salvation ke GY untuk draw 1. Link Summon I:P Masquerena memakai Souls + Dark Magician Girl.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze of Timaeus (target DMOD) -> Master of Chaos -> Photon Lord + Set Combination",
+     "penjelasan": "Aktifkan The Gaze of Timaeus target DMOD di GY (JANGAN DM) untuk Fusion Master of Chaos. Master of Chaos revive Timaeus, overlay jadi Number 90: Galaxy-Eyes Photon Lord. Set Magicians' Combination dan akhiri turn.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Number 90: Galaxy-Eyes Photon Lord",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "motdc-f2p-no-timaeus",
+   "nama": "MotDC: Tanpa Timaeus — Dragoon + Illusion of Chaos + I:P",
+   "skill": "Master of the Dark & Chaos",
+   "tag": "Master of the Dark & Chaos",
+   "difficulty": "Menengah",
+   "starter": [
+    "Dark Magician",
+    "Magician's Rod",
+    "Magicians' Souls"
+   ],
+   "butuh": [
+    "Dark Magician",
+    "Magician's Rod",
+    "Magicians' Souls"
+   ],
+   "skor_endboard": 6,
+   "end_board": "Red-Eyes Dark Dragoon + Illusion of Chaos + I:P Masquerena + Eternal Soul + Magicians' Combination.",
+   "notes": "Combo #2 video Coolsy101 (0:43:54). Solusi jika belum punya Timaeus the United Dragon. Catatan: Dragoon dari Gaze of Timaeus akan ter-banish di End Phase turn lawan — pakai I:P + Dragoon untuk Link Knightmare Unicorn di Main Phase lawan.",
+   "steps": [
+    {
+     "judul": "Skill: Reveal DM, kembalikan 1 kartu, kirim DMG -> add Salvation + Curtain",
+     "penjelasan": "Aktifkan Skill Master of the Dark & Chaos: reveal Dark Magician, kembalikan kartu tak terpakai ke Deck, kirim Dark Magician Girl ke GY, lalu add Magician's Salvation dan Dark Magic Curtain.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Salvation set Eternal Soul; Curtain SS DM + add Soul Servant; Salvation revive DMG",
+     "penjelasan": "Aktifkan Salvation set Eternal Soul. Aktifkan Curtain SS Dark Magician + add Soul Servant. Lalu Salvation target DM untuk revive Dark Magician Girl dari GY.",
+     "kartu": [
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "NS Rod -> search Circle; Circle + Soul Servant stack Gaze & Secrets -> draw 2",
+     "penjelasan": "Normal Summon Rod search Dark Magical Circle. Aktifkan Circle lalu chain Soul Servant untuk menaruh The Gaze of Timaeus dan Secrets of Dark Magic di top Deck, lalu banish Soul Servant untuk draw 2.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Secrets of Dark Magic",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Banish DM -> SS DMOD -> search Illusion of Chaos",
+     "penjelasan": "Banish Dark Magician di field untuk Special Summon Dark Magician of Destruction, lalu search Illusion of Chaos dari Deck.",
+     "kartu": [
+      {
+       "nama": "Dark Magician",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Illusion of Chaos",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Link I:P Masquerena (DMOD + Rod); SS Souls (kirim DM) + draw 1",
+     "penjelasan": "Link Summon I:P Masquerena memakai DMOD + Rod. Lalu SS Magicians' Souls dengan mengirim DM dari Deck ke GY, dan kirim Salvation ke GY untuk draw 1.",
+     "kartu": [
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze of Timaeus -> Dragoon; Secrets of Dark Magic -> Ritual Illusion of Chaos",
+     "penjelasan": "Aktifkan Gaze of Timaeus target DMOD di GY untuk Fusion Red-Eyes Dark Dragoon. Lalu aktifkan Secrets of Dark Magic, tribute DMG + Souls untuk Ritual Summon Illusion of Chaos (monster negate). Set Magicians' Combination.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Secrets of Dark Magic",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Illusion of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "motdc-f2p-dragoon-paladin",
+   "nama": "MotDC: Dragoon + Dark Paladin + I:P Masquerena",
+   "skill": "Master of the Dark & Chaos",
+   "tag": "Master of the Dark & Chaos",
+   "difficulty": "Menengah",
+   "starter": [
+    "Dark Magician",
+    "Magician's Salvation"
+   ],
+   "butuh": [
+    "Dark Magician",
+    "Magician's Salvation"
+   ],
+   "skor_endboard": 7,
+   "end_board": "Red-Eyes Dark Dragoon + Dark Paladin + I:P Masquerena + Eternal Soul + Magicians' Combination.",
+   "notes": "Combo #3 video Coolsy101 (0:49:02). Menghasilkan Dragoon (omni-negate) + Dark Paladin (Spell negate berulang). Di turn lawan, gunakan I:P + Dark Paladin + DMG (dari Combination) + 1 monster lawan untuk Link Underworld Goddess sebelum Paladin ter-banish di End Phase.",
+   "steps": [
+    {
+     "judul": "Skill: Reveal DM, kirim DMG -> add Curtain + Rod",
+     "penjelasan": "Aktifkan Skill Master of the Dark & Chaos: reveal Dark Magician, kembalikan kartu berlebih ke Deck, kirim Dark Magician Girl ke GY, lalu add Dark Magic Curtain dan Magician's Rod.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Magician's Rod",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Salvation set Eternal Soul; Curtain SS DM + add Soul Servant; Salvation revive DMG",
+     "penjelasan": "Aktifkan Magician's Salvation set Eternal Soul. Aktifkan Curtain SS Dark Magician dan add Soul Servant. Lalu Salvation revive Dark Magician Girl dari GY.",
+     "kartu": [
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "NS Rod -> search Circle; Soul Servant stack Gaze -> Circle -> draw 2",
+     "penjelasan": "Normal Summon Rod search Dark Magical Circle. Aktifkan Soul Servant stack The Gaze of Timaeus di top Deck, aktifkan Circle, lalu banish Soul Servant untuk draw 2.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Banish DM -> SS DMOD -> search Timaeus; Fusion Dragoon",
+     "penjelasan": "Banish Dark Magician untuk SS DMOD dan search Timaeus the United Dragon. SS Timaeus (kirim Rod ke GY), lalu Fusion Summon Red-Eyes Dark Dragoon (DMOD + Timaeus).",
+     "kartu": [
+      {
+       "nama": "Dark Magician",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "SS Souls (kirim DM), kirim Salvation draw 1 -> Link I:P Masquerena",
+     "penjelasan": "SS Magicians' Souls dengan mengirim DM dari Deck ke GY, kirim Salvation ke GY untuk draw 1, lalu Link Summon I:P Masquerena memakai Souls + DMG.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze of Timaeus (target DM) -> Fusion Dark Paladin + Set Combination",
+     "penjelasan": "Aktifkan The Gaze of Timaeus target Dark Magician di GY untuk Fusion Summon Dark Paladin (Spell negate). Set Magicians' Combination.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Paladin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "motdc-sinful-spoils",
+   "nama": "MotDC + Sinful Spoils: Dragoon + Photon Lord + I:P + Rciela",
+   "skill": "Master of the Dark & Chaos",
+   "tag": "Master of the Dark & Chaos",
+   "difficulty": "Mahir",
+   "starter": [
+    "WANTED: Seeker of Sinful Spoils",
+    "The Gaze of Timaeus",
+    "Magician's Rod"
+   ],
+   "butuh": [
+    "WANTED: Seeker of Sinful Spoils",
+    "The Gaze of Timaeus",
+    "Magician's Rod"
+   ],
+   "skor_endboard": 8,
+   "end_board": "Red-Eyes Dark Dragoon (burn live) + Number 90: Galaxy-Eyes Photon Lord + I:P Masquerena + Rciela, Sinful Spoils of Doom + Eternal Soul + Dark Magical Circle.",
+   "notes": "Combo #4 video Coolsy101 (0:53:44). PENTING: Jangan aktifkan Dark Magical Circle di tengah combo (karena backrow penuh setelah set Eternal Soul & Rciela), simpan Circle untuk langkah terakhir!",
+   "steps": [
+    {
+     "judul": "WANTED -> search Diabellstar; Skill kirim DMG -> add Salvation + Curtain",
+     "penjelasan": "Aktifkan WANTED: Seeker of Sinful Spoils untuk search Diabellstar the Black Witch. Aktifkan Skill: reveal Diabellstar, kembalikan DM ke Deck, kirim DMG ke GY -> add Salvation + Curtain.",
+     "kartu": [
+      {
+       "nama": "WANTED: Seeker of Sinful Spoils",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Salvation set Eternal Soul; Curtain SS DM + add Soul Servant; Salvation revive DMG",
+     "penjelasan": "Aktifkan Salvation set Eternal Soul. Aktifkan Curtain SS Dark Magician + add Soul Servant. Salvation revive Dark Magician Girl.",
+     "kartu": [
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "SS Diabellstar (kirim DMG) -> Set Rciela, Sinful Spoils of Doom",
+     "penjelasan": "Special Summon Diabellstar the Black Witch dengan mengirim DMG dari field ke GY, lalu Set Rciela, Sinful Spoils of Doom dari Deck.",
+     "kartu": [
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Sinful Spoils of Doom - Rciela",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "Banish Diabellstar -> SS DMOD -> search Timaeus; NS Rod -> search Circle",
+     "penjelasan": "Banish Diabellstar untuk SS DMOD dan search Timaeus the United Dragon. Normal Summon Rod search Dark Magical Circle (JANGAN aktifkan Circle dulu!).",
+     "kartu": [
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Soul Servant stack Souls & draw 2; Timaeus kirim Rod -> Fusion Dragoon (pakai DM)",
+     "penjelasan": "Soul Servant taruh Magicians' Souls di top Deck lalu banish untuk draw 2. SS Timaeus (kirim Rod), Fusion Summon Red-Eyes Dark Dragoon memakai DM asli + Timaeus (agar efek burn Dragoon aktif!).",
+     "kartu": [
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "SS Souls (kirim DM), kirim Salvation draw 1 -> Link I:P Masquerena",
+     "penjelasan": "SS Magicians' Souls (kirim DM dari Deck ke GY), kirim Salvation untuk draw 1, lalu Link I:P Masquerena memakai DMOD + Souls.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "summon"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze of Timaeus (DMOD) -> Master of Chaos -> Photon Lord -> aktifkan Circle",
+     "penjelasan": "Gaze of Timaeus target DMOD di GY untuk Fusion Master of Chaos, revive Timaeus, lalu Xyz Number 90: Galaxy-Eyes Photon Lord. Terakhir baru aktifkan Dark Magical Circle.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Number 90: Galaxy-Eyes Photon Lord",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "motdc-shining-sarc",
+   "nama": "MotDC + Shining Sarc: Dragoon + Photon Lord + I:P + Shining Sarc DM",
+   "skill": "Master of the Dark & Chaos",
+   "tag": "Master of the Dark & Chaos",
+   "difficulty": "Mahir",
+   "starter": [
+    "Dark Magician Girl the Magician's Apprentice",
+    "Dark Magician",
+    "Dark Magic Curtain"
+   ],
+   "butuh": [
+    "Dark Magician Girl the Magician's Apprentice",
+    "Dark Magician",
+    "Dark Magic Curtain"
+   ],
+   "skor_endboard": 8,
+   "end_board": "Red-Eyes Dark Dragoon + Number 90: Galaxy-Eyes Photon Lord + I:P Masquerena + Dark Magician the Magician of Black Magic + Shining Sarcophagus + Eternal Soul.",
+   "notes": "Combo #5 video Coolsy101 (0:59:43). List pribadi Coolsy101 Okt 2026. Sinergi Shining Sarc DMG (buang DM) + Chain Salvation revive DM sangat efisien; Shining Sarcophagus juga punya efek kirim monster lawan yang di-SS dari GY.",
+   "steps": [
+    {
+     "judul": "Skill: Reveal Shining Sarc DMG, kirim DMG -> add Salvation + Rod",
+     "penjelasan": "Aktifkan Skill Master of the Dark & Chaos: reveal Dark Magician Girl the Magician's Apprentice, kembalikan kartu lain, kirim DMG ke GY, add Magician's Salvation dan Magician's Rod.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl the Magician's Apprentice",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Magician's Rod",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Salvation set Eternal Soul; SS Shining Sarc DMG (buang DM) -> CL1 DMG, CL2 Salvation",
+     "penjelasan": "Aktifkan Salvation set Eternal Soul. SS Shining Sarc DMG dengan membuang Dark Magician. Trigger CL1 Shining Sarc DMG (add Shining Sarcophagus), CL2 Salvation (SS Dark Magician dari GY).",
+     "kartu": [
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Dark Magician Girl the Magician's Apprentice",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Shining Sarcophagus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Banish Shining Sarc DMG -> SS DMOD -> search Timaeus",
+     "penjelasan": "Banish Shining Sarc DMG di field untuk Special Summon Dark Magician of Destruction, lalu search Timaeus the United Dragon.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl the Magician's Apprentice",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "NS Rod -> search Gaze of Timaeus; Curtain SS DM #2 + add Soul Servant",
+     "penjelasan": "Normal Summon Rod search The Gaze of Timaeus. Aktifkan Dark Magic Curtain untuk SS Dark Magician ke-2 dari Deck dan add Soul Servant.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Timaeus kirim DM -> Fusion Dragoon; Link I:P Masquerena (DMOD + Rod)",
+     "penjelasan": "SS Timaeus (kirim 1 DM ke GY), Fusion Red-Eyes Dark Dragoon memakai DM + Timaeus. Lalu Link Summon I:P Masquerena memakai DMOD + Rod.",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze of Timaeus (DMOD) -> Master of Chaos -> Photon Lord",
+     "penjelasan": "Aktifkan The Gaze of Timaeus target DMOD di GY untuk Fusion Master of Chaos, revive Timaeus, lalu Xyz Number 90: Galaxy-Eyes Photon Lord.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Number 90: Galaxy-Eyes Photon Lord",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Shining Sarcophagus -> search & SS Shining Sarc DM; Soul Servant draw 2",
+     "penjelasan": "Aktifkan Shining Sarcophagus search Dark Magician the Magician of Black Magic. Aktifkan Soul Servant stack Circle lalu banish draw 2. Special Summon Shining Sarc DM sebagai body tambahan untuk S:P/Underworld Goddess.",
+     "kartu": [
+      {
+       "nama": "Shining Sarcophagus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Magician of Black Magic",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "eoud-f2p-dragon-knight",
+   "nama": "Eye of United Dragon: F2P 22 Kartu — Dragoon + Photon Lord + Dragon Knight",
+   "skill": "The Eye of the United Dragon",
+   "tag": "The Eye of the United Dragon",
+   "difficulty": "Menengah",
+   "starter": [
+    "Magician's Rod",
+    "Dark Magical Circle"
+   ],
+   "butuh": [
+    "Magician's Rod"
+   ],
+   "skor_endboard": 9,
+   "end_board": "Red-Eyes Dark Dragoon + Number 90: Galaxy-Eyes Photon Lord + I:P Masquerena + Dark Magician the Dragon Knight + Dark Magical Circle + Eternal Soul + Dark Magic Expanded.",
+   "notes": "Combo #6 video Coolsy101 (1:06:36). Dragoon dibuat seawal mungkin agar kebal Nibiru. Di awal Main Phase lawan (Toggle ON), aktifkan Dark Magic Expanded agar semua DARK Spellcaster kebal efek & backrow tidak bisa di-respond.",
+   "steps": [
+    {
+     "judul": "NS Rod -> search Curtain; Curtain SS DM + add Soul Servant",
+     "penjelasan": "Normal Summon Magician's Rod search Dark Magic Curtain. Aktifkan Curtain untuk SS Dark Magician dari Deck dan add Soul Servant ke tangan.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Skill Efek 3: Set DMG + add The Eye of Timaeus -> Fusion Dragoon (anti-Nibiru!)",
+     "penjelasan": "Aktifkan efek ke-3 Skill The Eye of the United Dragon: Set Dark Magician Girl ke field dan add The Eye of Timaeus. Langsung aktifkan The Eye of Timaeus target DM untuk Fusion Red-Eyes Dark Dragoon.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "set"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Flip DMG; Soul Servant stack Timaeus; aktifkan Circle -> draw 2",
+     "penjelasan": "Flip Summon DMG. Aktifkan Soul Servant taruh Timaeus the United Dragon di top Deck, aktifkan Circle (jika ada), lalu banish Soul Servant untuk draw 2.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Banish DMG -> SS DMOD -> search Salvation",
+     "penjelasan": "Banish DMG di field untuk SS Dark Magician of Destruction agar slot monster kosong, lalu search Magician's Salvation.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Skill Efek 2: kembalikan kartu -> play Timaeus + add Expanded & Souls",
+     "penjelasan": "Aktifkan efek ke-2 Skill: kembalikan 1 kartu dari tangan ke Deck, play Timaeus the United Dragon ke field, lalu add Dark Magic Expanded dan Magicians' Souls.",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magic Expanded",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Timaeus Fusion DM the Dragon Knight -> Link I:P Masquerena",
+     "penjelasan": "Pakai efek Timaeus untuk Fusion Summon Dark Magician the Dragon Knight (DMOD + Timaeus). Lalu Link Summon I:P Masquerena memakai Dragon Knight + Rod.",
+     "kartu": [
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze of Timaeus (DMOD) -> Master of Chaos -> Photon Lord",
+     "penjelasan": "Aktifkan The Gaze of Timaeus target DMOD di GY (JANGAN DM atau Dragon Knight) untuk Fusion Master of Chaos, revive Timaeus, lalu Xyz Number 90: Galaxy-Eyes Photon Lord.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Number 90: Galaxy-Eyes Photon Lord",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Souls revive Dragon Knight; Salvation set Eternal Soul + Set Expanded",
+     "penjelasan": "Aktifkan Magicians' Souls (efek 2: kirim DM dari Deck ke GY, kirim Souls ke GY untuk SS Dragon Knight dari GY!). Aktifkan Salvation set Eternal Soul, lalu Set Dark Magic Expanded.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "Dark Magic Expanded",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "eoud-paladin-combination",
+   "nama": "Eye of United Dragon: Dragoon + Dark Paladin + Combination Live",
+   "skill": "The Eye of the United Dragon",
+   "tag": "The Eye of the United Dragon",
+   "difficulty": "Mahir",
+   "starter": [
+    "Preparation of Rites",
+    "Magicians' Souls",
+    "Magicians' Combination"
+   ],
+   "butuh": [
+    "Preparation of Rites",
+    "Magicians' Souls",
+    "Magicians' Combination"
+   ],
+   "skor_endboard": 8,
+   "end_board": "Red-Eyes Dark Dragoon + Dark Paladin + I:P Masquerena + Dark Magician Girl + Eternal Soul + Magicians' Combination + Dark Magical Circle.",
+   "notes": "Combo #7 video Coolsy101 (1:12:51). Menjaga DMG di field agar Magicians' Combination langsung live. Di turn lawan, gunakan Underworld Goddess memakai I:P + Paladin + monster lawan.",
+   "steps": [
+    {
+     "judul": "Preparation of Rites -> Illusion of Chaos -> search Timaeus",
+     "penjelasan": "Aktifkan Preparation of Rites search Illusion of Chaos. Aktifkan Illusion of Chaos search Timaeus the United Dragon dan kembalikan Illusion of Chaos ke top Deck.",
+     "kartu": [
+      {
+       "nama": "Preparation of Rites",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Illusion of Chaos",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Skill Efek 2: play Timaeus -> add Curtain + Rod; Curtain SS DM + add Soul Servant",
+     "penjelasan": "Aktifkan Skill Efek 2 (kembalikan 1 kartu, play Timaeus -> add Dark Magic Curtain + Magician's Rod). Aktifkan Curtain SS Dark Magician dan add Soul Servant.",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Skill Efek 3: Set DMG + add Eye of Timaeus; Flip DMG",
+     "penjelasan": "Aktifkan Skill Efek 3 untuk Set Dark Magician Girl ke field dan add The Eye of Timaeus, lalu Flip Summon DMG (jangan summon Rod dulu).",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Banish DM -> SS DMOD -> search Circle; Eye of Timaeus -> Dragon Knight",
+     "penjelasan": "Banish Dark Magician untuk SS DMOD dan search Dark Magical Circle. Aktifkan The Eye of Timaeus target DMOD untuk Fusion Dark Magician the Dragon Knight.",
+     "kartu": [
+      {
+       "nama": "Dark Magician",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Circle + Soul Servant stack Salvation -> Salvation set Eternal Soul",
+     "penjelasan": "Aktifkan Circle lalu chain Soul Servant untuk taruh Salvation di top Deck, ambil Salvation dengan Circle, lalu aktifkan Salvation untuk Set Eternal Soul.",
+     "kartu": [
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "NS Rod -> search Gaze; Link I:P (Dragon Knight + Rod); Souls SS DM",
+     "penjelasan": "Normal Summon Rod search The Gaze of Timaeus. Link I:P Masquerena memakai Dragon Knight + Rod. Lalu Magicians' Souls kirim DM dari Deck ke GY untuk SS Dark Magician biasa (wajib Spellcaster untuk Timaeus!).",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Timaeus Fusion Dragoon; Gaze (DMOD) -> Dark Paladin + Set Combination",
+     "penjelasan": "Timaeus Fusion Red-Eyes Dark Dragoon (Timaeus + DM). Lalu Gaze of Timaeus target DMOD di GY untuk Fusion Dark Paladin. Set Magicians' Combination (DMG masih di field!).",
+     "kartu": [
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Paladin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "eoud-draw-power",
+   "nama": "Eye of United Dragon: Draw Power — Dragoon + The Dark Magicians + Dragon Knight",
+   "skill": "The Eye of the United Dragon",
+   "tag": "The Eye of the United Dragon",
+   "difficulty": "Menengah",
+   "starter": [
+    "Timaeus the United Dragon",
+    "Dark Magic Curtain"
+   ],
+   "butuh": [
+    "Timaeus the United Dragon",
+    "Dark Magic Curtain"
+   ],
+   "skor_endboard": 8,
+   "end_board": "Red-Eyes Dark Dragoon + Dark Magician the Dragon Knight + The Dark Magicians + I:P Masquerena + Eternal Soul + Dark Magical Circle + Dark Magic Expanded.",
+   "notes": "Combo #8 video Coolsy101 (1:18:34). Fokus pada draw power The Dark Magicians untuk menarik hand trap di turn sendiri & turn lawan (saat chain Dark Magic Expanded).",
+   "steps": [
+    {
+     "judul": "Curtain SS DM + add Soul Servant; Skill Efek 3 (Set DMG + Eye of Timaeus)",
+     "penjelasan": "Aktifkan Dark Magic Curtain SS Dark Magician dan add Soul Servant. Aktifkan Skill Efek 3 untuk Set DMG dan add The Eye of Timaeus.",
+     "kartu": [
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "set"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Skill Efek 2: play Timaeus -> add Rod + Circle; Timaeus Fusion Dragoon",
+     "penjelasan": "Aktifkan Skill Efek 2 (kembalikan kartu berlebih ke Deck, play Timaeus -> add Rod + Circle). Langsung pakai Timaeus untuk Fusion Red-Eyes Dark Dragoon (Timaeus + DM).",
+     "kartu": [
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magician's Rod",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "NS Rod -> search Salvation; Flip DMG; Circle + Soul Servant stack Gaze -> draw 2",
+     "penjelasan": "Normal Summon Rod search Salvation. Flip DMG. Aktifkan Circle lalu chain Soul Servant untuk stack The Gaze of Timaeus, lalu banish Soul Servant draw 2.",
+     "kartu": [
+      {
+       "nama": "Magician's Rod",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Banish DMG -> SS DMOD -> search Souls; Link I:P (Rod + DMOD)",
+     "penjelasan": "Banish DMG untuk SS Dark Magician of Destruction dan search Magicians' Souls. Link Summon I:P Masquerena memakai Rod + DMOD.",
+     "kartu": [
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Souls SS DM; Salvation set Eternal Soul; Gaze (DMOD) -> The Dark Magicians",
+     "penjelasan": "Magicians' Souls kirim DM dari Deck ke GY untuk SS DM. Aktifkan Salvation set Eternal Soul. Aktifkan Gaze of Timaeus target DMOD di GY untuk Fusion The Dark Magicians.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      },
+      {
+       "nama": "The Dark Magicians",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Eye of Timaeus (DM) -> Dragon Knight; The Dark Magicians draw 1 + Set Expanded",
+     "penjelasan": "Aktifkan The Eye of Timaeus target DM untuk Fusion Dark Magician the Dragon Knight. Trigger The Dark Magicians draw 1! Set Dark Magic Expanded untuk proteksi + draw tambahan di turn lawan.",
+     "kartu": [
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Dark Magicians",
+       "aksi": "draw"
+      },
+      {
+       "nama": "Dark Magic Expanded",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "eoud-sinful-evolzar",
+   "nama": "Eye of United Dragon + Sinful Spoils (KOG): Dragoon + Dolkka + Lars",
+   "skill": "The Eye of the United Dragon",
+   "tag": "The Eye of the United Dragon",
+   "difficulty": "Mahir",
+   "starter": [
+    "Timaeus the United Dragon",
+    "Dark Magic Curtain",
+    "Diabellstar the Black Witch"
+   ],
+   "butuh": [
+    "Timaeus the United Dragon",
+    "Dark Magic Curtain",
+    "Diabellstar the Black Witch"
+   ],
+   "skor_endboard": 10,
+   "end_board": "Red-Eyes Dark Dragoon + Evolzar Dolkka + Evo-Singularity (Evolzar Lars) + The Gaze of Timaeus (Dark Paladin) + Magicians' Combination.",
+   "notes": "Combo #9 video Coolsy101 (1:23:31) — KOG Nov 2026 list (kredit Yami Pace & Yami Aigerton). Pastikan 1 zona monster kosong saat summon Dragoon agar cukup ruang untuk combo Evoltile/Evolzar.",
+   "steps": [
+    {
+     "judul": "Skill Efek 2 (kembalikan Diabellstar, play Timaeus) -> add Souls + Gaze",
+     "penjelasan": "Aktifkan Skill Efek 2: kembalikan Diabellstar the Black Witch ke Deck (wajib di Deck!), play Timaeus the United Dragon ke field, lalu add Magicians' Souls dan The Gaze of Timaeus.",
+     "kartu": [
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Curtain SS DM + add Soul Servant; Skill Efek 3 (Set DMG + Eye of Timaeus)",
+     "penjelasan": "Aktifkan Dark Magic Curtain SS DM + add Soul Servant. Aktifkan Skill Efek 3 Set DMG ke field dan add The Eye of Timaeus.",
+     "kartu": [
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "set"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Timaeus Fusion Dragoon; Flip DMG; Souls kirim Diabellstar & revive DM",
+     "penjelasan": "Pakai Timaeus Fusion Red-Eyes Dark Dragoon (Timaeus + DM). Flip DMG. Aktifkan Magicians' Souls kirim Diabellstar dari Deck ke GY untuk SS Dark Magician dari GY.",
+     "kartu": [
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Eye of Timaeus (DM) -> Master of Chaos -> revive Diabellstar -> Set Original Sinful Spoils",
+     "penjelasan": "Aktifkan The Eye of Timaeus target DM untuk Fusion Master of Chaos. Master of Chaos revive Diabellstar, lalu Diabellstar Set Original Sinful Spoils - Snake-Eye.",
+     "kartu": [
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Original Sinful Spoils - Snake-Eye",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "Banish Diabellstar -> SS DMOD -> search Combination",
+     "penjelasan": "Banish Diabellstar untuk SS Dark Magician of Destruction, lalu search Magicians' Combination.",
+     "kartu": [
+      {
+       "nama": "Diabellstar the Black Witch",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Original Sinful Spoils (kirim DMOD) -> SS Evoltile Megachirella -> SS Evoltile Lios",
+     "penjelasan": "Aktifkan Original Sinful Spoils kirim DMOD ke GY untuk SS Evoltile Megachirella. Tribute Megachirella & buang Soul Servant untuk SS Evoltile Lios.",
+     "kartu": [
+      {
+       "nama": "Original Sinful Spoils - Snake-Eye",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Evoltile Megachirella",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "buang"
+      },
+      {
+       "nama": "Evolsaur Lios",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Lios Set Evo-Singularity + kirim Lios #2 -> Xyz Evolzar Dolkka; draw 2 & Set backrow",
+     "penjelasan": "Lios Set Evo-Singularity, lalu kirim Lios ke-2 ke GY untuk ubah Master of Chaos & DMG jadi Dinosaur Level 4. Xyz Evolzar Dolkka (Master of Chaos + Lios). Banish Soul Servant draw 2, lalu Set Combination & Gaze of Timaeus.",
+     "kartu": [
+      {
+       "nama": "Evo-Singularity",
+       "aksi": "set"
+      },
+      {
+       "nama": "Evolzar Dolkka",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Soul Servant",
+       "aksi": "draw"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "set"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  },
+  {
+   "id": "eoud-shining-sarc",
+   "nama": "Eye of United Dragon + Shining Sarc (Tanpa Normal Summon!)",
+   "skill": "The Eye of the United Dragon",
+   "tag": "The Eye of the United Dragon",
+   "difficulty": "Menengah",
+   "starter": [
+    "Dark Magic Curtain",
+    "Soul Servant",
+    "Shining Sarcophagus"
+   ],
+   "butuh": [
+    "Dark Magic Curtain",
+    "Soul Servant",
+    "Shining Sarcophagus"
+   ],
+   "skor_endboard": 8,
+   "end_board": "Red-Eyes Dark Dragoon + Number 90: Galaxy-Eyes Photon Lord + I:P Masquerena + Eternal Soul + Magicians' Combination + Dark Magical Circle.",
+   "notes": "Combo #10 video Coolsy101 (1:28:37). Tidak memakai Normal Summon sama sekali! Jika pegang Gandora-G + extra Timaeus, bisa pakai keduanya untuk Photon Lord agar Master of Chaos tetap tersimpan.",
+   "steps": [
+    {
+     "judul": "Curtain SS DM + add Salvation; Skill Efek 3 (Set DMG + Eye of Timaeus) + Flip DMG",
+     "penjelasan": "Aktifkan Dark Magic Curtain SS Dark Magician dan add Magician's Salvation. Aktifkan Skill Efek 3 Set DMG dan add The Eye of Timaeus, lalu Flip Summon DMG.",
+     "kartu": [
+      {
+       "nama": "Dark Magic Curtain",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Dark Magician Girl",
+       "aksi": "summon"
+      },
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Soul Servant stack Timaeus -> draw 2; Skill Efek 2 -> add Combination + Gaze",
+     "penjelasan": "Aktifkan Soul Servant stack Timaeus the United Dragon lalu banish draw 2. Aktifkan Skill Efek 2 (kembalikan kartu tak terpakai ke Deck, play Timaeus -> add Combination & Gaze of Timaeus).",
+     "kartu": [
+      {
+       "nama": "Soul Servant",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Timaeus the United Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "cari"
+      },
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Timaeus Fusion Dragoon; Shining Sarcophagus -> search & SS Shining Sarc DM",
+     "penjelasan": "Pakai Timaeus Fusion Red-Eyes Dark Dragoon (Timaeus + DM). Aktifkan Shining Sarcophagus search Dark Magician the Magician of Black Magic, lalu Special Summon ke field.",
+     "kartu": [
+      {
+       "nama": "Red-Eyes Dark Dragoon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Shining Sarcophagus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Magician of Black Magic",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Banish Shining Sarc DM -> SS DMOD -> search Souls; Salvation set Eternal Soul",
+     "penjelasan": "Banish Shining Sarc DM untuk SS Dark Magician of Destruction, lalu search Magicians' Souls. Aktifkan Salvation untuk Set Eternal Soul.",
+     "kartu": [
+      {
+       "nama": "Dark Magician the Magician of Black Magic",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Dark Magician of Destruction",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Magician's Salvation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Eternal Soul",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "Eye of Timaeus (DMOD) -> Dragon Knight -> Link I:P (Dragon Knight + DMG)",
+     "penjelasan": "Aktifkan The Eye of Timaeus target DMOD untuk Fusion Dark Magician the Dragon Knight. Link Summon I:P Masquerena memakai Dragon Knight + DMG.",
+     "kartu": [
+      {
+       "nama": "The Eye of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Dark Magician the Dragon Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "I:P Masquerena",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Gaze (DMOD) -> Master of Chaos -> Photon Lord",
+     "penjelasan": "Aktifkan Gaze of Timaeus target DMOD di GY untuk Fusion Master of Chaos, revive Timaeus, lalu Xyz Number 90: Galaxy-Eyes Photon Lord.",
+     "kartu": [
+      {
+       "nama": "The Gaze of Timaeus",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Master of Chaos",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Number 90: Galaxy-Eyes Photon Lord",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "SS Souls (kirim DM), kirim Shining Sarc + Salvation draw 2; Circle + Set Combination",
+     "penjelasan": "SS Magicians' Souls (kirim DM dari Deck ke GY), lalu kirim Shining Sarcophagus & Salvation untuk draw 2 (mengosongkan backrow). Aktifkan Circle cek top 3 dan Set Magicians' Combination.",
+     "kartu": [
+      {
+       "nama": "Magicians' Souls",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Dark Magical Circle",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Magicians' Combination",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "turn": "first"
+  }
+ ]
+}

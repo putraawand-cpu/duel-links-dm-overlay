@@ -1,0 +1,4027 @@
+{
+  "entries": [
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Kirim dari tangan ke GY, target 1 monster efek lawan di field; negate efeknya sampai End Phase. Monster tetap di field."
+      },
+      "response": {
+        "title": "Search mati — set pass, Angwitch jadi body",
+        "steps": [
+          {
+            "judul": "Terima negate — jangan buang kartu lain",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Efek 1 Angwitch dinegate, tapi Angwitch tetap di field. Tidak ada kartu lain di tangan (bare line), Skill sudah dipakai, jadi tidak ada pivot."
+          },
+          {
+            "judul": "Pass dengan Angwitch di field",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Angwitch efek 2 belum dipakai turn ini (efek 1 dan efek 2 HOPT terpisah) — kalau Angwitch selamat sampai giliran berikut, efek 2 masih bisa dipakai."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch di field, pass.",
+        "note": "Infinite Impermanence dari tangan (lawan tidak kontrol kartu) hasilnya sama persis. Kalau Skill BELUM dipakai dan tangan masih ada 1 kartu, pakai Skill (kirim 1 kartu ke GY, draw 2) untuk cari extender — tidak berlaku di bare line."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Ghost Ogre & Snow Rabbit",
+        "effect": "Saat monster di field aktifkan efek: kirim dari tangan ke GY; HANCURKAN kartu itu. Tidak menegate — efek tetap resolve."
+      },
+      "response": {
+        "title": "Search tetap jalan, Angwitch hancur — lanjut tanpa Angwitch",
+        "steps": [
+          {
+            "judul": "Ambil Tatsunootoshigo dari Deck",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Ogre menghancurkan Angwitch tapi TIDAK menegate: search tetap resolve, Tatsu ke tangan."
+          },
+          {
+            "judul": "SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin",
+              "Mementotlan Mace",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Field kosong (hanya Angwitch face-up Memento — sudah hancur), jadi Tatsu bisa SS. Kirim Goblin (1) + Mace (1) + Shleepy (3) = 5."
+          },
+          {
+            "judul": "Stuck — tidak ada jalan ke Fusion",
+            "kartu": [],
+            "penjelasan": "Angwitch sudah di GY jadi efek 2 tidak bisa dipakai; Mace di GY (efeknya field-only); tidak ada Fusion di tangan. Pass."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Tatsunootoshigo, Goblin, Mace, Shleepy (4 nama — modal turn berikut, Combined Creation butuh 5).",
+        "note": "Perbedaan kunci vs Veiler: Ogre membunuh body tapi search lolos; Veiler membunuh search tapi body selamat."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah lawan add kartu dari Deck ke tangan (di luar Draw Phase): kirim dari tangan ke GY; sisa turn ini tidak ada yang boleh add kartu dari Deck ke tangan."
+      },
+      "response": {
+        "title": "Droll mengunci semua search sisa turn — line mati di Mace",
+        "steps": [
+          {
+            "judul": "Search Tatsu tetap jalan, lalu Droll aktif",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Droll hanya bisa aktif SETELAH add resolve, jadi Tatsu sampai ke tangan. Mulai sekarang tidak boleh add Deck ke tangan."
+          },
+          {
+            "judul": "SS Tatsu, kirim Goblin + Mace + Shleepy",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin",
+              "Mementotlan Mace",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Kirim Deck ke GY bukan add — legal di bawah Droll."
+          },
+          {
+            "judul": "Angwitch efek 2: hancurkan dirinya, SS Mace dari GY",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "SS dari GY bukan add — legal."
+          },
+          {
+            "judul": "Mace efek: hancurkan dirinya — search GAGAL",
+            "kartu": [
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Mace menghancurkan dirinya, tapi search Fusion dari Deck ke tangan dilarang Droll. Tidak ada Fusion di tangan, line berhenti."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Tatsunootoshigo, Goblin, Shleepy, Angwitch, Mace (5 nama — Combined Creation siap kalau kartunya sampai ke tangan/GY turn berikut).",
+        "note": "Yang TETAP legal di bawah Droll: kirim Deck ke GY (Tatsu/Goblin/King), SS dari Deck (Dark Blade efek 2, Bone Party mode SS), SS dari GY (Angwitch efek 2, Ghattic, Twin float), add GY ke tangan (Ghattic, Akihiron). Yang MATI: Angwitch efek 1, Mace, Twin, King efek GY, Fusion efek GY."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Book of Moon",
+        "effect": "Quick-Play Spell: target 1 monster face-up di field; ubah ke face-down Defense Position."
+      },
+      "response": {
+        "title": "Book of Moon — search tetap jalan; Flip Summon ilegal turn ini, fallback SS Tatsu + kirim 3, pass",
+        "steps": [
+          {
+            "judul": "Search Tatsu tetap resolve",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Book of Moon dichain ke efek 1: Angwitch jadi face-down, tapi efek yang sudah aktif tetap resolve — Tatsu ke tangan."
+          },
+          {
+            "judul": "Flip Summon ILEGAL di turn yang sama — fallback: SS Tatsu, kirim 3, pass",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Flip Summon tidak boleh di turn yang sama dengan Normal Summon Angwitch, jadi efek 2 tidak bisa dipakai turn ini. Fallback: SS Tatsu, hancurkan dirinya, kirim Goblin + Mace + Shleepy, lalu pass. Angwitch tetap face-down di field."
+          },
+          {
+            "judul": "Line berhenti — pass dengan Angwitch (face-down) saja",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Tidak ada Fusion di tangan dan Mace di GY (efeknya field-only); tidak ada pivot. Tatsu sudah di GY (hancur oleh efeknya sendiri). Pass."
+          }
+        ],
+        "end_board": "Angwitch (face-down) di field, pass. GY: Tatsunootoshigo, Goblin, Mace, Shleepy (4 nama — Tatsu hancurkan dirinya + kirim 3).",
+        "note": "Flip Summon di turn yang sama dengan Normal Summon tidak legal (terverifikasi simulator v1.9) — jalur utama draf dibuang, fallback yang dipakai: SS Tatsu + kirim 3, pass. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Monster tetap di field."
+      },
+      "response": {
+        "title": "Tatsu dinegate, tidak ada kiriman — set pass 2 body",
+        "steps": [
+          {
+            "judul": "Tatsu tetap di field, tidak hancur, tidak kirim",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Efek dinegate total: tidak ada yang hancur, tidak ada yang terkirim. GY masih kosong."
+          },
+          {
+            "judul": "Angwitch efek 2 tidak punya target",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Efek 2 butuh monster Memento Lv2- di GY — GY kosong, jadi tidak bisa diaktifkan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch + Mementotlan Tatsunootoshigo di field, pass. Turn berikut efek Tatsu (HOPT reset) bisa dicoba lagi.",
+        "note": "Infinite Impermanence hasilnya sama. Ini choke point paling mematikan kedua setelah Angwitch efek 1: satu negate di sini membunuh seluruh line karena GY masih kosong."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY mana pun; banish, dan kalau berhasil SS kartu ini dari tangan (Quick Effect kalau lawan kontrol monster). Saat SS: End Phase add 1 Dragon dari Deck/GY ke tangan."
+      },
+      "response": {
+        "title": "Bystial banish Goblin — lanjut line dengan substitusi, Combined Creation tetap naik",
+        "steps": [
+          {
+            "judul": "Tatsu resolve dulu, lalu Bystial banish Goblin dari GY",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Bystial butuh target di GY, jadi ia masuk setelah kiriman Tatsu resolve. Goblin (DARK) dibanish; Bystial 2500 di field lawan."
+          },
+          {
+            "judul": "Angwitch efek 2: hancurkan dirinya, SS Mace dari GY",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Mace masih di GY — lanjut normal."
+          },
+          {
+            "judul": "Mace efek: hancurkan dirinya, search Fusion",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "Fusion: Creation King (Tatsu + Mace + Angwitch dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "King kirim King ke-2 + Akihiron + Ghattic; Ghattic revive, ambil Shleepy; King ke-2 banish, add Mementomictlan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "SS Shleepy, Fusion jadi Twin Dragon",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan-Horned Dragon",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "Twin float: SS Ghattic dari GY (bukan Goblin — Goblin terbanish)",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Substitusi kunci: float ambil Ghattic (Lv2) sebagai pengganti Goblin."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Akihiron, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Akihiron",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "Mementomictlan revive Shleepy; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementomictlan",
+              "Mementotlan Shleepy",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Lanjut normal."
+          },
+          {
+            "judul": "LEWATI langkah Goblin (Goblin terbanish) — pakai Bone Party",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Bone Party: hancurkan Ghattic di field, SS Dark Blade dari Deck (Defense)."
+          },
+          {
+            "judul": "Dark Blade efek 2: hancurkan dirinya, SS Mace dari Deck",
+            "kartu": [
+              "Mementotlan Dark Blade",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Mace dari Deck (Lv1). Efek search Mace SUDAH terpakai di langkah 3 (HOPT per nama), jadi tidak ada search Cranium Burst kedua."
+          },
+          {
+            "judul": "Mace tidak bisa search lagi (HOPT) — tidak ada Cranium Burst",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Mace efek search sudah dipakai langkah 3; HOPT per nama kartu. Cranium Burst tidak ke tangan."
+          },
+          {
+            "judul": "Link S:P (Mace + Shleepy); Horned tetap di tangan",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Zona penuh (King masih di field) — Horned tidak bisa di-SS. S:P pakai Mace + Shleepy; Horned dari tangan jadi nama shuffle CC ke-5."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Akihiron, Horned",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda: Twin, Ghattic, Shleepy, Akihiron, Horned — Horned masuk dari tangan."
+          },
+          {
+            "judul": "Set Fusion saja (tanpa Cranium Burst)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Set Fusion dari tangan. Tidak ada set Cranium Burst (Mace HOPT); Bone Party sudah terpakai."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation + Mementomictlan + set Fusion (tanpa set Bone Party — terpakai di pivot; tanpa set Cranium Burst — Mace HOPT).",
+        "note": "DOUBT: rantai panjang (14 langkah substitusi) — wajib dicek simulator di fase build. Varian Bystial lain: Druiswurm/Saronir/Baldrake efek summon-nya sama (banish 1 LIGHT/DARK dari GY, SS 2500); D.D. Crow sama tanpa body. Bystial yang membanish Mace/Shleepy/Angwitch di titik ini punya dampak berbeda — lihat entri terpisah (banish Mace di langkah 3). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 2,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase."
+      },
+      "response": {
+        "title": "Efek 2 dinegate — Angwitch selamat, Mace tetap di GY, pass",
+        "steps": [
+          {
+            "judul": "Tidak ada yang hancur, tidak ada yang di-SS",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Efek dinegate total: Angwitch tetap di field, Mace tetap di GY. Tidak ada Fusion di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch di field, pass. GY: Tatsunootoshigo, Goblin, Mace, Shleepy (4 nama).",
+        "note": "Infinite Impermanence sama. Catatan: efek 1 Angwitch sudah dipakai (HOPT), efek 2 HOPT juga sudah terpakai walau dinegate — tidak bisa diulang turn ini."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 2,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS kartu ini dari tangan. (Di sini: banish Mace sebelum efek 2 resolve.)"
+      },
+      "response": {
+        "title": "Mace dibanish — pivot lewat Goblin, endboard S:P + Combined Creation",
+        "steps": [
+          {
+            "judul": "Angwitch efek 2 ganti target: SS Goblin dari GY",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Mace terbanish, tapi efek 2 bisa menarget Goblin (Lv1) di GY. Angwitch hancurkan dirinya, SS Goblin."
+          },
+          {
+            "judul": "Goblin efek: hancurkan dirinya, kirim Ghattic + Dark Blade",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Ghattic",
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Kirim 2 nama beda dari Deck ke GY."
+          },
+          {
+            "judul": "Ghattic revive, ambil Shleepy dari GY",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Ghattic dikirim oleh efek monster Memento (Goblin) — revive, ambil Shleepy ke tangan."
+          },
+          {
+            "judul": "SS Shleepy, Fusion jadi Twin Dragon (Shleepy + Ghattic)",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Shleepy SS dari tangan (ada monster hancur oleh efek kartu turn ini)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan-Horned Dragon",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin float: SS Ghattic dari GY",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic (Lv2) dari GY."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Ghattic + Horned)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "GY 3+ nama, Horned SS; S:P pakai Ghattic + Horned."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (Mace terbanish, diganti Dark Blade)."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation, pass. Tanpa Creation King, tanpa Mementomictlan, tanpa set.",
+        "note": "DOUBT: Ghattic add HOPT (dipakai 1x di sini — OK); Twin float target Ghattic legal (Lv2). Kalau Bystial membanish Goblin di titik ini (bukan Mace), efek 2 tetap SS Mace — line jalan normal, lihat entri Bystial langkah 2 di report."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 3,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase."
+      },
+      "response": {
+        "title": "Search mati, Mace selamat — set pass",
+        "steps": [
+          {
+            "judul": "Mace tetap di field, tidak ada Fusion",
+            "kartu": [
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Efek dinegate: Mace tidak hancur, tidak search. Tidak ada kartu di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Mace di field, pass. GY: Tatsunootoshigo, Goblin, Shleepy, Angwitch (4 nama). Turn berikut Mace efek bisa dicoba lagi (HOPT reset).",
+        "note": "Infinite Impermanence sama. Ghost Ogre di langkah ini justru TIDAK fatal (lihat entri berikut) — karena search tetap resolve."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 5,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase."
+      },
+      "response": {
+        "title": "King tidak kirim apa-apa — set pass, King saja",
+        "steps": [
+          {
+            "judul": "Tidak ada kiriman ke GY",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Efek kirim 3 dinegate: tidak ada King ke-2 / Akihiron / Ghattic di GY. Tidak ada kartu di tangan. Pass dengan King saja."
+          }
+        ],
+        "end_board": "Creation King di field, pass. GY: Goblin, Shleepy, Fusion.",
+        "note": "King trigger saat Fusion Summon — Veiler/Imperm harus dichain tepat di momen itu. Ghost Ogre di langkah ini justru TIDAK fatal (kirim tetap resolve, King hancur tapi line lanjut tanpa King — lihat report)."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 5,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS kartu ini dari tangan. Di sini dichain ke trigger revive Ghattic."
+      },
+      "response": {
+        "title": "Ghattic dibanish sebelum revive — pivot lewat Fusion GY + Bone Party",
+        "steps": [
+          {
+            "judul": "Ghattic terbanish sebelum revive",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic dikirim King, trigger revive-nya aktif, Bystial chain banish Ghattic — revive gagal, Shleepy tidak ke tangan."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Fusion di GY dibanish; hancurkan King di field; add Bone Party."
+          },
+          {
+            "judul": "Akihiron SS sendiri; Mementomictlan SS Shleepy dari GY",
+            "kartu": [
+              "Mementotlan Akihiron",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "King hancur oleh efek kartu selagi Akihiron di GY — Akihiron SS sendiri. Mementomictlan trigger (King Lv9 hancur): SS Shleepy (Lv3) dari GY."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK bisa search (HOPT angwitch:search sudah dipakai Angwitch pertama langkah 1). Horned datang dari Twin add di bawah."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Angwitch + Shleepy di field)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Fusion dari tangan (diambil Akihiron)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation; float SS Goblin",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Twin add Horned + CC (Horned dari sini, bukan dari search Angwitch)."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Goblin)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama)."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Shleepy, Akihiron, Goblin, Angwitch",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda: Twin, Shleepy, Akihiron, Goblin, Angwitch (Angwitch masuk GY sebagai material Twin)."
+          },
+          {
+            "judul": "End Phase Mementomictlan: Set Fusion dari GY",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Fusion sudah terpakai untuk summon Twin, jadi tidak ada Fusion di tangan — Set Fusion dari GY via End Phase Mementomictlan (endboard sama: set Fusion)."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Fusion.",
+        "note": "DOUBT: timing chain Bystial vs trigger Ghattic; Akihiron add (banished Fusion ke tangan) di bawah Belle tidak relevan di sini. Kalau Bystial membanish Akihiron (bukan Ghattic) di titik ini, Ghattic revive normal tapi Akihiron tidak bisa SS sendiri nanti — line tetap jalan sampai langkah Twin, lalu Fusion GY tidak punya target hancur di field selain King/Goblin (lihat report). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 6,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Ghattic yang baru revive (efek add-nya)."
+      },
+      "response": {
+        "title": "Ghattic tidak ambil Shleepy — pivot lewat Fusion GY + Bone Party",
+        "steps": [
+          {
+            "judul": "Ghattic tetap di field, Shleepy tidak ke tangan",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Add dinegate; Shleepy tetap di GY."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Akihiron SS sendiri; Mementomictlan SS Shleepy dari GY",
+            "kartu": [
+              "Mementotlan Akihiron",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "King hancur: Akihiron SS sendiri + Mementomictlan SS Shleepy (Lv3 < King Lv9)."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK bisa search Horned (HOPT angwitch:search sudah dipakai langkah 1); Horned datang dari Twin add di bawah."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Angwitch + Shleepy)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation; float SS Goblin",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Twin add Horned + CC."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Goblin)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Shleepy, Akihiron, Goblin, King",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda (King ke-1 di GY — bukan Dark Blade; Dark Blade tetap di Deck karena Goblin efek tidak jalan). Ghattic tetap di field, bukan di GY."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Fusion.",
+        "note": "Respons yang sama berlaku untuk Bystial yang membanish Shleepy dari GY sebelum Ghattic add resolve (add gagal karena target hilang). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 7,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS kartu ini dari tangan. Di sini: banish King ke-2 dari GY (sebelum efek GY-nya dipakai). D.D. Crow hasilnya sama tanpa body 2500."
+      },
+      "response": {
+        "title": "King ke-2 dibanish — lanjut tanpa Mementomictlan",
+        "steps": [
+          {
+            "judul": "Tidak ada Mementomictlan — lanjut tanpa Field Spell",
+            "kartu": [],
+            "penjelasan": "King ke-2 terbanish, jadi tidak ada yang mengambil Mementomictlan dari Deck."
+          },
+          {
+            "judul": "SS Shleepy dari tangan, Fusion jadi Twin Dragon",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Lanjut normal (Shleepy di tangan dari Ghattic add)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan-Horned Dragon",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin float: SS Goblin; Akihiron SS sendiri",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Akihiron, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Akihiron",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Lanjut. Tanpa Mementomictlan, tidak ada revive Shleepy di langkah ini."
+          },
+          {
+            "judul": "Akihiron ambil Fusion (banished) ke tangan",
+            "kartu": [
+              "Mementotlan Akihiron",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Akihiron hancur oleh efek kartu — add dari banished ke tangan (bukan dari Deck)."
+          },
+          {
+            "judul": "Goblin efek: hancurkan dirinya, kirim Dark Blade + Cranium Burst",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Dark Blade",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Goblin menghancurkan dirinya sendiri (tidak ada Shleepy di field untuk dihancurkan)."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Shleepy)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Shleepy ada di GY; Horned SS (GY 3+ nama). S:P pakai Horned + Goblin? Goblin sudah hancur — S:P pakai Horned + King? King masih di field: S:P (Horned + King)."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          },
+          {
+            "judul": "Set Bone Party + Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + set Bone Party + set Fusion. Tanpa Mementomictlan.",
+        "note": "Ghost Belle TIDAK bisa menghentikan efek GY King (banish dirinya adalah cost, bukan bagian efek) — lihat report. Kalau yang dibanish adalah Akihiron di titik ini, efeknya lebih kecil (lihat report)."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 8,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Shleepy saat efek Fusion-nya aktif."
+      },
+      "response": {
+        "title": "Shleepy tidak jadi Twin — putar lewat Fusion GY + Bone Party",
+        "steps": [
+          {
+            "judul": "Shleepy tetap di field, tidak jadi Twin",
+            "kartu": [
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Efek Fusion Shleepy dinegate. Field: King + Ghattic + Shleepy."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Akihiron SS sendiri; Mementomictlan SS Goblin DILEWATI (zona penuh)",
+            "kartu": [
+              "Mementotlan Akihiron",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "King hancur: Akihiron SS sendiri. Mementomictlan SS Goblin dilewati — zona penuh (Ghattic + Shleepy + Akihiron); Goblin tetap di GY dan kembali lewat Twin float."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK bisa search Horned (HOPT); Horned datang dari Twin add."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Angwitch + Shleepy)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Fusion dari tangan (diambil Akihiron)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation; float SS Goblin",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Twin add Horned + CC."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Goblin)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Shleepy, Akihiron, Goblin, King",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda (King di GY — bukan Dark Blade; Dark Blade tetap di Deck). Ghattic tetap di field sebagai body ke-3."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan."
+          }
+        ],
+        "end_board": "Mementotlan Ghattic + S:P Little Knight + Combined Creation + Mementomictlan + set Fusion.",
+        "note": "Respons yang sama berlaku untuk Infinite Impermanence pada Shleepy. Catatan: Shleepy SS dari tangan sendiri TIDAK bisa dinegate Veiler (bukan efek aktifasi — kondisi summon); yang dinegate adalah efek Fusion-nya setelah naik. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 6,
+      "disruption": {
+        "card": "Nibiru, the Primal Being",
+        "effect": "Saat Main Phase, kalau lawan sudah Normal/Special Summon 5+ monster turn ini (Quick Effect): Tribute semua monster face-up di field sebanyak mungkin, SS kartu ini dari tangan, lalu SS 1 Primal Being Token (ATK/DEF = total ATK/DEF asli monster yang di-Tribute) ke field lawan."
+      },
+      "response": {
+        "title": "Nibiru setelah summon ke-5 — recovery lewat Fusion GY + Bone Party",
+        "steps": [
+          {
+            "judul": "King + Ghattic di-Tribute; field tinggal Token",
+            "kartu": [],
+            "penjelasan": "Token besar di field kita. GY: Goblin, Fusion, King ke-2, Akihiron. Tangan: Shleepy."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Token, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Token dihancurkan → trigger Mementomictlan."
+          },
+          {
+            "judul": "Mementomictlan SS Akihiron dari GY",
+            "kartu": [
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Token Lv11 hancur — SS Memento Lv<11 dari GY: Akihiron (Lv5)."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK bisa search Horned (HOPT); Horned datang dari Twin add."
+          },
+          {
+            "judul": "SS Shleepy dari tangan (monster hancur oleh efek kartu turn ini)",
+            "kartu": [
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Shleepy SS dari tangan."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Angwitch + Shleepy)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation; float SS Goblin",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Twin add Horned + CC."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Goblin)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Shleepy, Akihiron, Goblin, King",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda — nama ke-5 adalah King (di GY karena di-Tribute Nibiru), bukan Dark Blade."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Fusion.",
+        "note": "DOUBT: (1) trigger Mementomictlan saat Token dihancurkan — Token Lv11, jadi SS Memento Lv<11 legal menurut teks brief ('monster sendiri hancur'); (2) Fusion efek GY menghancurkan Token (monster sendiri, bukan Memento — teks simulator hanya mensyaratkan 1 monster di field, bukan harus Memento). Hitungan summon: NS Angwitch (1), SS Tatsu (2), SS Mace (3), Fusion King (4), Ghattic revive (5) — Nibiru live tepat setelah langkah 7. Nibiru yang dilempar LEBIH AWAL tidak mungkin (belum 5 summon). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 9,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Twin tidak menghancurkan dirinya, tidak add."
+      },
+      "response": {
+        "title": "Twin dinegate — pivot Bone Party add CC, endboard King + Combined Creation",
+        "steps": [
+          {
+            "judul": "Twin tetap di field, tidak ada Horned/CC",
+            "kartu": [
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Efek dinegate total. Field: King + Twin. Tangan kosong."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Twin, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Twin hancur -> float SS Goblin + Akihiron SS sendiri (Twin hancur oleh efek kartu). Mementomictlan trigger (Twin Lv7 hancur): SS Shleepy dari GY - zona penuh (King + Goblin + Akihiron), jadi Shleepy tetap di GY."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, ADD Combined Creation ke tangan",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Mode ADD (bukan SS). Akihiron hancur oleh efek kartu -> ambil Fusion (banished) ke tangan."
+          },
+          {
+            "judul": "Goblin efek: hancurkan dirinya, kirim Dark Blade + Cranium Burst",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Dark Blade",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Goblin menghancurkan dirinya; kirim 2 nama dari Deck ke GY."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (Akihiron juga di GY, tidak perlu)."
+          },
+          {
+            "judul": "Set Fusion; End Phase set Cranium Burst",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Set Fusion dari tangan; End Phase Mementomictlan set Cranium Burst dari GY."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation + Mementomictlan + set Fusion + set Cranium Burst.",
+        "note": "Tanpa Twin add, Combined Creation harus diambil lewat Bone Party mode ADD (bukan SS) — itu kunci pivot ini. Kalau Bone Party sudah terpakai/diblokir, endboard jatuh ke King + S:P + Horned + Mementomictlan."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 9,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah add pertama resolve, sisa turn tidak boleh add kartu dari Deck ke tangan. Twin add diblokir (destroy tetap jalan)."
+      },
+      "response": {
+        "title": "Droll blokir Twin add — S:P tanpa Combined Creation (King jadi material S:P)",
+        "steps": [
+          {
+            "judul": "Twin hancurkan dirinya; add GAGAL; float SS Goblin; Akihiron SS sendiri",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Goblin",
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Destroy resolve, add diblokir Droll. Field: King + Goblin + Akihiron."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Akihiron — add Bone Party GAGAL",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Add dari Deck diblokir Droll. Mementomictlan revive Shleepy (dari GY). Akihiron ambil Fusion (banished → tangan, legal)."
+          },
+          {
+            "judul": "Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Shleepy",
+              "Mementotlan Dark Blade",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Kirim Deck ke GY legal di bawah Droll."
+          },
+          {
+            "judul": "Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "SS Horned Dragon — TIDAK ADA Horned di tangan",
+            "kartu": [],
+            "penjelasan": "Twin add diblokir, jadi Horned masih di Deck. Langkah ini dilewati."
+          },
+          {
+            "judul": "Link S:P (King + Goblin) — King dikorbankan",
+            "kartu": [
+              "S:P Little Knight",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "S:P pakai King + Goblin (2 monster efek). Combined Creation tidak bisa naik (masih di Deck)."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Fusion dari tangan (diambil Akihiron). End Phase: Cranium di GY tapi tidak ada Bone Party untuk di-set; Mementomictlan End Phase set Cranium Burst dari GY."
+          }
+        ],
+        "end_board": "S:P Little Knight + Mementomictlan + set Fusion + set Cranium Burst (End Phase). Tanpa Creation King (dipakai sebagai material Link S:P), tanpa Combined Creation (masih di Deck).",
+        "note": "Bedakan dengan Veiler: di bawah Droll, Twin TETAP menghancurkan dirinya (float + Akihiron jalan), yang mati hanya bagian add-nya — dan semua add berikutnya (Fusion GY add Bone Party juga mati). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 10,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini dichain ke trigger SS-sendiri Akihiron."
+      },
+      "response": {
+        "title": "Akihiron dibanish sebelum naik — putar lewat Bone Party + S:P",
+        "steps": [
+          {
+            "judul": "Akihiron terbanish sebelum SS sendiri; Twin float SS Goblin tetap jalan",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Field: King + Goblin. GY: Fusion, Shleepy, Ghattic, Twin."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Goblin, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Goblin",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Tidak ada Akihiron untuk dihancurkan — hancurkan Goblin. Mementomictlan trigger (Goblin Lv1 hancur): tidak ada Memento Lv<1 — tidak ada SS."
+          },
+          {
+            "judul": "Bone Party: hancurkan King, SS Angwitch dari Deck",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "King dihancurkan Bone Party. Angwitch search Horned Dragon. (Akihiron terbanish — tidak ada add Fusion.)"
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Angwitch)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama)."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, King",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (tanpa Akihiron)."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan.",
+        "note": "Kalau yang dibanish adalah Goblin (bukan Akihiron), Twin float gagal tapi Akihiron naik — lalu Fusion GY hancurkan Akihiron, Mementomictlan SS Shleepy, Bone Party hancurkan Shleepy SS Angwitch, dan seterusnya; endboard sama (S:P + CC + Mementomictlan)."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 11,
+      "disruption": {
+        "card": "D.D. Crow",
+        "effect": "(Quick Effect): discard kartu ini ke GY, target 1 kartu di GY lawan; banish target itu. Bisa membanish kartu APA SAJA di GY (termasuk Spell Fusion), tanpa memberi body."
+      },
+      "response": {
+        "title": "Fusion di GY dibanish D.D. Crow — lewati efek GY, Goblin ganti peran",
+        "steps": [
+          {
+            "judul": "Tidak ada Fusion GY — lewati langkah 12",
+            "kartu": [],
+            "penjelasan": "Field: King + Goblin + Akihiron. Tangan: Horned + CC."
+          },
+          {
+            "judul": "Goblin efek: hancurkan Akihiron, kirim Dark Blade + Cranium Burst",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Akihiron",
+              "Mementotlan Dark Blade",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Goblin menghancurkan Akihiron (bukan Shleepy — Shleepy tidak di field). Akihiron hancur → add Fusion? Fusion sudah tidak di GY/banished — Akihiron add gagal (tidak ada target). Mementomictlan trigger (Akihiron Lv5 hancur): SS Shleepy (Lv3) dari GY."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Shleepy)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Field: King + Goblin + Shleepy; Horned SS, S:P pakai Horned + Goblin."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (Twin ada di GY)."
+          },
+          {
+            "judul": "End Phase: Mementomictlan set Cranium Burst dari GY",
+            "kartu": [
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Fusion tidak ada di tangan (sudah dibanish Crow dari GY), jadi tidak ada yang di-set dari tangan; End Phase Mementomictlan set Cranium Burst dari GY."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Cranium Burst (End Phase). Tanpa set Fusion.",
+        "note": "KOREKSI: Bystial hanya banish monster LIGHT/DARK — Fusion (Spell) aman dari Bystial. Yang bisa membanish Fusion dari GY adalah D.D. Crow (banish 1 kartu apa pun dari GY lawan) — jadi entri ini sebenarnya D.D. Crow. Respons di bawah ditulis untuk Fusion yang sudah hilang dari GY."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 12,
+      "disruption": {
+        "card": "Ghost Belle & Haunted Mansion",
+        "effect": "Saat kartu/efek aktif yang mencakup: add kartu dari GY ke tangan/Deck/Extra, SS monster dari GY, atau banish kartu dari GY — discard kartu ini; NEGATE aktivasi itu."
+      },
+      "response": {
+        "title": "Belle negasi revive Mementomictlan — lanjut tanpa Shleepy",
+        "steps": [
+          {
+            "judul": "Mementomictlan trigger dinegate — Shleepy tetap di GY",
+            "kartu": [
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Belle menegate aktivasi yang mencakup SS dari GY. Field: King + Goblin. Akihiron sudah hancur (di GY)."
+          },
+          {
+            "judul": "Akihiron ambil Fusion (banished) ke tangan",
+            "kartu": [
+              "Mementotlan Akihiron",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Trigger Akihiron terpisah — resolve normal."
+          },
+          {
+            "judul": "Goblin efek: hancurkan dirinya, kirim Dark Blade + Cranium Burst",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Dark Blade",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Goblin menghancurkan dirinya (tidak ada Shleepy di field)."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + King)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama); S:P pakai Horned + King."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan. End Phase Mementomictlan set Cranium Burst dari GY."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Fusion.",
+        "note": "Belle HANYA bisa dipakai 1x (1 kartu). Kalau Belle dipakai di Mementomictlan, Akihiron add tetap resolve. Kalau Belle dipakai di Akihiron add, Mementomictlan SS tetap resolve — pilih racunmu. Belle TIDAK bisa menghentikan efek GY King (banish = cost) dan TIDAK bisa menghentikan Fusion efek GY (add dari Deck)."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 13,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase."
+      },
+      "response": {
+        "title": "Goblin dinegate — lewati kiriman, langsung Horned + S:P",
+        "steps": [
+          {
+            "judul": "Goblin tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Efek dinegate: Shleepy tidak hancur, Dark Blade + Cranium tidak terkirim."
+          },
+          {
+            "judul": "Bone Party: hancurkan Shleepy, ADD Dark Blade (bebaskan zona)",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Shleepy",
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Zona penuh (King + Goblin + Shleepy) — Horned tidak bisa SS langsung. Bone Party hancurkan Shleepy, ADD Dark Blade ke tangan (mode add, bukan SS)."
+          },
+          {
+            "judul": "SS Horned Dragon",
+            "kartu": [
+              "Mementotlan-Horned Dragon"
+            ],
+            "penjelasan": "Zona sudah kosong 1; Horned SS (GY 3+ nama)."
+          },
+          {
+            "judul": "Link S:P (Horned + Goblin)",
+            "kartu": [
+              "S:P Little Knight",
+              "Mementotlan-Horned Dragon",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "S:P pakai Horned + Goblin."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Akihiron, Shleepy, Goblin",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          },
+          {
+            "judul": "Set Fusion (tanpa set Bone Party)",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set Fusion dari tangan. Set Bone Party HILANG dari endboard (Bone Party terpakai di atas); Cranium tidak di GY — End Phase tidak bisa set Cranium."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation + Mementomictlan + set Fusion (tanpa set Bone Party — terpakai; tanpa set Cranium Burst).",
+        "note": "Ghost Ogre di langkah ini justru TIDAK berdampak (kirim tetap resolve, Goblin hancur tapi Shleepy ganti jadi material S:P — lihat report). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 15,
+      "disruption": {
+        "card": "Book of Moon",
+        "effect": "Quick-Play Spell: target 1 monster face-up di field; ubah ke face-down Defense Position."
+      },
+      "response": {
+        "title": "Horned dibalik face-down — S:P pakai King, Horned jadi body face-down",
+        "steps": [
+          {
+            "judul": "Horned face-down — tidak bisa jadi material Link",
+            "kartu": [
+              "Mementotlan-Horned Dragon"
+            ],
+            "penjelasan": "Link Summon butuh monster face-up. Horned stuck face-down turn ini."
+          },
+          {
+            "judul": "Link S:P (King + Goblin)",
+            "kartu": [
+              "S:P Little Knight",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Korbankan King sebagai material S:P (King hilang dari endboard)."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          },
+          {
+            "judul": "Set Bone Party + Fusion; End Phase set Cranium Burst",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Fusion",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Set dari tangan + End Phase Mementomictlan set Cranium dari GY."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Horned Dragon (face-down) + Mementomictlan + set Bone Party + set Fusion + set Cranium Burst.",
+        "note": "DOUBT: aturan Flip Summon — monster yang di-Special Summon turn ini TIDAK boleh di-Flip Summon di turn yang sama (manual position change). Jadi Horned face-down tidak bisa dipakai untuk S:P turn ini. King yang dikorbankan sebagai material S:P adalah harga yang dibayar."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 16,
+      "disruption": {
+        "card": "Bystial Baldrake",
+        "effect": "Efek ke-2: saat lawan SS monster Ritual/Fusion/Synchro/Xyz/Link, Tribute 1 monster LIGHT/DARK lain, lalu banish monster yang baru di-SS itu."
+      },
+      "response": {
+        "title": "S:P dibanish Baldrake — endboard King + Combined Creation",
+        "steps": [
+          {
+            "judul": "S:P terbanish saat Link Summon",
+            "kartu": [
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Field: King saja. Tangan: CC, Bone Party, Fusion. GY: Ghattic, Twin, Akihiron, Shleepy, Dark Blade, Cranium, Tatsu, Horned, Goblin."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          },
+          {
+            "judul": "Set Bone Party + Fusion; End Phase set Cranium Burst",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Fusion",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Set dari tangan + End Phase Mementomictlan set Cranium dari GY."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation + Mementomictlan + set Bone Party + set Fusion + set Cranium Burst.",
+        "note": "Baldrake tidak bisa membanish Combined Creation (monster Main Deck, bukan Extra Deck). S:P yang terbanish tidak memicu efek apa pun."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Book of Moon",
+        "effect": "Quick-Play Spell: target 1 monster face-up di field; ubah ke face-down Defense Position."
+      },
+      "response": {
+        "title": "Dark Blade dibalik face-down — set pass, coba lagi giliran berikut",
+        "steps": [
+          {
+            "judul": "Dark Blade face-down — efek 2 tidak bisa aktif",
+            "kartu": [
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Monster face-down tidak bisa mengaktifkan efek. Tidak ada kartu lain di tangan (bare line). Pass."
+          },
+          {
+            "judul": "Rencana giliran berikut: Flip Summon, efek 2 SS Angwitch",
+            "kartu": [
+              "Mementotlan Dark Blade",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Flip Summon di giliran berikut, lalu efek 2: hancurkan dirinya, SS Angwitch dari Deck — line lanjut normal dari langkah 3."
+          }
+        ],
+        "end_board": "Mementotlan Dark Blade (face-down) di field, pass. Efek 2 dicoba lagi giliran berikut (Flip Summon lalu aktifkan).",
+        "note": "Nibiru belum hidup di langkah ini (baru 1 summon). Bystial tidak punya target (GY kosong). Droll tidak relevan (tidak ada add)."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Dark Blade saat efek 2 aktif."
+      },
+      "response": {
+        "title": "Efek 2 dinegate — Dark Blade selamat, pass",
+        "steps": [
+          {
+            "judul": "Tidak ada SS Angwitch",
+            "kartu": [
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Efek dinegate: Dark Blade tetap di field, Angwitch tetap di Deck. Tidak ada kartu lain di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Dark Blade di field, pass. Efek 2 dicoba lagi giliran berikut.",
+        "note": "Infinite Impermanence sama. Catatan: efek discard Dark Blade (efek 1) TIDAK dipakai di line ini — langkah 1 memang hanya NS tanpa discard."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Ghost Ogre & Snow Rabbit",
+        "effect": "Saat monster di field aktifkan efek: hancurkan kartu itu. Efek tetap resolve sebisa mungkin."
+      },
+      "response": {
+        "title": "Ogre hancurkan Dark Blade — SS Angwitch kemungkinan gagal, set pass",
+        "steps": [
+          {
+            "judul": "Dark Blade dihancurkan Ogre; SS Angwitch gagal",
+            "kartu": [
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Bagian 'hancurkan dirinya' tidak bisa terjadi (kartu sudah tidak di field) — SS tidak terpenuhi. Field kosong, GY hanya Dark Blade. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Dark Blade di GY, field kosong, pass (versi konservatif).",
+        "note": "DOUBT: apakah SS Angwitch tetap jalan kalau Dark Blade sudah dihancurkan Ogre sebelum resolve? Wording efek 2 Dark Blade: hancurkan dirinya, DAN KALAU BERHASIL SS Angwitch — kalau Ogre menghancurkan Dark Blade duluan, bagian hancur-diri tidak terpenuhi, jadi SS kemungkinan gagal. Kalau ternyata SS tetap jalan, responsnya: lanjut line Angwitch dari langkah 3 (endboard penuh). Wajib dicek di fase build."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS kartu ini dari tangan. Di sini: banish Dark Blade dari GY setelah efek 2 resolve."
+      },
+      "response": {
+        "title": "Dark Blade dibanish setelah SS — line jalan penuh, ganti material",
+        "steps": [
+          {
+            "judul": "Efek 2 resolve normal — Angwitch SS dari Deck",
+            "kartu": [
+              "Mementotlan Dark Blade",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Bystial masuk setelah efek 2 resolve; Dark Blade dibanish dari GY. Angwitch sudah di field."
+          },
+          {
+            "judul": "Lanjut line Angwitch dari langkah 3 (offset +2)",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Angwitch efek 1 search Tatsu, Tatsu kirim 3, Angwitch efek 2 SS Mace, Mace search Fusion."
+          },
+          {
+            "judul": "Fusion: Creation King (Tatsu + Mace + Angwitch dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Substitusi material: Angwitch (bukan Goblin — Goblin dibutuhkan untuk Twin float + langkah Goblin). Angwitch sudah di GY (hancur oleh efek 2-nya sendiri langkah 4)."
+          },
+          {
+            "judul": "Lanjut line normal sampai Twin + float + Fusion GY + Bone Party",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Semua langkah sama seperti line Angwitch."
+          },
+          {
+            "judul": "Goblin efek: hancurkan Shleepy, kirim Tatsunootoshigo ke-2 + Cranium Burst",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Cranium Burst"
+            ],
+            "penjelasan": "Substitusi kiriman: Tatsu ke-2 (bukan Dark Blade yang terbanish)."
+          },
+          {
+            "judul": "SS Horned; Link S:P; SS Combined Creation shuffle Twin, Ghattic, Shleepy, Goblin, Tatsu",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (Tatsu ganti Dark Blade). Set Bone Party + Fusion; End Phase set Cranium."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation + Mementomictlan + set Bone Party + set Fusion + set Cranium Burst (endboard penuh, substitusi material).",
+        "note": "Bystial tidak bisa mencegah efek 2 (Dark Blade sudah di GY saat Bystial bisa menarget). Dampaknya hanya material: Fusion langkah 7 pakai Tatsu + Mace + Angwitch dari GY (bukan Goblin); kiriman langkah 16 ganti Dark Blade dengan Tatsunootoshigo ke-2. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 2,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Angwitch efek 1 (cerminan Angwitch langkah 1)."
+      },
+      "response": {
+        "title": "Search Angwitch mati — set pass",
+        "steps": [
+          {
+            "judul": "Search Tatsu gagal; Angwitch tetap di field",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Efek 1 dinegate. Tidak ada kartu lain di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch di field, pass.",
+        "note": "Sama persis dengan Angwitch langkah 1 (idx0 Veiler). Dark Blade sudah di GY, tidak ada kartu di tangan."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 3,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Tatsu (cerminan Angwitch langkah 2)."
+      },
+      "response": {
+        "title": "Tatsu dinegate — set pass 2 body",
+        "steps": [
+          {
+            "judul": "Tatsu tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Efek dinegate. GY hanya Dark Blade — Angwitch efek 2 tidak punya target Lv2- (Dark Blade Lv4). Pass."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch + Mementotlan Tatsunootoshigo di field, pass.",
+        "note": "Sama persis dengan Angwitch langkah 2 (idx1 Veiler)."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 7,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget King saat Fusion Summon (cerminan Angwitch langkah 6)."
+      },
+      "response": {
+        "title": "King tidak kirim — set pass, King saja",
+        "steps": [
+          {
+            "judul": "King tidak kirim apa-apa",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Efek kirim 3 dinegate. Tidak ada kartu di tangan. Pass dengan King saja."
+          }
+        ],
+        "end_board": "Creation King di field, pass. GY: Dark Blade, Goblin, Shleepy, Fusion.",
+        "note": "Sama persis dengan Angwitch langkah 6 (idx5 Veiler)."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 8,
+      "disruption": {
+        "card": "Nibiru, the Primal Being",
+        "effect": "Tribute semua monster face-up di field, SS Nibiru + Token ke field lawan. Live setelah summon ke-5: NS Dark Blade (1), SS Angwitch (2), SS Tatsu (3), SS Mace (4), Fusion King (5)."
+      },
+      "response": {
+        "title": "Nibiru setelah summon ke-5 — recovery seperti Angwitch",
+        "steps": [
+          {
+            "judul": "King + Ghattic di-Tribute; field tinggal Token",
+            "kartu": [],
+            "penjelasan": "GY: Goblin, Angwitch, Fusion, King ke-2, Akihiron. Tangan: Shleepy."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut seperti recovery Angwitch."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Token, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Token hancur → Mementomictlan trigger SS Akihiron dari GY."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK bisa search Horned (HOPT angwitch:search sudah dipakai). Horned tidak ke tangan."
+          },
+          {
+            "judul": "SS Shleepy; Fusion jadi Twin; Twin add CC + Dark Blade ke-2; float SS Goblin",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Akihiron SS sendiri; Link S:P (Goblin + Akihiron); SS CC shuffle Twin, Shleepy, Akihiron, Goblin, Dark Blade",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Substitusi: Akihiron SS sendiri jadi material S:P ganti Horned (Horned tidak ada di tangan). 5 nama beda (Dark Blade ke-2 dari tangan)."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Fusion.",
+        "note": "DOUBT: sama seperti Angwitch idx6 Nibiru — trigger Mementomictlan pada Token Lv11 dan Fusion GY menghancurkan Token. State GY sama dengan Angwitch (plus Dark Blade ke-1 di GY, jadi nama GY untuk CC lebih banyak). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Goblin saat efek kirim-nya aktif."
+      },
+      "response": {
+        "title": "Goblin dinegate — set pass, Goblin saja",
+        "steps": [
+          {
+            "judul": "Goblin tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Efek dinegate: Ghattic + Fusion tidak terkirim. Tidak ada kartu lain di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Goblin di field, pass. GY kosong — tidak ada modal turn berikut.",
+        "note": "Infinite Impermanence sama. Ini choke point paling awal line Goblin: satu negate di langkah 1 membunuh seluruh line karena tidak ada kartu lain di tangan."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Ghost Ogre & Snow Rabbit",
+        "effect": "Saat monster di field aktifkan efek: hancurkan kartu itu. Efek tetap resolve sebisa mungkin."
+      },
+      "response": {
+        "title": "Goblin hancur sebelum kirim — set pass, field kosong",
+        "steps": [
+          {
+            "judul": "Goblin dihancurkan Ogre; kiriman gagal",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Goblin tidak di field saat resolve — bagian hancur-diri tidak terpenuhi, kiriman tidak terjadi. Tidak ada kartu lain di tangan. Pass."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Goblin saja (Ghattic + Fusion masih di Deck — kiriman gagal).",
+        "note": "DOUBT: efek Goblin 'hancurkan 1 Memento, dan kalau berhasil kirim maks 2 dari Deck' — kalau Goblin sudah dihancurkan Ogre, apakah kiriman tetap jalan? Konservatif: tidak. Kalau ternyata kiriman jalan (seperti kasus Mace/Ogre), line lanjut normal: Ghattic revive ambil Fusion, Fusion Twin, dst. Wajib dicek. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Ghattic dari GY setelah Goblin kirim resolve."
+      },
+      "response": {
+        "title": "Ghattic dibanish sebelum revive — line mati di langkah 2",
+        "steps": [
+          {
+            "judul": "Ghattic terbanish sebelum revive",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic dikirim Goblin, trigger revive aktif, Bystial chain banish — revive gagal. Fusion tidak ke tangan (Ghattic add gagal). Goblin masih di field tapi efeknya sudah terpakai (HOPT). Pass."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Goblin, Fusion (Ghattic terbanish).",
+        "note": "Bystial Druiswurm/Saronir sama; D.D. Crow sama tanpa body. Kalau yang dibanish adalah Goblin (bukan Ghattic), Ghattic revive tetap jalan tapi Fusion langkah 3 gagal (material GY Goblin hilang) — lihat entri berikutnya."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Goblin dari GY setelah Ghattic revive."
+      },
+      "response": {
+        "title": "Goblin dibanish — Fusion tidak punya material ke-2",
+        "steps": [
+          {
+            "judul": "Ghattic revive, ambil Fusion ke tangan",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Revive resolve dulu, Fusion ke tangan. Bystial lalu banish Goblin dari GY."
+          },
+          {
+            "judul": "Fusion langkah 3 gagal — material Goblin hilang",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Fusion butuh 2 monster Memento sebagai material; yang tersedia hanya Ghattic (field) + Goblin (terbanish). Tidak ada material ke-2. Pass dengan Ghattic + Fusion di tangan."
+          }
+        ],
+        "end_board": "Mementotlan Ghattic di field, pass. Tangan: Fusion.",
+        "note": "Varian: D.D. Crow membanish Fusion (Spell) dari GY sebelum Ghattic add — hasilnya: Ghattic revive, ambil Goblin ke tangan; tidak ada Fusion; pass Ghattic + Goblin di tangan."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Ghattic saat efek add-nya aktif (revive sudah resolve)."
+      },
+      "response": {
+        "title": "Ghattic tidak ambil Fusion — set pass",
+        "steps": [
+          {
+            "judul": "Ghattic tetap di field, Fusion tidak ke tangan",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Add dinegate. Fusion tetap di GY. Tidak ada kartu lain di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Ghattic di field, pass. GY: Goblin, Fusion.",
+        "note": "Ghost Belle pada trigger revive (bukan add) hasilnya lebih buruk: revive dinegate, field kosong — lihat entri berikutnya."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Ghost Belle & Haunted Mansion",
+        "effect": "Saat kartu/efek aktif yang mencakup SS monster dari GY — discard kartu ini; NEGATE aktivasi itu."
+      },
+      "response": {
+        "title": "Belle negasi revive Ghattic — line mati total",
+        "steps": [
+          {
+            "judul": "Revive dinegate — Ghattic tetap di GY",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Trigger revive mencakup SS dari GY — Belle menegate aktivasi. Goblin sudah terpakai (HOPT). Tidak ada kartu di tangan. Pass."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Goblin, Ghattic, Fusion.",
+        "note": "Belle adalah jawaban paling bersih untuk line Goblin: satu kartu mematikan seluruh line di langkah 2."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "D.D. Crow",
+        "effect": "(Quick Effect): discard kartu ini ke GY, target 1 kartu di GY lawan; banish target itu. Bisa membanish kartu APA SAJA di GY (termasuk Spell Fusion), tanpa memberi body."
+      },
+      "response": {
+        "title": "Fusion dibanish Crow sebelum diambil — set pass",
+        "steps": [
+          {
+            "judul": "Fusion terbanish dari GY — Ghattic add gagal",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic revive resolve, tapi target add (Fusion) sudah tidak ada. Tidak ada Fusion di tangan. Pass dengan Ghattic."
+          }
+        ],
+        "end_board": "Mementotlan Ghattic di field, pass. GY: Goblin.",
+        "note": "KOREKSI: Bystial hanya banish monster LIGHT/DARK — Fusion (Spell) aman dari Bystial. Yang bisa: D.D. Crow (banish 1 kartu apa pun dari GY)."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 3,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Twin saat efek add-nya aktif."
+      },
+      "response": {
+        "title": "Twin dinegate — putar lewat Bone Party + Dark Blade + Mace ke King",
+        "steps": [
+          {
+            "judul": "Twin tetap di field, tidak ada Shleepy/Tatsu",
+            "kartu": [
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Efek dinegate. Field: Twin. Tangan kosong. GY: Ghattic, Goblin, Shleepy? — lihat state: GY Goblin, Fusion, Ghattic."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Twin, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Twin hancur → float SS Ghattic dari GY."
+          },
+          {
+            "judul": "Dark Blade efek 2: hancurkan dirinya, SS Angwitch dari Deck",
+            "kartu": [
+              "Mementotlan Dark Blade",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Angwitch (bukan Mace) — rute pengganti terverifikasi."
+          },
+          {
+            "judul": "Angwitch search Tatsu; SS Tatsu, kirim Goblin + Mace + Shleepy",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin",
+              "Mementotlan Mace",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Angwitch search Tatsu dari Deck; SS Tatsu, hancurkan dirinya, kirim Goblin + Mace + Shleepy (1+1+3=5)."
+          },
+          {
+            "judul": "Angwitch efek 2: hancurkan dirinya, SS Mace dari GY",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Angwitch hancurkan dirinya, SS Mace dari GY."
+          },
+          {
+            "judul": "Mace efek: hancurkan dirinya, search Fusion",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Fusion ke tangan."
+          },
+          {
+            "judul": "Fusion: Creation King (Ghattic + Dark Blade + Tatsu dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Material GY: Ghattic + Dark Blade + Tatsu (bukan Ghattic + Dark Blade + Mace seperti draf lama — Mace dipakai untuk search Fusion)."
+          },
+          {
+            "judul": "King kirim King ke-2 + Akihiron + Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim 3 nama dari Deck ke GY (CC dari Deck, bukan Extra)."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Goblin, Mace, Shleepy, Angwitch, Akihiron",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (sesuai rute pengganti)."
+          },
+          {
+            "judul": "Endboard: King + CC + Mementomictlan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Tanpa S:P, tanpa set (Bone Party + Fusion sudah terpakai)."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation + Mementomictlan.",
+        "note": "DOUBT: rantai panjang (10 langkah substitusi) — wajib dicek simulator. Tanpa Twin add, Horned/CC harus dicari lewat Bone Party + Dark Blade + Mace (rantai pengganti). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 3,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah add pertama resolve, sisa turn tidak boleh add kartu dari Deck ke tangan. Twin add berhasil (Shleepy + Tatsu), lalu Droll aktif."
+      },
+      "response": {
+        "title": "Droll setelah Twin add — King + Ghattic + CC, tanpa Mementomictlan",
+        "steps": [
+          {
+            "judul": "Twin add berhasil (Shleepy + Tatsu), lalu Droll aktif",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Shleepy",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Droll hanya bisa aktif setelah add resolve."
+          },
+          {
+            "judul": "Twin float SS Ghattic; SS Shleepy; Fusion jadi King",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Lanjut normal sampai King."
+          },
+          {
+            "judul": "King kirim King ke-2 + Akihiron + Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim Deck ke GY legal di bawah Droll."
+          },
+          {
+            "judul": "King ke-2 add Mementomictlan GAGAL (Droll); Fusion GY add Bone Party GAGAL (Droll)",
+            "kartu": [],
+            "penjelasan": "Kedua add dari Deck terblokir. Tidak ada Mementomictlan, tidak ada Bone Party."
+          },
+          {
+            "judul": "SS Tatsu + Ghattic revive DILEWATI (ilegal)",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Mace",
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Tatsu sudah jadi material King (di GY, bukan tangan) dan Ghattic di GY tidak dikirim efek monster — langkah draf ini tidak legal."
+          },
+          {
+            "judul": "King efek GY add Mementomictlan GAGAL; Fusion GY add Bone Party GAGAL (Droll)",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Kedua add dari Deck terblokir Droll. King TIDAK dihancurkan."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Tatsu, Shleepy, Ghattic, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation. Tanpa Mementomictlan, tanpa set, tanpa Ghattic di field.",
+        "note": "DOUBT: urutan float + SS Tatsu + Ghattic revive di bawah Droll; King efek GY add Mementomictlan dan Fusion GY add Bone Party sama-sama terblokir Droll. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 5,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Shleepy saat efek Fusion-nya aktif."
+      },
+      "response": {
+        "title": "Shleepy tidak jadi King — putar ke Angwitch + S:P saja",
+        "steps": [
+          {
+            "judul": "Shleepy tetap di field, tidak jadi King",
+            "kartu": [
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Efek Fusion Shleepy dinegate. Field: Ghattic + Shleepy. Tangan: Tatsu."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Ghattic, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Ghattic",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Ghattic hancur oleh efek Spell — tidak ada revive (Ghattic hanya revive kalau dikirim oleh efek MONSTER Memento)."
+          },
+          {
+            "judul": "Bone Party: hancurkan Shleepy, SS Angwitch dari Deck",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Shleepy",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Angwitch search Horned Dragon."
+          },
+          {
+            "judul": "SS Tatsu, hancurkan dirinya, kirim Mace + Dark Blade",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin",
+              "Mementotlan Mace",
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Tatsu kirim Mace (1) + Dark Blade (4) = 5. Bukan Goblin + Ghattic — keduanya sudah di GY dan Deck hanya punya 1 copy tiap kartu."
+          },
+          {
+            "judul": "Ghattic TIDAK revive",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Ghattic dihancurkan efek Spell (Fusion GY), bukan efek monster Memento — tidak ada revive. Ghattic tetap di GY."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Angwitch + Horned)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "S:P pakai Angwitch + Horned. Ghattic tidak ada di field."
+          },
+          {
+            "judul": "Combined Creation tidak bisa naik",
+            "kartu": [],
+            "penjelasan": "King tidak pernah naik, jadi CC masih di Deck — tidak ada di tangan/GY."
+          }
+        ],
+        "end_board": "S:P Little Knight saja. Tanpa Ghattic, tanpa Mementomictlan, tanpa Combined Creation (King tidak pernah naik).",
+        "note": "DOUBT: rantai ini dikoreksi dari draf awal (versi lama salah mengklaim CC bisa naik dan salah mengklaim Tatsu tidak ada di tangan — Tatsu ADA di tangan menurut combo_states). King tidak pernah naik, jadi CC tetap di Deck dan Mementomictlan tidak pernah diambil. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 7,
+      "disruption": {
+        "card": "D.D. Crow",
+        "effect": "(Quick Effect): discard kartu ini ke GY, target 1 kartu di GY lawan; banish target itu. Bisa membanish kartu APA SAJA di GY (termasuk Spell Fusion), tanpa memberi body."
+      },
+      "response": {
+        "title": "Fusion di GY dibanish Crow — lewati Bone Party, CC langsung naik",
+        "steps": [
+          {
+            "judul": "Tidak ada Fusion GY — lewati langkah 8 (Bone Party tidak ke tangan)",
+            "kartu": [],
+            "penjelasan": "Field: King saja. GY sarat nama, CC ada di GY (dikirim King langkah 7)."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Tatsu, Shleepy, Ghattic, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Pilih 5 nama beda dari GY: Twin, Tatsu, Shleepy, Ghattic, Dark Blade."
+          },
+          {
+            "judul": "Endboard: King + CC",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Tanpa Bone Party, tanpa set."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation. Tanpa Mementomictlan, tanpa set Bone Party.",
+        "note": "KOREKSI: Bystial hanya banish monster — Fusion (Spell) aman dari Bystial. D.D. Crow yang bisa membanish Fusion dari GY."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 1,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase."
+      },
+      "response": {
+        "title": "Tatsu dinegate — set pass, Tatsu saja",
+        "steps": [
+          {
+            "judul": "Tatsu tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Efek dinegate: tidak ada yang hancur, tidak ada yang terkirim. Tidak ada kartu di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Tatsunootoshigo di field, pass. Tangan kosong — tidak ada Normal Summon lain. Turn berikut efek Tatsu (HOPT reset) bisa dicoba lagi.",
+        "note": "Infinite Impermanence sama. Line Tatsu adalah line 1-kartu (tangan awal hanya Tatsu) — satu negate di langkah 2 membunuh seluruh line."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 1,
+      "disruption": {
+        "card": "Ghost Ogre & Snow Rabbit",
+        "effect": "Saat monster di field aktifkan efek: hancurkan kartu itu. Efek tetap resolve sebisa mungkin."
+      },
+      "response": {
+        "title": "Tatsu hancur sebelum kirim — set pass, field kosong",
+        "steps": [
+          {
+            "judul": "Tatsu dihancurkan Ogre; kiriman gagal",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Target hancur (dirinya) sudah hilang saat resolve — kiriman tidak terjadi. Tangan kosong. Pass."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Tatsunootoshigo.",
+        "note": "DOUBT: sama seperti Angwitch idx1 Ogre — apakah kiriman Tatsu gagal kalau target hancur sudah hilang ('and if you do')? Konservatif: gagal. Kalau ternyata kiriman jalan, lanjut seperti line normal minus Ghattic (Ghattic revive tetap jalan dari GY)."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 1,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Ghattic dari GY setelah kiriman Tatsu resolve."
+      },
+      "response": {
+        "title": "Ghattic dibanish sebelum revive — line mati di langkah 2",
+        "steps": [
+          {
+            "judul": "Ghattic terbanish sebelum revive",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic dikirim Tatsu, trigger revive aktif, Bystial chain banish — revive gagal. Mace tetap di GY (efeknya field-only). Tangan kosong. Pass."
+          }
+        ],
+        "end_board": "Field kosong, pass. GY: Tatsunootoshigo, Goblin, Mace (3 nama — Shleepy tidak pernah terkirim).",
+        "note": "Kalau yang dibanish adalah Mace (bukan Ghattic), Ghattic revive ambil Goblin — lihat entri berikutnya. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 1,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Mace dari GY setelah kiriman Tatsu resolve."
+      },
+      "response": {
+        "title": "Mace dibanish — pivot lewat Goblin, mentok di Ghattic",
+        "steps": [
+          {
+            "judul": "Ghattic revive, ambil Goblin (bukan Mace — Mace terbanish)",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Ghattic revive dari GY, ambil Goblin ke tangan."
+          },
+          {
+            "judul": "Normal Summon Goblin; Goblin efek: hancurkan Ghattic, kirim Shleepy + Dark Blade",
+            "kartu": [
+              "Mementotlan Goblin",
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy",
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Goblin menghancurkan Ghattic, kirim 2 nama dari Deck."
+          },
+          {
+            "judul": "Ghattic revive lagi — add sudah HOPT, tidak ada add ke-2; pass dengan Goblin + Ghattic",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic dikirim oleh efek monster Memento (Goblin) — revive lagi, tapi efek add-nya sudah terpakai turn ini. Goblin TETAP di field (efeknya menghancurkan Ghattic, bukan dirinya)."
+          }
+        ],
+        "end_board": "Goblin + Ghattic di field, pass. GY: Tatsunootoshigo, Shleepy, Dark Blade (Mace terbanish).",
+        "note": "DOUBT: Ghattic add HOPT — add ke-2 (setelah revive ke-2) diasumsikan TIDAK bisa. Kalau ternyata add Ghattic bisa dipakai 2x/turn (bukan HOPT), Goblin bisa ambil Shleepy dan line berlanjut. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 2,
+      "disruption": {
+        "card": "Book of Moon",
+        "effect": "Quick-Play Spell: target 1 monster face-up di field; ubah ke face-down Defense Position. Di sini menarget Mace sesudah Normal Summon."
+      },
+      "response": {
+        "title": "Mace dibalik face-down — set pass, coba lagi giliran berikut",
+        "steps": [
+          {
+            "judul": "Mace face-down — efek tidak bisa aktif",
+            "kartu": [
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Monster face-down tidak bisa mengaktifkan efek. Tidak ada kartu di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Ghattic + Mementotlan Mace (face-down) di field, pass. Coba lagi giliran berikut (Flip Summon Mace, efek search Fusion).",
+        "note": "DOUBT: aturan Flip Summon untuk monster yang di-Normal Summon di turn yang sama — diasumsikan tidak bisa di-Flip Summon di turn yang sama (manual position change)."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 3,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Mace saat efek search-nya aktif."
+      },
+      "response": {
+        "title": "Search Mace mati — set pass 2 body",
+        "steps": [
+          {
+            "judul": "Mace tetap di field, tidak ada Fusion",
+            "kartu": [
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Efek dinegate: Mace tidak hancur, tidak search. Tidak ada kartu di tangan. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Ghattic + Mementotlan Mace di field, pass. Turn berikut efek Mace (HOPT reset) bisa dicoba lagi.",
+        "note": "Infinite Impermanence sama. Ghost Ogre di langkah ini justru TIDAK fatal — search tetap resolve (lihat entri berikutnya)."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 3,
+      "disruption": {
+        "card": "Ghost Ogre & Snow Rabbit",
+        "effect": "Saat monster di field aktifkan efek: hancurkan kartu itu. Efek tetap resolve."
+      },
+      "response": {
+        "title": "Search tetap jalan — lanjut line penuh",
+        "steps": [
+          {
+            "judul": "Mace hancur, Fusion tetap ke tangan",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Ogre menghancurkan Mace tapi search resolve. Ghattic hancur oleh efek Mace, lalu revive ambil Goblin."
+          },
+          {
+            "judul": "Fusion: Creation King (Ghattic + Mace + Tatsu dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Material GY boleh dipakai (Ghattic hancur oleh efek kartu turn ini)."
+          },
+          {
+            "judul": "King kirim King ke-2 + Akihiron + Shleepy; King ke-2 banish, add Mementomictlan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Akihiron",
+              "Mementotlan Shleepy",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut seperti line normal."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Akihiron SS sendiri; Mementomictlan SS Goblin."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch search Horned Dragon."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Angwitch + Goblin)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Combined Creation + Dark Blade; float SS Ghattic",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Ghattic); SS CC shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY. Set Bone Party."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Bone Party.",
+        "note": "DOUBT: urutan trigger langkah 8-9 (Fusion GY + Bone Party) dan material King (Goblin dari GY)."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 3,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Ghattic dari GY, dichain ke trigger revive sesudah efek Mace."
+      },
+      "response": {
+        "title": "Ghattic dibanish setelah Mace — Twin naik tapi mentok, field kosong",
+        "steps": [
+          {
+            "judul": "Ghattic terbanish — revive gagal",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Mace menghancurkan Ghattic, trigger revive aktif, Bystial chain banish. Fusion tetap ke tangan (search Mace resolve)."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Tatsu + Goblin dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Material GY boleh dipakai (Ghattic hancur oleh efek kartu turn ini)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Shleepy + Tatsunootoshigo ke-2",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Shleepy",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin float gagal — GY kosong monster",
+            "kartu": [],
+            "penjelasan": "Semua monster Memento sudah terpakai (Tatsu + Goblin jadi material, Ghattic terbanish)."
+          },
+          {
+            "judul": "SS Tatsu ke-2 — TANPA efek kirim (HOPT Tatsu sudah dipakai)",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin",
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Tatsu ke-2 hanya body; efek kirimnya tidak bisa dipakai karena Tatsu pertama sudah memakainya turn ini."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Shleepy, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Shleepy",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Shleepy hancur — tidak ada trigger."
+          },
+          {
+            "judul": "Bone Party: hancurkan Mace, SS Angwitch; Angwitch search Horned; Link S:P (Horned + Angwitch)",
+            "kartu": [],
+            "penjelasan": "Mace TETAP di field sampai di sini (tidak jadi material King) — Bone Party menghancurkannya untuk SS Angwitch. S:P pakai Horned + Angwitch."
+          }
+        ],
+        "end_board": "Tatsunootoshigo ke-2 + S:P Little Knight. Tanpa Mementomictlan, tanpa Combined Creation (CC tetap di Deck).",
+        "note": "DOUBT: Fusion ke Twin memakai Tatsu + Goblin dari GY — material GY butuh monster sendiri hancur oleh efek kartu turn ini (Ghattic hancur oleh Mace — terpenuhi). Bone Party tidak bisa dipakai karena tidak ada monster Memento di tangan/field saat itu. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 7,
+      "disruption": {
+        "card": "D.D. Crow",
+        "effect": "(Quick Effect): discard kartu ini ke GY, target 1 kartu di GY lawan; banish target itu. Di sini: banish Fusion (Spell) dari GY sebelum langkah 8."
+      },
+      "response": {
+        "title": "Fusion di GY dibanish Crow — tanpa Bone Party, pass King",
+        "steps": [
+          {
+            "judul": "Tidak ada Fusion GY — lewati langkah 8 (Bone Party tidak ke tangan)",
+            "kartu": [],
+            "penjelasan": "Field: King saja. Tangan: Goblin. GY: Ghattic, Mace, Fusion (terbanish), Akihiron, Shleepy."
+          },
+          {
+            "judul": "Tidak ada jalan ke Twin — pass King + Mementomictlan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Tidak ada Fusion di tangan/GY, tidak ada Bone Party. Goblin di tangan bisa di-Normal Summon giliran berikut."
+          }
+        ],
+        "end_board": "Creation King + Mementomictlan, pass. Akihiron tetap di GY (King tidak dihancurkan).",
+        "note": "Bystial TIDAK bisa membanish Fusion (Spell) — hanya D.D. Crow. Kalau yang dibanish adalah Akihiron (bukan Fusion), Fusion GY tetap jalan tapi Akihiron tidak bisa SS — line tetap lanjut sampai Bone Party, endboard S:P + CC + Mementomictlan (tanpa King)."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 8,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Akihiron dari GY, dichain ke trigger add-nya sesudah Bone Party."
+      },
+      "response": {
+        "title": "Akihiron dibanish sebelum add — Goblin + S:P, tanpa Combined Creation",
+        "steps": [
+          {
+            "judul": "Akihiron terbanish — add Fusion gagal",
+            "kartu": [
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Bone Party sudah menghancurkan Akihiron dan SS Angwitch; trigger add Akihiron aktif dari GY, Bystial chain banish Akihiron — add gagal."
+          },
+          {
+            "judul": "Angwitch (SS Bone Party) search Horned Dragon",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan-Horned Dragon"
+            ],
+            "penjelasan": "Angwitch dari Bone Party search Horned Dragon."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Angwitch)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama). Field: Goblin + S:P."
+          },
+          {
+            "judul": "Combined Creation tetap di Deck",
+            "kartu": [],
+            "penjelasan": "Twin tidak pernah naik (Fusion kedua tidak ke tangan), jadi CC tidak pernah di-add."
+          }
+        ],
+        "end_board": "Mementotlan Goblin + S:P Little Knight + Mementomictlan. Combined Creation tetap di Deck.",
+        "note": "Kalau yang dibanish adalah Fusion (banished) — tidak mungkin, Bystial hanya banish dari GY, bukan banished. Kalau Bystial membanish Goblin di titik ini, Bone Party SS Angwitch tetap jalan tapi tidak ada Goblin di field — endboard S:P + Mementomictlan saja."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 0,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. PENTING: Veiler TIDAK BISA di-chain ke Forbidden Droplet kalau biaya yang dibuang adalah monster — lawan tidak bisa mengaktifkan efek monster sebagai respons ke Droplet."
+      },
+      "response": {
+        "title": "Droplet biaya monster — Veiler tidak bisa chain, OTK jalan",
+        "steps": [
+          {
+            "judul": "Droplet resolve — negate 1 efek monster lawan, ATK-nya setengah",
+            "kartu": [
+              "Forbidden Droplet",
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Buang Dark Blade (monster) sebagai biaya. Lawan tidak bisa chain Veiler/Imperm ke Droplet ini."
+          },
+          {
+            "judul": "Lanjut line Angwitch dari langkah 2",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "NS Angwitch, search Tatsu, dan seterusnya seperti line OTK."
+          }
+        ],
+        "end_board": "Lanjut line OTK penuh (lihat combo asli): serang langsung Combined Creation 5000 + Creation King 3000 = 8000 (OTK).",
+        "note": "Ini entri pengajaran: Droplet dengan biaya monster melindungi aktivasi Droplet dari Veiler/Imperm. Kalau biaya yang dibuang adalah Spell/Trap, lawan masih bisa chain efek monster. Kalau lawan punya Droplet sendiri, ia bisa chain Droplet ke Droplet kita (biaya monster juga memblokir respons monster, tapi Droplet adalah Spell)."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 0,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Dark Blade (biaya Droplet) dari GY."
+      },
+      "response": {
+        "title": "Dark Blade (biaya Droplet) dibanish — OTK tetap jalan",
+        "steps": [
+          {
+            "judul": "Dark Blade terbanish — tidak ada dampak ke line",
+            "kartu": [
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Dark Blade sudah terpakai sebagai biaya Droplet. Lanjut line Angwitch."
+          },
+          {
+            "judul": "Lanjut line OTK penuh; CC shuffle ganti Dark Blade dengan Goblin",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Saat SS CC, shuffle Twin, Ghattic, Shleepy, Tatsu, Goblin (bukan Dark Blade yang terbanish)."
+          }
+        ],
+        "end_board": "OTK tetap jalan: serang langsung Combined Creation 5000 + Creation King 3000 = 8000.",
+        "note": "Bystial memberi body 2500 ke lawan — tapi OTK menyerang langsung (Akihiron efek direct attack), jadi body itu tidak menghalangi. Kalau lawan punya monster lain di field, serang langsung tetap jalan selama Akihiron aktif."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 1,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Angwitch efek 1 (cerminan Angwitch langkah 1)."
+      },
+      "response": {
+        "title": "Search Angwitch mati — OTK gagal, set pass",
+        "steps": [
+          {
+            "judul": "Search Tatsu gagal; Angwitch tetap di field",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Efek 1 dinegate. GY: Droplet + Dark Blade. Pass."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch di field, pass. OTK gagal — grind ke giliran berikut.",
+        "note": "Droplet sudah terpakai (biaya Dark Blade), jadi tidak ada lagi board breaker di tangan."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 2,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Tatsu (cerminan Angwitch langkah 2)."
+      },
+      "response": {
+        "title": "Tatsu dinegate — OTK gagal, set pass 2 body",
+        "steps": [
+          {
+            "judul": "Tatsu tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Efek dinegate. GY: Droplet + Dark Blade — Angwitch efek 2 tidak punya target Lv2- (Dark Blade Lv4). Pass."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch + Mementotlan Tatsunootoshigo di field, pass. OTK gagal.",
+        "note": "Sama seperti Angwitch langkah 2 (idx1 Veiler)."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 7,
+      "disruption": {
+        "card": "Nibiru, the Primal Being",
+        "effect": "Tribute semua monster face-up di field, SS Nibiru + Token ke field lawan. Live setelah summon ke-5: NS Angwitch (1), SS Tatsu (2), SS Mace (3), Fusion King (4), Ghattic revive (5)."
+      },
+      "response": {
+        "title": "Nibiru setelah summon ke-5 — recovery ke S:P + CC, OTK gagal",
+        "steps": [
+          {
+            "judul": "King + Ghattic di-Tribute; field tinggal Token",
+            "kartu": [],
+            "penjelasan": "GY: Droplet, Dark Blade, Goblin, Fusion, King ke-2, Akihiron. Tangan: Shleepy."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut seperti recovery Angwitch."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan Token, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Token hancur → Mementomictlan trigger SS Akihiron dari GY."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK bisa search Horned (HOPT angwitch:search sudah dipakai). Horned tidak ke tangan."
+          },
+          {
+            "judul": "SS Shleepy; Fusion jadi Twin; Twin add CC + Dark Blade ke-2; float SS Goblin",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon",
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementotlan Dark Blade",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Akihiron SS sendiri; Link S:P (Goblin + Akihiron); SS CC shuffle Twin, Shleepy, Akihiron, Goblin, Dark Blade",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Substitusi: Akihiron SS sendiri jadi material S:P ganti Horned (Horned tidak ada di tangan). 5 nama beda (Dark Blade ke-2 dari tangan)."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set dari tangan. OTK gagal — tidak ada King untuk serang 3000."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Fusion. OTK gagal (King ter-Tribute).",
+        "note": "DOUBT: sama seperti Angwitch idx6 Nibiru — trigger Mementomictlan pada Token Lv11 dan Fusion GY menghancurkan Token. Droplet sudah terpakai, jadi tidak ada lagi board breaker. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 16,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah add pertama resolve, sisa turn tidak boleh add kartu dari Deck ke tangan. Di sini: Bone Party mode ADD (ambil Angwitch ke-2) terblokir."
+      },
+      "response": {
+        "title": "Droll blokir Bone Party add — pakai mode SS, OTK gagal",
+        "steps": [
+          {
+            "judul": "Bone Party mode ADD terblokir Droll — pakai mode SS",
+            "kartu": [
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Bone Party hancurkan Goblin DULU (field tinggal King), baru SS Angwitch ke-2 dari Deck (SS dari Deck legal di bawah Droll)."
+          },
+          {
+            "judul": "Akihiron SS sendiri",
+            "kartu": [
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Goblin hancur oleh efek kartu selagi Akihiron di GY — Akihiron SS sendiri. Field: King + Angwitch + Akihiron (zona penuh)."
+          },
+          {
+            "judul": "Link S:P (Angwitch + Akihiron)",
+            "kartu": [
+              "S:P Little Knight",
+              "Mementotlan Angwitch",
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Korbankan Angwitch + Akihiron untuk S:P — zona kosong 2."
+          },
+          {
+            "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY. CC naik, tapi Akihiron sudah jadi material — efek direct attack-nya hilang."
+          },
+          {
+            "judul": "OTK gagal — serang normal saja",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "CC 5000 + King 3000 menyerang monster lawan (bukan langsung). Kalau field lawan kosong setelah Droplet, tetap 8000 damage — tapi itu bukan lagi OTK terencana."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation + Mementomictlan. OTK gagal (Akihiron jadi material Link, efek direct attack hilang).",
+        "note": "Urutan zona terverifikasi simulator: Bone Party menghancurkan Goblin dulu (field tinggal King), SS Angwitch ke-2 (zona ke-2); Akihiron SS sendiri mengisi zona ke-3 (King + Angwitch + Akihiron). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 17,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Akihiron dari GY, dichain ke trigger SS-sendiri."
+      },
+      "response": {
+        "title": "Akihiron dibanish — OTK hanya kalau field lawan kosong",
+        "steps": [
+          {
+            "judul": "Akihiron terbanish sebelum SS sendiri",
+            "kartu": [
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Trigger SS-sendiri Akihiron aktif (Goblin hancur oleh Bone Party), Bystial chain banish Akihiron — SS gagal."
+          },
+          {
+            "judul": "Lanjut line: SS Combined Creation dari tangan",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "CC shuffle 5 nama dari GY/tangan. Field: King + CC."
+          },
+          {
+            "judul": "Serang langsung CC 5000 + King 3000 — hanya kalau field lawan kosong",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Tanpa efek direct attack Akihiron, serangan langsung hanya mungkin kalau lawan tidak punya monster."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation + Mementomictlan. OTK tetap jalan HANYA kalau field lawan kosong (CC 5000 + King 3000 serang langsung).",
+        "note": "Kalau lawan masih punya monster di field, OTK gagal total (tidak ada direct attack tanpa Akihiron). Droplet sudah terpakai di langkah 1."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 19,
+      "disruption": {
+        "card": "Book of Moon",
+        "effect": "Quick-Play Spell: target 1 monster face-up di field; ubah ke face-down Defense Position. Di sini menarget Combined Creation sebelum Battle Phase."
+      },
+      "response": {
+        "title": "CC dibalik face-down sebelum Battle Phase — OTK gagal",
+        "steps": [
+          {
+            "judul": "CC face-down — tidak bisa menyerang",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Monster face-down tidak bisa menyerang. Akihiron efek direct attack tetap aktif untuk dirinya sendiri (dia face-up), tapi Akihiron ATK-nya kecil — OTK 8000 tidak tercapai."
+          },
+          {
+            "judul": "Serang dengan King (3000) saja",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "King menyerang (monster lawan atau langsung kalau field kosong). Pass dengan CC face-down + King."
+          }
+        ],
+        "end_board": "Creation King + Akihiron + Combined Creation (face-down) + Mementomictlan. OTK gagal — serang dengan King (3000) saja.",
+        "note": "Book of Moon bisa dichain kapan saja sebelum Battle Phase. Kalau lawan menunggu sampai Battle Phase dimulai, CC sudah menyerang — timing adalah segalanya di sini."
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 1,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Tatsu (langkah 2 line Dugares)."
+      },
+      "response": {
+        "title": "Tatsu dinegate — putar lewat Twin + Bone Party + Mace ke King",
+        "steps": [
+          {
+            "judul": "Tatsu tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Efek dinegate. Tangan: Dark Blade, Fusion, Bone Party. Field: Angwitch + Tatsu."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Angwitch + Tatsu di field)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Fusion dari tangan, material 2 monster di field."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Shleepy + Goblin",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Shleepy",
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Twin add resolve (Veiler sudah terpakai)."
+          },
+          {
+            "judul": "Twin float gagal — GY kosong monster",
+            "kartu": [],
+            "penjelasan": "Tidak ada monster Memento di GY (Tatsu + Angwitch jadi material Fusion, ter-shuffle ke Deck)."
+          },
+          {
+            "judul": "SS Shleepy dari tangan",
+            "kartu": [
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Twin hancur oleh efek kartu turn ini — Shleepy SS dari tangan."
+          },
+          {
+            "judul": "Bone Party: hancurkan Shleepy, SS Mace dari Deck",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Shleepy",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Mace (Lv1) SS Defense."
+          },
+          {
+            "judul": "Mace efek: hancurkan dirinya, search Fusion ke-2",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Fusion ke-2 ke tangan."
+          },
+          {
+            "judul": "Fusion ke-2: Creation King (Twin + Angwitch + Tatsu dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Material GY boleh dipakai (Twin hancur oleh efek kartu turn ini)."
+          },
+          {
+            "judul": "King kirim King ke-2 + Akihiron + Ghattic",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Akihiron",
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Kirim 3 nama dari Deck ke GY."
+          },
+          {
+            "judul": "Ghattic revive, ambil Shleepy dari GY",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Ghattic dikirim oleh efek monster Memento (King) — revive, ambil Shleepy."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Shleepy TIDAK bisa SS lagi (HOPT shleepy:ss sudah terpakai) — pass",
+            "kartu": [
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Langkah akhir draf dibuang: Shleepy sudah SS sekali dari tangan (langkah 4). Pass dengan Shleepy di tangan."
+          }
+        ],
+        "end_board": "Creation King + Mementotlan Ghattic + Mementomictlan di field, pass. Tangan: Shleepy, Dark Blade, Goblin.",
+        "note": "DOUBT: rantai panjang; syarat material GY Fusion ke-2 (monster sendiri hancur oleh efek kartu turn ini — Twin hancur oleh efeknya sendiri, terpenuhi). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 3,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Goblin (langkah 4 line Dugares)."
+      },
+      "response": {
+        "title": "Goblin dinegate — putar lewat Twin + Mace + King, tanpa Robin",
+        "steps": [
+          {
+            "judul": "Goblin tetap di field, tidak ada kiriman",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Efek dinegate. Tangan: Dark Blade, Fusion, Bone Party. GY: Tatsu, Mace, Shleepy, Angwitch."
+          },
+          {
+            "judul": "Fusion: Twin Dragon (Goblin + Tatsu dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Material GY boleh dipakai (Angwitch hancur oleh efek kartu turn ini — efek 2 Angwitch)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Ghattic",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Ghattic",
+              "Mementotlan Akihiron"
+            ],
+            "penjelasan": "Twin add Horned + Ghattic — Horned dari sini (Angwitch ke-2 TIDAK bisa search Horned, HOPT sudah dipakai langkah 1). Akihiron masuk GY lewat King send."
+          },
+          {
+            "judul": "Twin float: SS Mace dari GY",
+            "kartu": [
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Mace (Lv1) dari GY."
+          },
+          {
+            "judul": "Mace efek: hancurkan dirinya, search Fusion ke-2",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Fusion ke-2 ke tangan."
+          },
+          {
+            "judul": "Fusion ke-2: Creation King (Twin + Shleepy + Angwitch dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Material GY: Twin + Shleepy + Angwitch (Goblin + Tatsu hasil Fusion ke-1 sudah di-shuffle ke Deck)."
+          },
+          {
+            "judul": "King kirim King ke-2 + Cranium Burst + Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Cranium Burst",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim 3 nama dari Deck ke GY (CC dari Deck)."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Bone Party: hancurkan Dark Blade ke-1 di tangan, SS Angwitch ke-2 dari Deck",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Dark Blade",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK search Horned (HOPT) — Horned sudah di tangan dari Twin add."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Angwitch ke-2)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama)."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Ghattic, Horned, Mace, Akihiron, Dark Blade",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda (sesuai sim)."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation + Mementomictlan. Tanpa Robin, tanpa Dugares.",
+        "note": "DOUBT: rantai panjang; Akihiron ada di tangan (hasil Twin add) — dipakai sebagai salah satu dari 5 nama CC. Zona: setelah Bone Party, field King + Angwitch ke-2; Horned SS mengisi zona ke-3; S:P pakai Horned + Angwitch ke-2. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 5,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah add pertama resolve, sisa turn tidak boleh add kartu dari Deck ke tangan. Twin add berhasil (Horned + Tatsu ke-2), lalu Droll aktif."
+      },
+      "response": {
+        "title": "Droll setelah Twin add — King + S:P + CC, tanpa Mementomictlan",
+        "steps": [
+          {
+            "judul": "Twin add berhasil (Horned + Tatsu ke-2), lalu Droll aktif",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan-Horned Dragon",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Droll hanya bisa aktif setelah add resolve."
+          },
+          {
+            "judul": "Twin float SS Mace; Mace efek: hancurkan dirinya — search GAGAL (Droll)",
+            "kartu": [
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Mace menghancurkan dirinya, tapi search Fusion ke-2 dari Deck terblokir Droll. Tidak ada Fusion ke-2."
+          },
+          {
+            "judul": "Fusion (tangan) → Creation King",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Fusion dari tangan (copy pertama, belum terpakai). Material: Twin + Ghattic + Akihiron dari GY (Twin hancur oleh efeknya sendiri turn ini, jadi material GY legal)."
+          },
+          {
+            "judul": "King kirim King ke-2 + Cranium Burst + Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Cranium Burst",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim Deck ke GY legal di bawah Droll."
+          },
+          {
+            "judul": "King ke-2 add Mementomictlan GAGAL (Droll)",
+            "kartu": [],
+            "penjelasan": "Add dari Deck terblokir. Tidak ada Mementomictlan."
+          },
+          {
+            "judul": "Bone Party: hancurkan Dark Blade ke-1 di tangan, SS Angwitch ke-2 dari Deck",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Dark Blade",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "SS dari Deck legal di bawah Droll (search Angwitch ke-2 terblokir Droll)."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Angwitch ke-2)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned dari tangan (hasil Twin add)."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Ghattic, Shleepy, Akihiron, Mace",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation. Tanpa Mementomictlan, tanpa Robin/Dugares.",
+        "note": "King efek GY add Mementomictlan dan Fusion efek GY add Bone Party sama-sama terblokir Droll. Horned sudah di tangan (hasil Twin add) — itu yang menyelamatkan S:P."
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 5,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Twin (langkah 6 line Dugares)."
+      },
+      "response": {
+        "title": "Twin dinegate — putar ke King langsung, tanpa Robin",
+        "steps": [
+          {
+            "judul": "Twin tetap di field, tidak ada Horned/Tatsu",
+            "kartu": [
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Efek dinegate. Tangan: Dark Blade, Fusion, Bone Party."
+          },
+          {
+            "judul": "Fusion (tangan) → Creation King (Akihiron + Tatsu + Ghattic dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Material GY boleh dipakai (monster sendiri hancur oleh efek kartu turn ini). Twin tetap di field (tidak dipakai sebagai material) — field: Twin + King."
+          },
+          {
+            "judul": "King kirim King ke-2 + Cranium Burst + Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Cranium Burst",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim 3 nama dari Deck ke GY."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Bone Party: hancurkan Dark Blade ke-1 di tangan, SS Angwitch ke-2 dari Deck",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Dark Blade",
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Angwitch ke-2 TIDAK search Horned (HOPT angwitch:search sudah dipakai langkah 1)."
+          },
+          {
+            "judul": "Link S:P (Twin + Angwitch ke-2) — tanpa Horned",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "S:P pakai Twin (masih di field) + Angwitch ke-2. Horned tidak ada di tangan."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Shleepy, Mace, Goblin, Angwitch",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (Ghattic + Akihiron hasil Fusion King sudah di-shuffle ke Deck)."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation + Mementomictlan. Tanpa Robin, tanpa Dugares.",
+        "note": "DOUBT: rantai panjang; Fusion ke King memakai Akihiron + Tatsu + Ghattic dari GY (syarat material GY: monster sendiri hancur oleh efek kartu turn ini — Twin dinegate, tidak hancur; tapi Angwitch/Goblin hancur oleh efek kartu di langkah sebelumnya, jadi syarat terpenuhi). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 11,
+      "disruption": {
+        "card": "Bystial Baldrake",
+        "effect": "Efek ke-2: saat lawan SS monster Ritual/Fusion/Synchro/Xyz/Link, Tribute 1 monster LIGHT/DARK lain, lalu banish monster yang baru di-SS itu. Di sini menarget Dugares saat Xyz Summon."
+      },
+      "response": {
+        "title": "Dugares dibanish Baldrake — CC + S:P, tanpa Robin",
+        "steps": [
+          {
+            "judul": "Dugares terbanish saat Xyz Summon",
+            "kartu": [
+              "Number 60: Dugares the Timeless"
+            ],
+            "penjelasan": "Field: Mace saja. Tangan: Horned, Tatsu, Fusion. GY: CC, King, Akihiron, dll."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Tatsu, Shleepy, Akihiron, Goblin",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda — Tatsu (bukan Ghattic; Ghattic sudah di-shuffle ke Deck sebagai material Fusion King langkah 7)."
+          },
+          {
+            "judul": "SS Horned Dragon; Link S:P (Horned + Mace)",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama); S:P pakai Horned + Mace."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set Fusion dari tangan."
+          }
+        ],
+        "end_board": "Combined Creation + S:P Little Knight + Mementomictlan + set Fusion. Tanpa Robin, tanpa Dugares.",
+        "note": "Dugares yang terbanish tidak memicu efek apa pun (efek 2-nya belum aktif). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 12,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget Dugares saat efek 2-nya aktif (detach 2, SS Goblin dari GY)."
+      },
+      "response": {
+        "title": "Dugares efek 2 dinegate — Robin gagal, S:P + CC + Horned",
+        "steps": [
+          {
+            "judul": "Goblin tetap di GY; Dugares 0 material",
+            "kartu": [
+              "Number 60: Dugares the Timeless"
+            ],
+            "penjelasan": "Efek dinegate. Field: Mace + Dugares. Tangan: Horned, Tatsu, Fusion."
+          },
+          {
+            "judul": "Link S:P (Mace + Dugares)",
+            "kartu": [
+              "S:P Little Knight",
+              "Mementotlan Mace",
+              "Number 60: Dugares the Timeless"
+            ],
+            "penjelasan": "S:P pakai Mace + Dugares (2 monster efek)."
+          },
+          {
+            "judul": "SS Horned Dragon",
+            "kartu": [
+              "Mementotlan-Horned Dragon"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama)."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Tatsu, Shleepy, Akihiron, Goblin",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda — Tatsu (bukan Ghattic; Ghattic sudah di-shuffle ke Deck sebagai material Fusion King langkah 7)."
+          },
+          {
+            "judul": "Set Fusion",
+            "kartu": [
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Set Fusion dari tangan."
+          }
+        ],
+        "end_board": "Combined Creation + S:P Little Knight + Mementotlan-Horned Dragon + Mementomictlan + set Fusion. Tanpa Robin.",
+        "note": "Dugares tetap di field dengan 0 material (detach tetap terjadi? — efek dinegate: detach adalah cost, jadi material hilang tapi SS gagal). Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-mace-ensemblue-robin",
+      "step_index": 0,
+      "disruption": {
+        "card": "Bystial Magnamhut",
+        "effect": "Target 1 monster LIGHT/DARK di GY; banish, SS dari tangan. Di sini: banish Goblin dari GY, dichain ke Fusion langkah 1 (Twin gagal)."
+      },
+      "response": {
+        "title": "Goblin dibanish sebelum Fusion — putar panjang lewat Mace + Twin + King ke-2",
+        "steps": [
+          {
+            "judul": "Twin gagal — Goblin terbanish, material hilang",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Fusion langkah 1 butuh Ghattic (field) + Goblin (GY) — Goblin dibanish Bystial, Fusion tidak resolve. Field: Ghattic. Tangan: Mace, Angwitch, Fusion."
+          },
+          {
+            "judul": "NS Mace DILEWATI — langsung Fusion Twin (Ghattic + Angwitch)",
+            "kartu": [
+              "Mementotlan Mace",
+              "Mementotlan Ghattic",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Normal Summon sudah dipakai Goblin langkah 1, jadi NS Mace ilegal. Lewati langkah 2–3 draf; langsung Fusion Twin pakai Ghattic (field) + Angwitch (tangan)."
+          },
+          {
+            "judul": "Ghattic revive dilewati (rute Mace dibuang)",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Tidak ada Mace yang menghancurkan Ghattic di rute terverifikasi — Ghattic tetap tersedia sebagai material Fusion Twin."
+          },
+          {
+            "judul": "Fusion ke-1 (tangan): Twin Dragon (Ghattic + Angwitch di tangan)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Material: Ghattic (field, hasil revive) + Angwitch (tangan)."
+          },
+          {
+            "judul": "Twin efek: hancurkan dirinya, add Shleepy + Tatsunootoshigo",
+            "kartu": [
+              "Mementotlan Twin Dragon",
+              "Mementotlan Shleepy",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Twin float: SS Ghattic dari GY",
+            "kartu": [
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Ghattic (Lv2) dari GY."
+          },
+          {
+            "judul": "SS Shleepy; Fusion jadi King",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Shleepy SS dari tangan, Fusion jadi King (Shleepy + Ghattic)."
+          },
+          {
+            "judul": "King kirim King ke-2 + Akihiron + Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Akihiron",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim 3 nama dari Deck ke GY."
+          },
+          {
+            "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Lanjut."
+          },
+          {
+            "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Akihiron SS sendiri; Mementomictlan SS Mace dari TANGAN (bukan GY) — Mace tidak pernah masuk GY di rute ini."
+          },
+          {
+            "judul": "Bone Party: hancurkan Akihiron, SS Angwitch ke-2; Akihiron ambil Fusion",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementotlan Angwitch",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Angwitch ke-2 search Horned Dragon."
+          },
+          {
+            "judul": "Fusion ke-2: Creation King ke-2 (Mace + Angwitch ke-2 + Ghattic dari GY)",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Material: Mace + Angwitch ke-2 (field) + Ghattic (GY)."
+          },
+          {
+            "judul": "King ke-2 kirim Dark Blade x2 + Tatsunootoshigo ke-2",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Kirim 3 nama dari Deck — bukan King ke-3 (ketiga Creation King sudah terpakai di line ini)."
+          },
+          {
+            "judul": "SS Horned Dragon; SS Combined Creation dari GY",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Horned SS (GY 3+ nama). CC shuffle 5 nama dari GY."
+          }
+        ],
+        "end_board": "Creation King + Mementotlan-Horned Dragon + Combined Creation + Mementomictlan. Tanpa Robin.",
+        "note": "DOUBT: rantai terpanjang dalam riset ini (14 langkah substitusi) — wajib dicek simulator. Perhatian: Fusion ke-1 memakai Ghattic (field) + Angwitch (tangan) sebagai material. Teks diselaraskan dengan hasil sim v1.9."
+      }
+    },
+    {
+      "combo_id": "goblin-mace-ensemblue-robin",
+      "step_index": 5,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget King saat Fusion Summon (langkah 6 line Robin)."
+      },
+      "response": {
+        "title": "King tidak kirim — set pass, King saja",
+        "steps": [
+          {
+            "judul": "King tidak kirim apa-apa",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Efek kirim 3 dinegate. Tidak ada King ke-2 / Akihiron / CC di GY. Pass dengan King saja."
+          }
+        ],
+        "end_board": "Creation King di field, pass. Tangan: Mace, Angwitch. GY: Fusion, Twin, Tatsu, Shleepy, Ghattic.",
+        "note": "Sama seperti Angwitch langkah 6 (idx5 Veiler). Tidak ada pivot — tidak ada kartu di tangan yang bisa melanjutkan tanpa kiriman King."
+      }
+    },
+    {
+      "combo_id": "goblin-mace-ensemblue-robin",
+      "step_index": 11,
+      "disruption": {
+        "card": "Effect Veiler",
+        "effect": "Negate efek monster lawan di field sampai End Phase. Di sini menarget King ke-2 saat Fusion Summon (langkah 12 line Robin)."
+      },
+      "response": {
+        "title": "King ke-2 tidak kirim — CC tetap naik, endboard penuh",
+        "steps": [
+          {
+            "judul": "King ke-2 tidak kirim apa-apa",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Efek kirim 3 dinegate. Field: Robin + King ke-2."
+          },
+          {
+            "judul": "SS Combined Creation dari GY: shuffle Twin, Shleepy, Akihiron, Dark Blade, Horned",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "5 nama beda dari GY (CC sudah di GY sejak langkah 6)."
+          },
+          {
+            "judul": "Endboard: Robin + King + CC + Mementomictlan",
+            "kartu": [
+              "Lyrilusc - Ensemblue Robin",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Tanpa kiriman King ke-2, tidak ada nama baru — tapi endboard tetap penuh."
+          }
+        ],
+        "end_board": "Lyrilusc - Ensemblue Robin + Creation King + Combined Creation + Mementomictlan.",
+        "note": "King ke-2 tidak kirim apa-apa, tapi CC sudah ada di GY (dikirim King pertama langkah 6) — jadi CC tetap naik."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 3,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah Mace add Mementotlan Fusion dari Deck ke tangan: sisa turn ini tidak ada yang boleh add kartu dari Deck ke tangan."
+      },
+      "response": {
+        "title": "Fusion sudah di tangan — lanjut Creation King + Shleepy dari GY!",
+        "steps": [
+          {
+            "judul": "Aktifkan Mementotlan Fusion -> Creation King -> kirim King ke-2 + Akihiron + Ghattic",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Ghattic"
+            ],
+            "penjelasan": "Fusion sudah sempat masuk tangan sebelum Droll aktif. Ghattic revive dan ambil Shleepy dari GY (ambil dari GY legal di bawah Droll!)."
+          },
+          {
+            "judul": "SS Shleepy -> Fusion Twin Dragon (skip search Deck, pakai float revive)",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Twin Dragon hancurkan dirinya untuk revive Goblin dari GY; Akihiron SS sendiri. Lanjutkan ke Combined Creation / S:P tanpa search Deck."
+          }
+        ],
+        "end_board": "Creation King + S:P / Combined Creation (tanpa Mementomictlan & Bone Party dari Deck).",
+        "note": "Droll di langkah Mace jauh lebih ringan karena Fusion sudah di tangan; hanya search Twin/King ke-2/Fusion GY yang terkunci."
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 2,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah Angwitch add Tatsunootoshigo dari Deck ke tangan: sisa turn ini tidak ada yang boleh add kartu dari Deck ke tangan."
+      },
+      "response": {
+        "title": "Droll mengunci search Mace — line bare mati di Mace",
+        "steps": [
+          {
+            "judul": "SS Tatsunootoshigo, kirim Goblin + Mace + Shleepy",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Goblin",
+              "Mementotlan Mace",
+              "Mementotlan Shleepy"
+            ],
+            "penjelasan": "Kirim dari Deck ke GY bukan add — tetap legal di bawah Droll."
+          },
+          {
+            "judul": "Stuck di Mace tanpa Fusion di tangan",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Mace"
+            ],
+            "penjelasan": "Angwitch bisa revive Mace, tapi Mace tidak boleh search Fusion di bawah Droll. Jika bare line, pass."
+          }
+        ],
+        "end_board": "Field kosong / 1 body, pass (kecuali ada Fusion/Bone Party di tangan).",
+        "note": "Jika punya Mementotlan Fusion atau Bone Party di tangan, line masih bisa lanjut."
+      }
+    },
+    {
+      "combo_id": "tatsunootoshigo-extender-2-kartu",
+      "step_index": 3,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah Mace add Mementotlan Fusion dari Deck ke tangan: sisa turn ini tidak ada yang boleh add kartu dari Deck ke tangan."
+      },
+      "response": {
+        "title": "Fusion sudah di tangan — lanjut Twin + Creation King tanpa search Deck!",
+        "steps": [
+          {
+            "judul": "Aktifkan Fusion -> Twin Dragon -> float revive Goblin/Mace",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Fusion sudah di tangan sebelum Droll aktif. Twin tidak bisa add dari Deck, tapi tetap bisa hancurkan diri untuk float revive dari GY."
+          },
+          {
+            "judul": "Lanjut ke Creation King / Combined Creation",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kirim dari Deck ke GY (King) dan SS dari GY tetap legal di bawah Droll."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation (tanpa search tambahan dari Deck).",
+        "note": "Droll setelah Mace add Fusion tidak menghentikan Fusion Summon."
+      }
+    },
+    {
+      "combo_id": "goblin-mace-ensemblue-robin",
+      "step_index": 2,
+      "disruption": {
+        "card": "Droll & Lock Bird",
+        "effect": "Setelah Twin Dragon add Shleepy + Tatsunootoshigo: sisa turn ini tidak ada yang boleh add kartu dari Deck ke tangan."
+      },
+      "response": {
+        "title": "Shleepy & Tatsu sudah di tangan — lanjut Creation King + Combined Creation tanpa Robin!",
+        "steps": [
+          {
+            "judul": "Twin float SS Ghattic, SS Shleepy -> Fusion Creation King",
+            "kartu": [
+              "Mementotlan Ghattic",
+              "Mementotlan Shleepy",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Shleepy & Tatsu sudah sampai ke tangan sebelum Droll aktif. King tetap legal kirim King ke-2 + Akihiron + Combined Creation ke GY."
+          },
+          {
+            "judul": "SS Combined Creation (tanpa banish King untuk Mementomictlan / Bone Party)",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Banish King & Fusion GY untuk add dari Deck terkunci Droll, tapi Combined Creation tetap bisa SS dari GY."
+          }
+        ],
+        "end_board": "Creation King + Combined Creation (tanpa Ensemblue Robin & Mementomictlan).",
+        "note": "Karena Robin butuh Bone Party (search dari Fusion GY), Droll memotong jalur Robin tapi board tetap kuat."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Infinite Impermanence",
+        "effect": "Target 1 monster efek di field; negate efeknya sampai End Phase (bisa dari tangan jika field kosong, atau di-Set)."
+      },
+      "response": {
+        "title": "Search mati — set pass, Angwitch jadi body (atau dodge jika ada Bone Party)",
+        "steps": [
+          {
+            "judul": "Terima negate pada Angwitch — jangan buang kartu lain",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Efek 1 Angwitch dinegate, tapi Angwitch tetap di field. Di bare line tidak ada pivot."
+          }
+        ],
+        "end_board": "Mementotlan Angwitch di field, pass.",
+        "note": "Efek sama seperti Effect Veiler, tapi hati-hati kolom Spell/Trap jika Imperm di-Set!"
+      }
+    },
+    {
+      "combo_id": "dark-blade-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Infinite Impermanence",
+        "effect": "Target 1 monster efek di field; negate efeknya sampai End Phase."
+      },
+      "response": {
+        "title": "Efek 2 Dark Blade dinegate — selamat di field, pass",
+        "steps": [
+          {
+            "judul": "Dark Blade tetap di field (1800 ATK)",
+            "kartu": [
+              "Mementotlan Dark Blade"
+            ],
+            "penjelasan": "Tanpa extender di tangan, pass dengan Dark Blade di field."
+          }
+        ],
+        "end_board": "Mementotlan Dark Blade di field, pass.",
+        "note": "Jika punya Bone Party di tangan, chain Bone Party untuk dodge Imperm."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Infinite Impermanence",
+        "effect": "Target 1 monster efek di field; negate efeknya sampai End Phase."
+      },
+      "response": {
+        "title": "Goblin tidak bisa kirim — pass dengan Goblin",
+        "steps": [
+          {
+            "judul": "Goblin tetap di field",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Efek kirim 2 dinegate. Di bare line tidak ada lanjutan."
+          }
+        ],
+        "end_board": "Mementotlan Goblin di field, pass.",
+        "note": "Sama seperti Effect Veiler; Bone Party di tangan bisa dodge target Imperm."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 1,
+      "disruption": {
+        "card": "Infinite Impermanence",
+        "effect": "Target 1 monster efek di field; negate efeknya sampai End Phase (sering di-Set lawan saat going first)."
+      },
+      "response": {
+        "title": "Search Angwitch dinegate — OTK gagal kecuali ada Bone Party / Droplet",
+        "steps": [
+          {
+            "judul": "Terima negate pada Angwitch",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Jika Droplet belum dipakai di step 0, pertimbangkan chain Droplet atau Bone Party untuk menyelamatkan search."
+          }
+        ],
+        "end_board": "Angwitch di field, OTK gagal.",
+        "note": "Saat going second, gunakan Cosmic Cyclone untuk menembak backrow sebelum Normal Summon."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Forbidden Droplet",
+        "effect": "Quick-Play Spell: kirim kartu dari tangan/field ke GY; negate efek monster lawan sebanyak itu sampai End Phase (TIDAK menarget, lawan tidak bisa respond dengan tipe kartu yang dikirim)."
+      },
+      "response": {
+        "title": "Non-targeting negate — Bone Party TIDAK bisa dodge Droplet!",
+        "steps": [
+          {
+            "judul": "Terima negate pada Angwitch",
+            "kartu": [
+              "Mementotlan Angwitch"
+            ],
+            "penjelasan": "Karena Droplet tidak menarget, menghancurkan Angwitch dengan Bone Party tidak membuat Droplet fizzle."
+          },
+          {
+            "judul": "Gunakan extender di tangan (Tatsu / Bone Party) SETELAH Droplet resolve",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Jika punya Tatsu atau Bone Party di tangan, aktifkan setelah Droplet selesai untuk lanjut ke GY setup."
+          }
+        ],
+        "end_board": "Angwitch di field (bare line), atau pivot jika ada Tatsu/Bone Party.",
+        "note": "Perbedaan penting vs Veiler/Imperm: Droplet non-targeting."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 5,
+      "disruption": {
+        "card": "Forbidden Droplet",
+        "effect": "Quick-Play Spell: negate efek Creation King saat Fusion Summon (non-targeting)."
+      },
+      "response": {
+        "title": "King tidak kirim 3 — masih ada bahan di GY, cek extender tangan",
+        "steps": [
+          {
+            "judul": "Creation King tetap di field (3000 ATK) tanpa mill 3",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Tanpa Akihiron & Ghattic di GY, line 1 kartu berhenti di Creation King 3000 ATK (kecuali punya Bone Party / Shleepy di tangan)."
+          }
+        ],
+        "end_board": "Creation King (3000 ATK) di field.",
+        "note": "Jika ada Bone Party di tangan, masih bisa SS Goblin untuk kirim Ghattic + kartu lain."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 19,
+      "disruption": {
+        "card": "Forbidden Droplet",
+        "effect": "Quick-Play Spell: setengah ATK & negate efek Combined Creation di Battle Phase."
+      },
+      "response": {
+        "title": "ATK Combined Creation jadi 2500 — OTK gagal",
+        "steps": [
+          {
+            "judul": "Combined Creation tinggal 2500 ATK; serang monster lawan untuk bersihkan field",
+            "kartu": [
+              "Mementoal Tecuhtlica - Combined Creation",
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Masih ada 2500 + 3000 = 5500 damage jika field kosong, tapi tidak 8000 OTK."
+          }
+        ],
+        "end_board": "Combined Creation + Creation King di field (Main Phase 2 set S/T jika ada).",
+        "note": "Selalu tembak backrow dengan Cosmic Cyclone sebelum masuk Battle Phase."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 0,
+      "disruption": {
+        "card": "Book of Eclipse",
+        "effect": "Quick-Play Spell: ubah SEMUA monster face-up di field menjadi face-down Defense Position (non-targeting)."
+      },
+      "response": {
+        "title": "Search Angwitch tetap jalan, tapi Angwitch tertutup face-down",
+        "steps": [
+          {
+            "judul": "Angwitch tetap search Tatsunootoshigo",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Book of Eclipse tidak menegate efek — search tetap resolve!"
+          },
+          {
+            "judul": "Perhatian: Tatsu TIDAK bisa SS sendiri jika ada monster face-down",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Syarat SS Tatsu adalah semua monster face-up adalah Memento — di bare line, Angwitch face-down membuat Tatsu tidak bisa SS kecuali pakai Bone Party / Fusion."
+          }
+        ],
+        "end_board": "Angwitch face-down, Tatsu di tangan.",
+        "note": "Monster face-down tetap bisa dijadikan target/material Mementotlan Bone Party atau Mementotlan Fusion!"
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 8,
+      "disruption": {
+        "card": "Book of Eclipse",
+        "effect": "Quick-Play Spell: balik semua monster di field menjadi face-down Defense."
+      },
+      "response": {
+        "title": "Monster face-down masih bisa jadi material Fusion/Bone Party!",
+        "steps": [
+          {
+            "judul": "Jika punya Fusion / Bone Party, monster Memento face-down tetap sah dipakai",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Efek Shleepy untuk Fusion di field tertahan jika dibalik sebelum aktif, tapi Fusion Spell & Bone Party masih bisa memakai monster Memento yang face-down."
+          }
+        ],
+        "end_board": "Tergantung sisa Fusion/Bone Party di tangan.",
+        "note": "Di End Phase lawan/kamu, Book of Eclipse membalik balik monster dan memberi draw (hati-hati kartu lawan)."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 19,
+      "disruption": {
+        "card": "Book of Eclipse",
+        "effect": "Quick-Play Spell: balik semua monster di field menjadi face-down Defense sebelum serangan."
+      },
+      "response": {
+        "title": "Combined Creation & King tertutup — OTK gagal",
+        "steps": [
+          {
+            "judul": "Gunakan sisa Mementotlan Fusion / Bone Party di MP2 jika masih ada",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Fusion"
+            ],
+            "penjelasan": "Combined Creation sudah tidak bisa menyerang turn ini."
+          }
+        ],
+        "end_board": "Monster face-down (terbuka lagi di End Phase oleh efek Eclipse).",
+        "note": "Pastikan negate backrow atau Cosmic Cyclone sebelum masuk Battle Phase."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 7,
+      "disruption": {
+        "card": "Artifact Lancea",
+        "effect": "Kirim dari tangan/field ke GY (giliran lawan); sisa turn ini kedua pemain TIDAK bisa banish kartu."
+      },
+      "response": {
+        "title": "Banish terkunci — King ke-2 & Fusion GY tidak bisa banish!",
+        "steps": [
+          {
+            "judul": "Skip banish King ke-2 (tanpa Mementomictlan), langsung SS Shleepy -> Twin Dragon",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon"
+            ],
+            "penjelasan": "Shleepy tetap bisa SS dan Fusion Twin Dragon! Twin add Horned Dragon + Combined Creation, lalu float revive Goblin."
+          },
+          {
+            "judul": "Skip Fusion GY banish (tanpa Bone Party) -> lanjut ke S:P + Combined Creation",
+            "kartu": [
+              "Mementotlan-Horned Dragon",
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Goblin kirim Dark Blade + Cranium Burst, SS Horned Dragon -> Link S:P, lalu SS Combined Creation dari tangan."
+          }
+        ],
+        "end_board": "Creation King + S:P Little Knight + Combined Creation (tanpa Mementomictlan & set Bone Party/Cranium Burst).",
+        "note": "Lancea memotong Mementomictlan & Bone Party, tapi board utama King + S:P + Combined Creation tetap naik!"
+      }
+    },
+    {
+      "combo_id": "dugares-ensemblue-robin",
+      "step_index": 7,
+      "disruption": {
+        "card": "Artifact Lancea",
+        "effect": "Kedua pemain tidak bisa banish kartu sisa turn ini."
+      },
+      "response": {
+        "title": "Tanpa Mementomictlan & Fusion GY — pivot ke S:P + Combined Creation",
+        "steps": [
+          {
+            "judul": "Skip banish King ke-2 & Fusion GY, fokus ke Dugares / S:P + Combined Creation",
+            "kartu": [
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Kamu masih punya Bone Party di tangan untuk menambah body ke Dugares/Robin atau S:P."
+          }
+        ],
+        "end_board": "Creation King / S:P + Combined Creation (+ Robin jika body cukup).",
+        "note": "Lancea sering dipakai di side/ladder Duel Links untuk mengunci GY banish."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 6,
+      "disruption": {
+        "card": "Skull Meister",
+        "effect": "Saat efek kartu diaktifkan di GY lawan: kirim dari tangan ke GY; negate efek itu."
+      },
+      "response": {
+        "title": "Ghattic tidak revive — tidak dapat Shleepy di tangan",
+        "steps": [
+          {
+            "judul": "Banish King ke-2 -> aktifkan Mementomictlan",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementomictlan"
+            ],
+            "penjelasan": "Tanpa Shleepy, lanjut banish Fusion di GY (hancurkan King) untuk add Bone Party -> Mementomictlan revive monster dari GY."
+          },
+          {
+            "judul": "Gunakan Bone Party + Akihiron di GY untuk lanjut ke S:P / Combined Creation",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "Mementotlan Akihiron",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Akihiron SS saat King hancur; Bone Party SS Goblin dari Deck untuk kirim nama ke-5 & akses Combined Creation."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan.",
+        "note": "Skull Meister tidak menghancurkan/mebanish Ghattic — jadi Ghattic tetap jadi 1 nama di GY."
+      }
+    },
+    {
+      "combo_id": "goblin-1-kartu-going-first",
+      "step_index": 1,
+      "disruption": {
+        "card": "Skull Meister",
+        "effect": "Kirim dari tangan ke GY; negate efek Ghattic yang aktif di GY."
+      },
+      "response": {
+        "title": "Ghattic gagal revive — line berhenti di Goblin",
+        "steps": [
+          {
+            "judul": "Goblin tetap di field, Ghattic & Fusion di GY",
+            "kartu": [
+              "Mementotlan Goblin"
+            ],
+            "penjelasan": "Di bare line tidak ada akses ke Fusion lagi; jika ada Bone Party/Fusion di tangan, lanjutkan dari tangan."
+          }
+        ],
+        "end_board": "Mementotlan Goblin di field, pass.",
+        "note": "Skull Meister sangat efektif menghentikan starter Goblin bare line."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 10,
+      "disruption": {
+        "card": "Skull Meister",
+        "effect": "Kirim dari tangan ke GY; negate efek Akihiron di GY."
+      },
+      "response": {
+        "title": "Akihiron tidak SS — tetap bisa lanjut ke S:P + Combined Creation!",
+        "steps": [
+          {
+            "judul": "Banish Fusion di GY, hancurkan Creation King (bukan Akihiron), add Bone Party",
+            "kartu": [
+              "Mementotlan Fusion",
+              "Mementomictlan Tecuhtlica - Creation King",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Mementomictlan tetap trigger revive Shleepy saat King hancur; Goblin hancurkan Shleepy -> kirim Dark Blade + Cranium Burst -> SS Horned Dragon -> S:P + Combined Creation."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + Mementomictlan + set Bone Party + set Cranium Burst.",
+        "note": "Skull Meister pada Akihiron hanya mengurangi 1 body gratis, endboard utama tetap aman."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 4,
+      "disruption": {
+        "card": "Compulsory Evacuation Device",
+        "effect": "Normal Trap: target 1 monster di field; kembalikan ke tangan (Extra Deck untuk Fusion)."
+      },
+      "response": {
+        "title": "Creation King balik ke Extra Deck sebelum kirim 3!",
+        "steps": [
+          {
+            "judul": "King tidak sempat trigger mill 3 (atau sudah ter-chain ke ED)",
+            "kartu": [
+              "Mementomictlan Tecuhtlica - Creation King"
+            ],
+            "penjelasan": "Tanpa King di field/GY, bare line berhenti di sini. Jika punya Bone Party / Shleepy di tangan, masih bisa lanjut."
+          }
+        ],
+        "end_board": "Field kosong (bare line), atau pivot jika ada Bone Party / Shleepy di tangan.",
+        "note": "Jika Cosmic Cyclone di tangan saat going second, tembak backrow dulu."
+      }
+    },
+    {
+      "combo_id": "angwitch-1-kartu-going-first",
+      "step_index": 7,
+      "disruption": {
+        "card": "Cosmic Cyclone",
+        "effect": "Quick-Play Spell (bayar 1000 LP): banish 1 Spell/Trap di field (menembak Mementomictlan saat aktif)."
+      },
+      "response": {
+        "title": "Mementomictlan dibanish — tetap lanjut ke S:P + Combined Creation!",
+        "steps": [
+          {
+            "judul": "SS Shleepy -> Fusion Twin Dragon -> add Horned Dragon + Combined Creation",
+            "kartu": [
+              "Mementotlan Shleepy",
+              "Mementotlan Twin Dragon",
+              "Mementotlan-Horned Dragon",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Twin float revive Goblin, Akihiron SS sendiri. Tanpa Mementomictlan, Shleepy tidak ter-revive lagi, tapi kamu tetap punya King + Goblin + Akihiron + Horned Dragon!"
+          },
+          {
+            "judul": "Banish Fusion GY -> add Bone Party, Link S:P + SS Combined Creation",
+            "kartu": [
+              "Mementotlan Bone Party",
+              "S:P Little Knight",
+              "Mementoal Tecuhtlica - Combined Creation"
+            ],
+            "penjelasan": "Endboard tetap punya S:P + Combined Creation + Bone Party (hanya kehilangan set Cranium Burst di End Phase)."
+          }
+        ],
+        "end_board": "S:P Little Knight + Combined Creation + set Bone Party.",
+        "note": "Cosmic Cyclone pada Mementomictlan tidak mematikan combo utama."
+      }
+    },
+    {
+      "combo_id": "otk-going-second-combined-creation",
+      "step_index": 1,
+      "disruption": {
+        "card": "S:P Little Knight",
+        "effect": "Quick Effect monster Link lawan: banish 1 kartu di field atau GY."
+      },
+      "response": {
+        "title": "Angwitch dibanish S:P — search tetap jalan, tapi Angwitch hilang dari GY",
+        "steps": [
+          {
+            "judul": "Angwitch tetap search Tatsunootoshigo (S:P tidak menegate)",
+            "kartu": [
+              "Mementotlan Angwitch",
+              "Mementotlan Tatsunootoshigo"
+            ],
+            "penjelasan": "Karena S:P banish saat Angwitch di field, Angwitch tidak masuk GY sehingga efek 2 Angwitch tidak bisa dipakai."
+          },
+          {
+            "judul": "SS Tatsu -> kirim Goblin + Mace + Shleepy; lanjutkan jika ada Fusion/Bone Party",
+            "kartu": [
+              "Mementotlan Tatsunootoshigo",
+              "Mementotlan Fusion",
+              "Mementotlan Bone Party"
+            ],
+            "penjelasan": "Jika tidak ada Fusion/Bone Party di tangan, set backrow/pass; jika ada, aktifkan Fusion dari tangan!"
+          }
+        ],
+        "end_board": "Field kosong + 3 nama di GY (bare line), atau lanjut Fusion jika pegang Fusion/Bone Party.",
+        "note": "S:P Little Knight adalah disruption Extra Deck paling umum di Duel Links Meta saat going second."
+      }
+    }
+  ]
+}

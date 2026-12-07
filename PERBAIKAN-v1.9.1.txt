@@ -1,0 +1,93 @@
+PERBAIKAN v1.9.1 — Panel "Bisa Jalan" dari tangan
+================================================
+
+MASALAH (laporan user 2026-12-03):
+"program ga langsung nunjukin combo yang bisa jalan atau maksimal ya
+pas aku isi hand yang ada" — saat user menandai tangan lewat pemilih
+gambar, overlay hanya menampilkan Top 2 dari pencocokan teks `starter`
+(fuzzy, tidak bisa diandalkan): tidak ada daftar lengkap, tidak ada
+"kurang 1 kartu", tidak ada peringkat endboard.
+
+PERBAIKAN:
+1. Field baru `butuh` per combo di combos_memento.json — kartu yang
+   HARUS ADA DI TANGAN di awal, diturunkan dari starting hand
+   simulator.py (SETUPS), bukan dari teks `starter`. Kartu yang dicari
+   dari Deck di tengah line (mis. Fusion dicari Mace) BUKAN syarat.
+   Disruption dan Recovery ditandai `situasional: true` (bukan combo
+   tangan, tidak dievaluasi).
+2. Field baru `skor_endboard` — jumlah piece kunci endboard dari
+   state akhir simulator (monster di field + Field Spell + set
+   Spell/Trap), dihitung mekanis dari combo_states.json.
+3. Fungsi murni `evaluasi_tangan()` di main.py — tiap combo dinilai
+   BISA / KURANG 1 (tepat 1 syarat kurang, disebut kartunya) /
+   TIDAK BISA. Mendukung `butuh_any` ("salah satu dari") kalau ada —
+   saat ini tidak ada combo yang memakainya.
+4. Panel "Bisa Jalan" menggantikan Top 2 lama: seksi BISA JALAN
+   (urut endboard paling maksimal, baris teratas badge
+   ★ PALING MAKSIMAL + auto-terbuka), KURANG 1 KARTU (disebut
+   kartunya), TIDAK BISA (terlipat, klik untuk membuka). Kalau belum
+   ada kartu ditandai: petunjuk "Tandai kartumu di atas untuk
+   melihat combo yang bisa jalan." Tap baris mana pun membuka combo
+   itu. Panel gangguan v1.9, GY otomatis, Skill, dan Recovery tidak
+   berubah.
+
+TABEL SYARAT (butuh) + SKOR ENDBOARD:
+  Angwitch 1 Kartu        : [Angwitch]                          skor 7
+  Dark Blade 1 Kartu      : [Dark Blade]                        skor 7
+  Goblin 1 Kartu          : [Goblin]                            skor 6
+  Tatsunootoshigo 1 Kartu : [Tatsunootoshigo]                   skor 4
+  OTK Going Second        : [Droplet, Angwitch, Dark Blade]     skor 4
+  Robin (Goblin+Mace)     : [Goblin, Mace, Angwitch]            skor 4
+  Dugares -> Robin        : [Angwitch, Dark Blade, Fusion,
+                             Bone Party]                         skor 6
+  Disruption / Recovery   : situasional (tidak dievaluasi)
+
+  Skor 7 = King + S:P + Combined Creation + Mementomictlan + 3 set.
+  OTK skor 4 (King + Akihiron + CC + Mementomictlan) tapi barisnya
+  diberi label "OTK 8000 damage" — lethal going second.
+
+KOREKSI JUJUR (dua dugaan awal ternyata salah menurut simulator):
+- Tangan {Angwitch, Droplet} TIDAK bisa OTK: Droplet butuh buang 1
+  kartu sebagai biaya (sim: droplet_cost([Dark Blade])) dan
+  satu-satunya kartu lain di tangan adalah Angwitch sendiri.
+  OTK = KURANG 1 (Dark Blade).
+- Tangan {Dark Blade} saja TIDAK membuat Dugares "KURANG 1":
+  Dugares butuh 4 kartu, jadi kurang 3 (Angwitch, Fusion, Bone
+  Party) = TIDAK BISA. Contoh KURANG 1 yang benar: {Angwitch,
+  Dark Blade, Fusion} -> kurang Bone Party.
+- Varian alternatif di teks `starter` TIDAK dipakai evaluator karena
+  tidak terverifikasi simulator: enabler Robin "Angwitch / Dark
+  Blade / Bone Party" (line terverifikasi hanya memakai Angwitch —
+  langkah 11 butuh Angwitch dari tangan sebagai material Fusion)
+  dan board breaker OTK "Droplet / Cosmic Cyclone / Kaiju" (line
+  terverifikasi hanya memakai Droplet + Dark Blade sebagai biaya).
+
+VERIFIKASI:
+- test_bisa_jalan.py TOTAL LOLOS (44 cek): Bagian A — tiap `butuh`
+  persis LOLOS di sim, tiap `butuh` minus 1 kartu gagal (7 combo,
+  23 cek); Bagian B — 21 cek unit test evaluator.
+- simulator.py tetap 8 LOLOS / 0 ILEGAL / 1 VAGUE.
+- sim_disruptions.py tetap 69 LOLOS / 0 GAGAL / 8 DIBUANG.
+- test_recovery.py TOTAL LOLOS (10 kasus).
+- Uji UI offscreen SEMUA LOLOS: petunjuk awal, Angwitch -> badge
+  PALING MAKSIMAL + auto-terbuka, Droplet -> OTK KURANG 1 (Dark
+  Blade), tap baris OTK membuka combo, Dugares KURANG 1 (Bone
+  Party), toggle "Tidak bisa" buka/tutup, panel gangguan v1.9 +
+  GY otomatis + Recovery tetap jalan.
+- Diff combos_memento.json vs v1.9: MURNI tambahan field
+  butuh/skor_endboard(/situasional) — 141 langkah & isi lama utuh.
+
+FILE BERUBAH (patch ini):
+- main.py (panel Bisa Jalan + evaluasi_tangan, Top 2 lama dihapus)
+- combos_memento.json (field butuh/skor_endboard/situasional)
+- test_bisa_jalan.py (baru)
+- README.md, CHECKLIST.md (v1.9.1)
+
+CARA PAKAI: extract patch ini menimpa folder v1.9, lalu
+run_overlay.bat seperti biasa. Tandai kartu tanganmu lewat pemilih
+gambar — panel "Bisa Jalan" langsung menunjukkan combo terbaik.
+
+ROLLBACK: kembali ke v1.9 (DuelLinks-Memento-Overlay-v1.9.zip,
+md5 9960e76ba9b31e650e37aeb74ce3bc1f) — timpa ulang main.py,
+combos_memento.json, README.md, CHECKLIST.md dari ZIP v1.9 dan
+hapus test_bisa_jalan.py.

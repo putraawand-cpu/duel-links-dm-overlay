@@ -1,0 +1,2442 @@
+{
+ "combos": [
+  {
+   "difficulty": "Pemula",
+   "end_board": "Mementomictlan Tecuhtlica - Creation King + S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party + set Mementotlan Fusion + set Mementotlan Cranium Burst.",
+   "id": "angwitch-1-kartu-going-first",
+   "nama": "Angwitch 1 Kartu — Going First (alur utama)",
+   "notes": "Line ditulis ulang v1.7 dari tabel DLM guide (ANGWITCH tab, 20 langkah) dan terverifikasi simulator — line lama v1.5 ilegal di langkah 2 (Tatsu menghancurkan Angwitch Level 3 tapi mengirim Mace+Goblin+Ghattic total Level 4) dan Mace tidak pernah sampai ke field. Horned Dragon (Main Deck, 1x): kalau GY sudah ada 3+ nama Memento beda, bisa di-SS dari tangan sebagai body Level 8 (2850 ATK). Dia TIDAK punya efek Fusion Summon. Koreksi typo DLM: 'Twin destroys King' -> 'Twin destroys itself' (dikonfirmasi author Wanderlust). Perbedaan rute video IXIIE (https://www.youtube.com/watch?v=nJG-uX22jBQ — sumber sekunder): Tatsu kirim Goblin+Mace+Ghattic (=4, bukan Goblin+Mace+Shleepy =5); Twin Dragon di-Fusion dulu baru King; Twin search Horned Dragon + Akihiron (bukan Horned + Combined Creation); endboard video I:P + Steelswarm Roach + Combined Creation dengan King sengaja ditahan (3 zona monster Duel Links) — Steelswarm Roach TIDAK ada di Extra Deck user, jadi rute video tidak dipakai mentah-mentah di sini. Demo 1 video BUKAN bare 1-card line (mulai dari Skill search + Bone Party + Shleepy di tangan). Skill — Precious Cards of the Dark: line 1-kartu ini berasumsi kamu sudah memakai Skill di awal Main Phase untuk mencari starter (taruh 1 kartu dari tangan ke bawah Deck ATAU kirim ke GY, lalu draw 2; kalau kamu going second di turn pertama, draw 3). Syarat Skill: Deck berisi 6+ monster DARK — deck ini punya 7 (Angwitch 2, Dark Blade 2, Goblin 1, Ghattic 1, Horned Dragon 1). Opsi 'kirim ke GY' bisa membuang 1 kartu Memento ke GY — nambah nama buat syarat Combined Creation (5 nama) / Horned Dragon (3 nama). Opsi 'taruh ke bawah Deck' bisa mengembalikan kartu mati yang ke-draw kepagian (mis. Combined Creation sebelum GY siap). Skill bisa dipakai 1x per turn, maks 2x per Duel.",
+   "starter": [
+    "Mementotlan Angwitch"
+   ],
+   "butuh": [
+    "Mementotlan Angwitch"
+   ],
+   "skor_endboard": 7,
+   "steps": [
+    {
+     "judul": "Normal Summon Angwitch, search Tatsunootoshigo",
+     "penjelasan": "Angwitch adalah starter terbaik: saat di-summon ia mencari 1 monster Memento dari Deck. Ambil Mementotlan Tatsunootoshigo, extender utama deck ini.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy",
+     "penjelasan": "Tatsunootoshigo bisa di-SS dari tangan karena semua monster face-up di field adalah Memento. Efeknya menghancurkan 1 monster Memento yang kamu kontrol — hancurkan dirinya sendiri (Level 5), lalu kirim monster Memento nama beda dari Deck ke GY yang total Level-nya ≤ 5: Goblin (1) + Mace (1) + Shleepy (3) = 5. LEGAL.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Angwitch efek 2: hancurkan dirinya, SS Mace dari GY",
+     "penjelasan": "Angwitch di field menargetkan Mace di GY (Level 1, ≤ 2), menghancurkan dirinya sendiri, lalu Special Summon Mace dari GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Mace efek: hancurkan dirinya, search Mementotlan Fusion",
+     "penjelasan": "Mace di field menghancurkan dirinya sendiri (efeknya hanya bisa aktif di FIELD, bukan dari GY) dan mencari 1 kartu Memento apa saja dari Deck — ambil Mementotlan Fusion.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Creation King (Tatsu + Mace + Angwitch dari GY)",
+     "penjelasan": "Aktifkan Mementotlan Fusion. Karena ada monster kamu yang hancur oleh efek kartu turn ini, Fusion boleh memakai monster Memento dari GY sebagai material — material GY di-shuffle kembali ke Deck, bukan ke GY. Pakai Tatsunootoshigo + Mace + Angwitch (3 material) jadi Creation King.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King efek: kirim King ke-2 + Akihiron + Ghattic ke GY",
+     "penjelasan": "Saat Fusion Summon, Creation King mengirim 3 kartu Memento dari Deck dan/atau Extra Deck ke GY. Kirim 1 copy Creation King lagi (Extra Deck masih punya 3 copy), Akihiron, dan Ghattic.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Ghattic revive, ambil Shleepy dari GY",
+     "penjelasan": "Ghattic dikirim ke GY oleh efek monster Memento (King), jadi ia Special Summon dirinya sendiri. Saat di-summon, ia mengambil 1 kartu Memento dari GY ke tangan — ambil Shleepy.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+     "penjelasan": "Copy Creation King yang ada di GY di-banish untuk mengambil Mementomictlan dari Deck, lalu aktifkan Field Spell itu. King yang di field tetap di sana.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "SS Shleepy dari tangan, Fusion jadi Twin Dragon",
+     "penjelasan": "Shleepy bisa di-SS dari tangan karena ada monster kamu yang hancur oleh efek kartu turn ini. Saat di-summon, efek Fusion-nya jalan: pakai Shleepy + Ghattic di field sebagai material jadi Twin Dragon (2 material).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation",
+     "penjelasan": "Twin Dragon menghancurkan 1 monster Memento di tangan/field — hancurkan dirinya sendiri — lalu add 2 monster Memento nama beda dari Deck: Horned Dragon + Combined Creation. (Panduan DLM sempat salah tulis 'hancurkan King' di sini; author-nya sudah mengonfirmasi itu typo — King sudah ter-banish dari GY dua langkah sebelumnya, jadi yang dihancurkan Twin adalah dirinya sendiri.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Twin revive Goblin, Akihiron SS sendiri",
+     "penjelasan": "Twin yang hancur memicu float-nya: Special Summon 1 monster Memento Level 6 atau lebih rendah dari GY — ambil Goblin. Bersamaan dengan itu Akihiron di GY Special Summon dirinya sendiri, karena ada monster Memento di field yang hancur oleh efek kartu selagi ia di GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion efek GY: banish, hancurkan Akihiron, add Bone Party",
+     "penjelasan": "Mementotlan Fusion di GY di-banish; hancurkan 1 monster yang kamu kontrol (Akihiron), lalu add 1 Spell/Trap Memento dari Deck — ambil Bone Party.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Mementomictlan revive Shleepy, Akihiron ambil Fusion",
+     "penjelasan": "Akihiron hancur (Level 5) memicu Mementomictlan: Special Summon 1 monster Memento Level lebih rendah dari tangan/GY — ambil Shleepy (Level 3) dari GY. Akihiron yang hancur oleh efek kartu juga mengambil 1 kartu Memento lain yang ter-banish/di GY ke tangan — ambil Fusion yang ter-banish.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst",
+     "penjelasan": "Goblin di field menghancurkan Shleepy, lalu mengirim maks 2 kartu Memento nama beda dari Deck ke GY: 1 nama cadangan (Dark Blade) + 1 Trap Memento (Cranium Burst — yang ada di deck ini, BUKAN Fracture Dance).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY",
+     "penjelasan": "Shleepy yang hancur oleh efek kartu mengirim 1 kartu Memento dari Deck ke GY — kirim Tatsunootoshigo copy ke-2 sebagai nama cadangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Horned Dragon dari tangan",
+     "penjelasan": "GY sudah berisi 3+ nama Memento berbeda, jadi Horned Dragon bisa di-Special Summon dari tangan. Dia TIDAK punya efek Fusion Summon — jangan andalkan dia sebagai pengganti Fusion Spell.",
+     "kartu": [
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Link Summon S:P Little Knight (Horned + Goblin)",
+     "penjelasan": "Link Summon S:P Little Knight memakai Horned Dragon + Goblin sebagai material (keduanya ke GY). S:P siap banish 1 kartu lawan di giliran lawan.",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+     "penjelasan": "Combined Creation di-Special Summon dari tangan dengan shuffle 5 monster Memento LAIN nama beda dari tangan dan/atau GY ke Deck: Twin Dragon, Ghattic, Shleepy, Goblin, Dark Blade. Dia monster efek Main Deck 5000/5000 — bukan hasil Fusion Summon.",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Set Bone Party + Fusion",
+     "penjelasan": "Set Bone Party dan Fusion dari tangan (face-down) sebagai disruption + jalan kedua.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "set"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "End Phase: Mementomictlan Set Cranium Burst dari GY",
+     "penjelasan": "Di End Phase, Mementomictlan men-Set 1 Spell/Trap Memento dari GY — ambil Cranium Burst yang dikirim di langkah 14. Board akhir: King + S:P + Combined Creation + Mementomictlan + set Bone Party + set Fusion + set Cranium Burst.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "sumber": "DLM Memento Guide (Tipstyshow_ / Wanderlust) + video IXIIE + efek kartu resmi",
+   "tag": "Going First"
+  },
+  {
+   "difficulty": "Menengah",
+   "end_board": "Mementomictlan Tecuhtlica - Creation King + S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party + set Mementotlan Fusion + set Mementotlan Cranium Burst.",
+   "id": "dark-blade-1-kartu-going-first",
+   "nama": "Dark Blade 1 Kartu — Going First",
+   "notes": "Line ditulis ulang v1.7 dari tabel DLM guide (DARK BLADE tab, 22 langkah) dan terverifikasi simulator — line lama v1.5 ilegal di langkah 2 (mau Normal Summon Angwitch yang tidak ada di tangan). Kunci combo ini: simpan efek Dark Blade sampai akhir — kalau dipakai di awal, combo kehabisan bahan. Dark Blade starter yang lebih baik melawan Bystial: dia tidak add kartu ke tangan (tidak seperti Angwitch), dan varian DLM-nya memanggil Goblin lewat efeknya supaya Goblin mengirim Ghattic + Shleepy saat board masih kosong (tidak ada yang bisa di-target Bystial). Peringatan Bystial: jangan biarkan monster LIGHT/DARK yang penting nongkrong di GY tanpa perlindungan saat lawan mungkin memegang Bystial. Perbedaan rute video IXIIE (https://www.youtube.com/watch?v=nJG-uX22jBQ — sumber sekunder): Tatsu kirim Goblin+Mace+Ghattic (=4, bukan Goblin+Mace+Shleepy =5); Twin Dragon di-Fusion dulu baru King; Twin search Horned Dragon + Akihiron (bukan Horned + Combined Creation); endboard video I:P + Steelswarm Roach + Combined Creation dengan King sengaja ditahan (3 zona monster Duel Links) — Steelswarm Roach TIDAK ada di Extra Deck user, jadi rute video tidak dipakai mentah-mentah di sini. Demo 1 video BUKAN bare 1-card line (mulai dari Skill search + Bone Party + Shleepy di tangan). Skill — Precious Cards of the Dark: line 1-kartu ini berasumsi kamu sudah memakai Skill di awal Main Phase untuk mencari starter (taruh 1 kartu dari tangan ke bawah Deck ATAU kirim ke GY, lalu draw 2; kalau kamu going second di turn pertama, draw 3). Syarat Skill: Deck berisi 6+ monster DARK — deck ini punya 7 (Angwitch 2, Dark Blade 2, Goblin 1, Ghattic 1, Horned Dragon 1). Opsi 'kirim ke GY' bisa membuang 1 kartu Memento ke GY — nambah nama buat syarat Combined Creation (5 nama) / Horned Dragon (3 nama). Opsi 'taruh ke bawah Deck' bisa mengembalikan kartu mati yang ke-draw kepagian (mis. Combined Creation sebelum GY siap). Skill bisa dipakai 1x per turn, maks 2x per Duel.",
+   "starter": [
+    "Mementotlan Dark Blade"
+   ],
+   "butuh": [
+    "Mementotlan Dark Blade"
+   ],
+   "skor_endboard": 7,
+   "steps": [
+    {
+     "judul": "Normal Summon Dark Blade — JANGAN pakai efek discard-nya",
+     "penjelasan": "Normal Summon Dark Blade. Efek ke-1-nya (discard 1 kartu Memento lalu hancurkan 1 Spell/Trap lawan) TIDAK bisa dipakai di bare 1-card line: tidak ada kartu Memento di tangan untuk di-discard dan tidak ada backrow lawan di turn 1.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Dark Blade efek 2: hancurkan dirinya, SS Angwitch dari Deck",
+     "penjelasan": "Dark Blade menghancurkan dirinya sendiri (efek ke-2, Main Phase), lalu Special Summon 1 monster Memento Level 3 atau lebih rendah dari Deck — ambil Angwitch. Body-netral: hancurkan 1, SS 1.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Angwitch efek 1: search Tatsunootoshigo",
+     "penjelasan": "Angwitch yang baru di-Special Summon mencari 1 monster Memento dari Deck — ambil Tatsunootoshigo.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy",
+     "penjelasan": "Sama seperti line Angwitch: Tatsu hancurkan dirinya sendiri (Level 5), kirim Goblin (1) + Mace (1) + Shleepy (3) = 5 dari Deck ke GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Angwitch efek 2: hancurkan dirinya, SS Mace dari GY",
+     "penjelasan": "Angwitch menargetkan Mace di GY (Level 1), menghancurkan dirinya sendiri, SS Mace dari GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Mace efek: hancurkan dirinya, search Mementotlan Fusion",
+     "penjelasan": "Mace di field menghancurkan dirinya sendiri dan mencari Fusion dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Creation King (Tatsu + Mace + Dark Blade dari GY)",
+     "penjelasan": "Aktifkan Fusion; material GY (boleh karena ada monster yang hancur oleh efek kartu turn ini) di-shuffle ke Deck: Tatsunootoshigo + Mace + Dark Blade (3 material) jadi Creation King.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King efek: kirim King ke-2 + Akihiron + Ghattic ke GY",
+     "penjelasan": "King mengirim 3 kartu Memento dari Deck/Extra ke GY: 1 copy King lagi, Akihiron, Ghattic.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Ghattic revive, ambil Shleepy dari GY",
+     "penjelasan": "Ghattic dikirim oleh efek monster Memento (King) jadi revive sendiri; ambil Shleepy dari GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+     "penjelasan": "Copy King di GY di-banish untuk mengambil Mementomictlan, lalu aktifkan Field Spell itu.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "SS Shleepy dari tangan, Fusion jadi Twin Dragon",
+     "penjelasan": "Shleepy di-SS dari tangan (ada monster yang hancur oleh efek kartu turn ini), lalu efek Fusion-nya: Shleepy + Ghattic di field jadi Twin Dragon.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation",
+     "penjelasan": "Twin menghancurkan dirinya sendiri (bukan King — itu typo DLM, lihat combo Angwitch), add Horned Dragon + Combined Creation dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Twin revive Goblin, Akihiron SS sendiri",
+     "penjelasan": "Twin yang hancur memicu float-nya: SS Goblin (Level 1) dari GY. Akihiron di GY SS sendiri karena ada monster Memento di field yang hancur oleh efek kartu.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion efek GY: banish, hancurkan Akihiron, add Bone Party",
+     "penjelasan": "Fusion di GY di-banish; hancurkan Akihiron di field; add Bone Party dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Mementomictlan revive Shleepy, Akihiron ambil Fusion",
+     "penjelasan": "Akihiron hancur (Level 5) memicu Mementomictlan: SS Shleepy (Level 3) dari GY. Akihiron mengambil Fusion yang ter-banish ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst",
+     "penjelasan": "Goblin di field menghancurkan Shleepy, kirim 1 nama cadangan (Dark Blade) + 1 Trap Memento (Cranium Burst — yang ada di deck ini, BUKAN Fracture Dance) dari Deck ke GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY",
+     "penjelasan": "Shleepy yang hancur oleh efek kartu mengirim 1 kartu Memento dari Deck ke GY — kirim Tatsunootoshigo copy ke-2.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Horned Dragon dari tangan",
+     "penjelasan": "GY sudah 3+ nama Memento berbeda, jadi Horned Dragon bisa di-SS dari tangan. Dia TIDAK punya efek Fusion Summon.",
+     "kartu": [
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Link Summon S:P Little Knight (Horned + Goblin)",
+     "penjelasan": "Link Summon S:P Little Knight memakai Horned Dragon + Goblin (keduanya ke GY).",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade",
+     "penjelasan": "Combined Creation di-SS dari tangan dengan shuffle 5 monster Memento nama beda dari GY: Twin Dragon, Ghattic, Shleepy, Goblin, Dark Blade (yang dikirim langkah 16).",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Set Bone Party + Fusion",
+     "penjelasan": "Set Bone Party dan Fusion dari tangan (face-down).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "set"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "End Phase: Mementomictlan Set Cranium Burst dari GY",
+     "penjelasan": "Di End Phase, Mementomictlan men-Set Cranium Burst dari GY. Board akhir sama seperti line Angwitch.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "sumber": "DLM Memento Guide (Tipstyshow_ / Wanderlust) + video IXIIE + efek kartu resmi",
+   "tag": "Going First"
+  },
+  {
+   "difficulty": "Menengah",
+   "end_board": "S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Cranium Burst + set Mementotlan Fusion + set Mementotlan Bone Party.",
+   "id": "goblin-1-kartu-going-first",
+   "nama": "Goblin 1 Kartu — Going First",
+   "notes": "Line ditulis ulang v1.7 dari tabel DLM guide (GOBLIN tab, 19 langkah, varian Ghattic + Fusion) dan terverifikasi simulator — line lama v1.5 ilegal di langkah 3 (efek GY Fusion butuh 1 monster di field untuk dihancurkan, padahal Goblin sudah menghancurkan dirinya sendiri di langkah 2). Goblin cuma 1x di deck ini. Perhatian: rute Goblin yang diucapkan di video IXIIE (kirim Ghattic + Angwitch) TIDAK lengkap sebagai bare 1-card line — Angwitch yang diambil Ghattic ke tangan tidak bisa di-Normal Summon karena Normal Summon sudah dipakai Goblin, dan video tidak menjelaskan cara Angwitch itu sampai ke field (di demo yang dimainkan, Angwitch sampai ke field lewat Bone Party). Varian lain yang terpublikasi (Master Duel Meta): Goblin kirim Ghattic + Shleepy. Skill — Precious Cards of the Dark: line 1-kartu ini berasumsi kamu sudah memakai Skill di awal Main Phase untuk mencari starter (taruh 1 kartu dari tangan ke bawah Deck ATAU kirim ke GY, lalu draw 2; kalau kamu going second di turn pertama, draw 3). Syarat Skill: Deck berisi 6+ monster DARK — deck ini punya 7 (Angwitch 2, Dark Blade 2, Goblin 1, Ghattic 1, Horned Dragon 1). Opsi 'kirim ke GY' bisa membuang 1 kartu Memento ke GY — nambah nama buat syarat Combined Creation (5 nama) / Horned Dragon (3 nama). Opsi 'taruh ke bawah Deck' bisa mengembalikan kartu mati yang ke-draw kepagian (mis. Combined Creation sebelum GY siap). Skill bisa dipakai 1x per turn, maks 2x per Duel.",
+   "starter": [
+    "Mementotlan Goblin"
+   ],
+   "butuh": [
+    "Mementotlan Goblin"
+   ],
+   "skor_endboard": 6,
+   "steps": [
+    {
+     "judul": "Normal Summon Goblin, kirim Ghattic + Fusion ke GY",
+     "penjelasan": "Goblin di-Normal Summon, efeknya menghancurkan dirinya sendiri lalu mengirim 2 kartu Memento nama beda dari Deck ke GY: Ghattic + Mementotlan Fusion.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Ghattic revive, ambil Fusion dari GY",
+     "penjelasan": "Ghattic dikirim ke GY oleh efek monster Memento (Goblin), jadi ia Special Summon dirinya sendiri. Saat di-summon, ia mengambil 1 kartu Memento dari GY ke tangan — ambil Fusion.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Twin Dragon (Ghattic + Goblin dari GY)",
+     "penjelasan": "Aktifkan Fusion. Goblin hancur oleh efek kartu turn ini, jadi Fusion boleh memakai monster Memento dari GY sebagai material: Ghattic dari field ke GY, Goblin dari GY di-shuffle kembali ke Deck. Twin Dragon (2 material).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin efek: hancurkan dirinya, add Shleepy + Tatsunootoshigo",
+     "penjelasan": "Twin menghancurkan dirinya sendiri, add 2 monster Memento nama beda dari Deck: Shleepy + Tatsunootoshigo.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Twin float: SS Ghattic dari GY",
+     "penjelasan": "Twin yang di-Fusion Summon lalu hancur memicu float-nya: Special Summon 1 monster Memento Level 6 atau lebih rendah dari GY — ambil Ghattic.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "SS Shleepy dari tangan, Fusion jadi Creation King",
+     "penjelasan": "Shleepy di-SS dari tangan (ada monster yang hancur oleh efek kartu turn ini). Efek Fusion-nya: pakai Tatsunootoshigo (tangan) + Shleepy + Ghattic (field) jadi Creation King (3 material).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King efek: kirim Dark Blade + Akihiron + Combined Creation ke GY",
+     "penjelasan": "King mengirim 3 kartu Memento dari Deck ke GY: Dark Blade, Akihiron, dan Combined Creation (dia monster Main Deck — dikirim dari Deck, bukan Extra).",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party",
+     "penjelasan": "Fusion di GY di-banish; hancurkan King di field; add Bone Party dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Akihiron SS sendiri dari GY",
+     "penjelasan": "King dihancurkan oleh efek kartu selagi Akihiron di GY — Akihiron Special Summon dirinya sendiri.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "King di GY: banish, add Mementomictlan, aktifkan",
+     "penjelasan": "Copy King yang ada di GY di-banish untuk mengambil Mementomictlan dari Deck, lalu aktifkan Field Spell itu.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck",
+     "penjelasan": "Bone Party menghancurkan Akihiron di field, lalu Special Summon 1 monster Memento nama beda dari Deck dalam Defense Position — ambil Angwitch.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Mementomictlan SS Dark Blade, Angwitch search Horned, Akihiron ambil Fusion",
+     "penjelasan": "Akihiron hancur (Level 5) memicu tiga efek sekaligus: Mementomictlan SS Dark Blade (Level 4 < 5) dari GY; Angwitch yang baru di-summon search Horned Dragon dari Deck; Akihiron yang hancur oleh efek kartu mengambil Fusion yang ter-banish ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Dark Blade efek 2: hancurkan dirinya, SS Mace dari Deck",
+     "penjelasan": "Dark Blade menghancurkan dirinya sendiri, SS 1 monster Memento Level 3 atau lebih rendah dari Deck — ambil Mace (Level 1).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Mace efek: hancurkan dirinya, add Cranium Burst",
+     "penjelasan": "Mace di field menghancurkan dirinya sendiri dan mencari 1 kartu Memento apa saja dari Deck — ambil Trap Memento Cranium Burst (yang ada di deck ini, BUKAN Fracture Dance).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "SS Horned Dragon dari tangan",
+     "penjelasan": "GY sudah 3+ nama Memento berbeda, jadi Horned Dragon bisa di-SS dari tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Link Summon S:P Little Knight (Horned + Angwitch)",
+     "penjelasan": "Link Summon S:P Little Knight memakai Horned Dragon + Angwitch (keduanya ke GY).",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation dari GY: shuffle Twin, Ghattic, Shleepy, Mace, Tatsu",
+     "penjelasan": "Combined Creation di-SS dari GY (dia dikirim ke sana di langkah 7) dengan shuffle 5 monster Memento nama beda dari tangan dan/atau GY ke Deck: Twin Dragon, Ghattic, Shleepy, Mace, Tatsunootoshigo.",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Set Cranium Burst + Fusion",
+     "penjelasan": "Set Cranium Burst dan Fusion dari tangan (face-down).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "set"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "End Phase: Mementomictlan Set Bone Party dari GY",
+     "penjelasan": "Di End Phase, Mementomictlan men-Set Bone Party dari GY. Board akhir: S:P + Combined Creation + Mementomictlan + set Cranium Burst + set Fusion + set Bone Party. (King dihancurkan di langkah 8 dan ter-banish di langkah 10, jadi tidak ada di endboard.)",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "sumber": "DLM Memento Guide (Tipstyshow_ / Wanderlust) + video IXIIE + efek kartu resmi",
+   "tag": "Going First"
+  },
+  {
+   "difficulty": "Menengah",
+   "end_board": "S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party.",
+   "id": "tatsunootoshigo-extender-2-kartu",
+   "nama": "Tatsunootoshigo 1 Kartu — Going First",
+   "notes": "Line ditulis ulang v1.7 sebagai line 1-KARTU (starter hanya Tatsunootoshigo) — derived dari teks kartu resmi dan terverifikasi simulator. Konsepnya sama dengan 'Only Tatsu Combo' di video Dueling Unlocked (https://www.youtube.com/watch?v=51Lyb3mvYDw, 17:11), tapi transkrip video itu tidak bisa diambil dari VM ini (YouTube bot-check), jadi langkah persis video TIDAK diklaim di sini — line ini hasil derivasi sendiri, bukan salinan video. Line lama v1.5 adalah varian 2-kartu yang samar (langkah 2-3 cabang alternatif, Fusion diklaim tanpa ada di tangan) dan ilegal di sim. Kunci line ini: Tatsu kirim Goblin+Mace+Ghattic (=4 ≤ 5), Ghattic ambil Mace, Normal Summon Mace (masih gratis), Mace search Fusion. Koreksi ronde 2 (simulator): endboard awal mengklaim 'set Fusion', tapi satu-satunya copy Fusion yang terjangkau sudah dipakai 2x dan berakhir di GY — jadi endboard yang benar hanya set Bone Party. Skill — Precious Cards of the Dark: line ini berasumsi kamu sudah memakai Skill di awal Main Phase untuk mencari starter (taruh 1 kartu dari tangan ke bawah Deck ATAU kirim ke GY, lalu draw 2; kalau kamu going second di turn pertama, draw 3). Syarat Skill: Deck berisi 6+ monster DARK — deck ini punya 7 (Angwitch 2, Dark Blade 2, Goblin 1, Ghattic 1, Horned Dragon 1). Opsi 'kirim ke GY' bisa membuang 1 kartu Memento ke GY (nambah nama buat Combined Creation / Horned Dragon); opsi 'taruh ke bawah Deck' bisa mengembalikan kartu mati yang ke-draw kepagian (mis. Combined Creation sebelum GY siap). Skill 1x per turn, maks 2x per Duel.",
+   "starter": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "butuh": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "skor_endboard": 4,
+   "steps": [
+    {
+     "judul": "Special Summon Tatsunootoshigo dari tangan",
+     "penjelasan": "Tatsunootoshigo bisa di-SS dari tangan karena tidak ada monster face-up non-Memento di field (field masih kosong). Normal Summon masih gratis — belum dipakai.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Tatsu efek: hancurkan dirinya, kirim Goblin + Mace + Ghattic; Ghattic revive, ambil Mace",
+     "penjelasan": "Tatsu menghancurkan dirinya sendiri (Level 5), kirim Goblin (1) + Mace (1) + Ghattic (2) = 4 dari Deck ke GY. Ghattic yang dikirim oleh efek monster Memento revive sendiri, lalu mengambil Mace dari GY ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Normal Summon Mace dari tangan",
+     "penjelasan": "Mace di tangan (diambil Ghattic di langkah 2) di-Normal Summon — Normal Summon masih gratis karena Tatsu tadi di-Special Summon, bukan Normal Summon.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Mace efek: hancurkan Ghattic, search Fusion; Ghattic revive lagi, ambil Goblin",
+     "penjelasan": "Mace di field menghancurkan Ghattic dan mencari Fusion dari Deck. Ghattic yang dihancurkan efek monster Memento (Mace) revive lagi dari GY, lalu mengambil Goblin dari GY ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Creation King (Ghattic + Mace + Tatsu dari GY)",
+     "penjelasan": "Aktifkan Fusion; material GY (boleh karena ada monster yang hancur oleh efek kartu turn ini) di-shuffle ke Deck: Ghattic + Mace (field) + Tatsunootoshigo (GY) jadi Creation King.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King efek: kirim King ke-2 + Akihiron + Shleepy ke GY",
+     "penjelasan": "King mengirim 3 kartu Memento dari Deck/Extra ke GY: 1 copy King lagi, Akihiron, Shleepy.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+     "penjelasan": "Copy King di GY di-banish untuk mengambil Mementomictlan, lalu aktifkan Field Spell itu.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party — Akihiron + Goblin naik",
+     "penjelasan": "Fusion di GY di-banish; hancurkan King, add Bone Party. King hancur memicu dua efek: Akihiron di GY Special Summon dirinya sendiri, dan Mementomictlan Special Summon 1 monster Memento Level lebih rendah dari tangan/GY — ambil Goblin (Level 1) dari tangan. (Efek SS Mementomictlan hanya 1x per turn — sudah dipakai di sini.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion",
+     "penjelasan": "Bone Party menghancurkan Akihiron di field, lalu Special Summon Angwitch dari Deck dalam Defense Position. Akihiron yang hancur oleh efek kartu mengambil Fusion yang ter-banish ke tangan. Angwitch yang baru di-summon mencari Horned Dragon dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Twin Dragon (Angwitch + Goblin di field)",
+     "penjelasan": "Aktifkan Fusion kedua dari tangan; material Angwitch + Goblin di field jadi Twin Dragon.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin efek: hancurkan dirinya, add Combined Creation + Dark Blade; Twin float SS Ghattic",
+     "penjelasan": "Twin menghancurkan dirinya sendiri, add Combined Creation + Dark Blade dari Deck. Twin yang hancur memicu float-nya: SS Ghattic (Level 2) dari GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "SS Horned Dragon dari tangan",
+     "penjelasan": "GY sudah 3+ nama Memento berbeda, jadi Horned Dragon bisa di-SS dari tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Link Summon S:P Little Knight (Horned + Ghattic)",
+     "penjelasan": "Link Summon S:P Little Knight memakai Horned Dragon + Ghattic (keduanya ke GY).",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation: shuffle Twin, Shleepy, Goblin, Dark Blade, Akihiron",
+     "penjelasan": "Combined Creation di-SS dari tangan dengan shuffle 5 monster Memento nama beda dari tangan dan/atau GY ke Deck: Twin Dragon, Shleepy, Goblin, Dark Blade (di tangan), Akihiron.",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "End Phase: Mementomictlan Set Bone Party dari GY",
+     "penjelasan": "Di End Phase, Mementomictlan men-Set Bone Party dari GY. Board akhir: S:P + Combined Creation + Mementomictlan + set Bone Party. (Fusion TIDAK bisa di-set di akhir line ini — satu-satunya copy yang terjangkau sudah dipakai 2x (langkah 5 dan 10) dan berakhir di GY; Mementomictlan End Phase hanya Set 1 kartu. Fusion di GY masih bisa dipakai turn berikut lewat efek GY-nya.)",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "set"
+      }
+     ]
+    },
+    {
+     "judul": "End board: S:P + Combined Creation + Mementomictlan + set Bone Party",
+     "penjelasan": "Board akhir: S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party. (King dihancurkan di langkah 8 dan ter-banish di langkah 7, jadi tidak ada di endboard.)",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      }
+     ]
+    }
+   ],
+   "sumber": "Efek kartu resmi (line derived, terverifikasi simulator) + video Dueling Unlocked 'Only Tatsu Combo'",
+   "tag": "Going First"
+  },
+  {
+   "difficulty": "Sulit",
+   "end_board": "Mementoal Tecuhtlica - Combined Creation (5000/5000) + Mementomictlan Tecuhtlica - Creation King menyerang langsung via Akihiron (8000 damage, OTK). Bukan end board bertahan — kalau OTK gagal, kamu harus punya sisa sumber daya untuk turn berikutnya.",
+   "id": "otk-going-second-combined-creation",
+   "nama": "OTK Going Second — Combined Creation + Akihiron Direct Attack",
+   "notes": "Line dibangun ulang v1.7 dari core Angwitch yang terverifikasi simulator — line lama v1.5 tidak nyambung (langkah 3 mengklaim 'GY 5 nama' padahal aksi yang disebut cuma menghasilkan 1 nama; langkah 4 mau SS Combined Creation tanpa 5 nama di GY). Combined Creation adalah monster EFEK Main Deck, BUKAN hasil Fusion Summon: dia di-SS dari tangan dengan shuffle 5 monster 'Memento' LAIN nama beda dari tangan dan/atau GY ke Deck. Board breaker going-second di deck ini: Forbidden Droplet 2x, Cosmic Cyclone 2x (banish backrow), Kumongous + Santa Claws (Kaiju ke monster lawan). OTK ini butuh 2 hal sekaligus: board breaker di tangan DAN 5 nama Memento di GY sebelum Combined Creation bisa naik. Akihiron: efek direct attack-nya hanya berlaku di turn dia di-summon — dia harus di-summon di turn ini juga. Zona monster Duel Links cuma 3: Goblin harus dibuang dulu lewat Bone Party (mode add) supaya Akihiron + Combined Creation muat — itu koreksi ronde 2 dari simulator. Skill — Precious Cards of the Dark: line going-second ini berasumsi kamu sudah memakai Skill di awal Main Phase untuk mencari starter (taruh 1 kartu dari tangan ke bawah Deck ATAU kirim ke GY, lalu draw 2; kalau kamu going second di turn pertama, draw 3). Syarat Skill: Deck berisi 6+ monster DARK — deck ini punya 7 (Angwitch 2, Dark Blade 2, Goblin 1, Ghattic 1, Horned Dragon 1). Opsi 'kirim ke GY' bisa membuang 1 kartu Memento ke GY (nambah nama buat Combined Creation / Horned Dragon); opsi 'taruh ke bawah Deck' bisa mengembalikan kartu mati yang ke-draw kepagian (mis. Combined Creation sebelum GY siap). Skill 1x per turn, maks 2x per Duel.",
+   "starter": [
+    "Board breaker (Forbidden Droplet / Cosmic Cyclone / Kaiju)",
+    "1 starter Memento (Angwitch / Goblin / Tatsunootoshigo + teman)"
+   ],
+   "butuh": [
+    "Forbidden Droplet",
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade"
+   ],
+   "skor_endboard": 4,
+   "steps": [
+    {
+     "judul": "Board breaker dulu: Droplet buang Dark Blade (biaya), negate 1 efek monster lawan",
+     "penjelasan": "Jangan main engine ke board lawan yang penuh. Forbidden Droplet: buang 1 kartu lain dari tangan/field ke GY sebagai biaya (di sini Dark Blade — sekalian nambah nama Memento di GY), negate 1 efek monster lawan + ATK-nya jadi setengah. Kalau board lawan lebih berat, pakai Cosmic Cyclone (banish backrow) atau Kaiju dulu.",
+     "kartu": [
+      {
+       "nama": "Forbidden Droplet",
+       "aksi": "buang"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "buang"
+      }
+     ]
+    },
+    {
+     "judul": "Normal Summon Angwitch, search Tatsunootoshigo",
+     "penjelasan": "Setelah board bersih, jalankan starter seperti combo going-first: Angwitch search Tatsunootoshigo.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy",
+     "penjelasan": "Tatsu hancurkan dirinya sendiri (Level 5), kirim Goblin (1) + Mace (1) + Shleepy (3) = 5.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Angwitch efek 2: hancurkan dirinya, SS Mace dari GY",
+     "penjelasan": "Angwitch menargetkan Mace di GY (Level 1), menghancurkan dirinya sendiri, SS Mace dari GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Mace efek: hancurkan dirinya, search Mementotlan Fusion",
+     "penjelasan": "Mace di field menghancurkan dirinya sendiri dan mencari Fusion dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Creation King (Tatsu + Mace + Angwitch dari GY)",
+     "penjelasan": "Aktifkan Fusion; material GY di-shuffle ke Deck: Tatsu + Mace + Angwitch jadi Creation King.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King efek: kirim King ke-2 + Akihiron + Ghattic ke GY",
+     "penjelasan": "King mengirim 3 kartu Memento dari Deck/Extra ke GY: 1 copy King lagi, Akihiron, Ghattic.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Ghattic revive, ambil Shleepy dari GY",
+     "penjelasan": "Ghattic dikirim oleh efek monster Memento (King) jadi revive sendiri; saat di-summon ia mengambil Shleepy dari GY ke tangan. (Langkah ini terlewat di draf awal v1.7 — tanpa ini Shleepy tetap di GY dan langkah 9 tidak bisa jalan; dikoreksi sebelum simulasi.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+     "penjelasan": "Copy King di GY di-banish untuk mengambil Mementomictlan, lalu aktifkan Field Spell itu.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "SS Shleepy dari tangan, Fusion jadi Twin Dragon",
+     "penjelasan": "Shleepy di-SS dari tangan, lalu efek Fusion-nya: Shleepy + Ghattic di field jadi Twin Dragon.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation",
+     "penjelasan": "Twin menghancurkan dirinya sendiri, add Horned Dragon + Combined Creation dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Twin revive Goblin, Akihiron SS sendiri",
+     "penjelasan": "Twin yang hancur memicu float-nya: SS Goblin dari GY. Akihiron di GY SS sendiri.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion efek GY: banish, hancurkan Akihiron, add Bone Party",
+     "penjelasan": "Fusion di GY di-banish; hancurkan Akihiron di field; add Bone Party dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Chain: Mementomictlan revive Shleepy, Akihiron ambil Fusion",
+     "penjelasan": "Akihiron hancur (Level 5) memicu Mementomictlan: SS Shleepy (Level 3) dari GY. Akihiron mengambil Fusion yang ter-banish ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst",
+     "penjelasan": "Goblin di field menghancurkan Shleepy, kirim Dark Blade + Cranium Burst dari Deck ke GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY",
+     "penjelasan": "Shleepy yang hancur oleh efek kartu mengirim Tatsunootoshigo copy ke-2 dari Deck ke GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Bone Party: hancurkan Goblin di field, ADD Angwitch ke-2 ke tangan",
+     "penjelasan": "Goblin HARUS pergi dari field — kalau tidak, tidak ada zona kosong buat Akihiron + Combined Creation (Duel Links cuma 3 zona monster; saat ini field King + Goblin). Bone Party menghancurkan Goblin di field dan mengambil Angwitch ke-2 dari Deck ke TANGAN (mode add, bukan SS) supaya zonanya benar-benar kosong. (Koreksi ronde 2: draf awal langsung SS Combined Creation lalu mau SS Akihiron — field sudah 3/3, ilegal.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Akihiron SS sendiri dari GY — direct attack aktif turn ini",
+     "penjelasan": "Akihiron di GY Special Summon dirinya sendiri (ada monster Memento di field yang hancur oleh efek kartu selagi ia di GY — Shleepy di langkah 15, Goblin di langkah 17). Efek direct attack Akihiron HANYA berlaku di turn dia di-summon — jadi serangan harus jalan turn ini juga. Field sekarang: King + Akihiron (2 zona, 1 kosong).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Dark Blade, Tatsu",
+     "penjelasan": "Combined Creation di-SS dari tangan dengan shuffle 5 monster Memento nama beda dari GY: Twin Dragon, Ghattic, Shleepy, Dark Blade, Tatsunootoshigo. (Horned Dragon TIDAK di-SS di line ini — tidak perlu, damage sudah cukup; dia tetap di tangan sebagai cadangan.) Field sekarang penuh 3/3: King + Akihiron + Combined Creation.",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Serang langsung: Combined Creation 5000 + King 3000 = 8000 (OTK)",
+     "penjelasan": "Turn ini monster Memento Level 9+ bisa menyerang langsung (efek Akihiron). Combined Creation (Level 11, 5000 ATK) + Creation King (Level 9, 3000 ATK) menyerang langsung = 8000 damage, melebihi 4000 LP Duel Links.",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "hancurkan"
+      }
+     ]
+    }
+   ],
+   "sumber": "DLM Memento Guide + efek kartu resmi",
+   "tag": "Going Second / OTK"
+  },
+  {
+   "difficulty": "Menengah",
+   "end_board": "S:P Little Knight banish 1 kartu lawan + Mementotlan Cranium Burst negate 1 efek monster + Chain Close kunci Spell/Trap lawan; board sendiri kembali utuh: Mementomictlan Tecuhtlica - Creation King + S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + Mementotlan Cranium Burst (face-up).",
+   "id": "giliran-lawan-disruption",
+   "nama": "Giliran Lawan — Disruption (Cranium Burst, S:P, Creation King)",
+   "notes": "Ditulis ulang v1.7 dengan asumsi board BARU (King + S:P + Combined Creation + Mementomictlan + set Bone Party/Fusion/Cranium Burst) — line lama v1.5 berasumsi board lama (King + I:P) dan langkah 3-nya ilegal di sim (Cranium Burst negate butuh Combined Creation di field, padahal board lama tidak punya). Koreksi ronde 2 (simulator): draf awal v1.7 mau revive Horned langsung dari board penuh 3/3 — ilegal, tidak ada zona kosong. Urutan yang benar: S:P banish dulu (S:P ikut ter-banish sampai End Phase, 1 zona kosong), baru Combined revive Horned; King hancurkan Horned; Mementomictlan sengaja TIDAK dipakai supaya S:P bisa kembali di End Phase. Disruption Memento itu reaktif — jangan asal buang semua di langkah pertama lawan. Prioritas: S:P banish ke boss lawan, Cranium Burst ke kartu yang melindungi combo lawan, Creation King untuk efek berantai. Chain Close diasumsikan ada di tangan (draw / sisa tangan turn 1). Kalau semua disruption habis tapi lawan masih jalan, simpan GY untuk turn berikutnya.",
+   "starter": [
+    "End board going-first (King + S:P + Combined Creation + Mementomictlan + set Bone Party/Fusion/Cranium Burst + GY terisi)"
+   ],
+   "butuh": [],
+   "situasional": true,
+   "skor_endboard": 0,
+   "steps": [
+    {
+     "judul": "S:P Little Knight banish 1 kartu lawan (S:P ikut ter-banish sampai End Phase)",
+     "penjelasan": "Saat lawan mengaktifkan efek, S:P Little Knight (Quick Effect, di giliran lawan) banish 1 kartu lawan — pakai ke boss / kartu yang paling mengancam, bukan yang pertama terlihat. S:P sendiri ikut ter-banish sampai End Phase — dan justru itu yang membebaskan 1 zona monster (board tadinya penuh 3/3), supaya Combined Creation bisa revive di langkah berikut.",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "banish"
+      }
+     ]
+    },
+    {
+     "judul": "Lawan aktifkan efek → Combined Creation revive Horned Dragon dari GY",
+     "penjelasan": "Sekali per turn, kalau lawan mengaktifkan kartu/efek, Combined Creation bisa Special Summon 1 monster Memento dari tangan/GY — ambil Horned Dragon dari GY (2850 ATK) sebagai body tambahan. Ini baru bisa jalan karena S:P sudah pergi dari field di langkah 1 (zona kosong 1).",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "King Quick Effect: hancurkan Horned + 1 kartu lawan",
+     "penjelasan": "Creation King (Quick Effect) menghancurkan 1 monster Memento sendiri dan jumlah kartu lawan yang sama — hancurkan Horned Dragon + 1 kartu lawan. Mementomictlan SENGAJA tidak dipakai di sini: kalau ia SS Akihiron sekarang, field jadi penuh lagi (King + Combined + Akihiron) dan S:P tidak bisa kembali di End Phase. Akihiron tetap di GY sebagai modal turn berikut. (Horned yang hancur oleh efek kartu juga memicu efeknya sendiri — hancurkan 3 kartu face-up di field — pakai kalau situasinya menguntungkan.)",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "hancurkan"
+      }
+     ]
+    },
+    {
+     "judul": "Cranium Burst: balik + negate efek monster lawan",
+     "penjelasan": "Balik Cranium Burst yang sudah di-set (Continuous Trap). Saat lawan mengaktifkan efek monster di field, target 1 Combined Creation yang kamu kontrol (ATK/DEF-nya -1000) untuk negate efek itu. Cranium Burst TIDAK menghancurkan kartu — fungsinya redirect serangan + negate.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Chain Close: kunci Spell/Trap lawan turn ini",
+     "penjelasan": "Chain Close adalah Normal Trap menurut DLM (beberapa sumber lain menyebutnya Counter Trap). Karena ada kartu yang hancur turn ini (Horned Dragon), Chain Close bisa aktif: turn itu lawan tidak bisa mengaktifkan Spell/Trap, dan tidak ada yang bisa merespons aktivasinya.",
+     "kartu": [
+      {
+       "nama": "Chain Close",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "End Phase: S:P kembali; simpan follow-up (Fusion + Bone Party set)",
+     "penjelasan": "Di End Phase, S:P Little Knight kembali ke field (zonanya kosong karena Horned sudah dihancurkan di langkah 3). Board kembali utuh: King + S:P + Combined Creation. Jangan buang semua sumber daya — Fusion dan Bone Party yang masih di-set + GY yang terisi adalah modal serangan balik di turn berikutnya.",
+     "kartu": [
+      {
+       "nama": "S:P Little Knight",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "set"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "sumber": "Efek kartu resmi (board baru v1.7)",
+   "tag": "Lawan"
+  },
+  {
+   "id": "goblin-mace-ensemblue-robin",
+   "nama": "Goblin + Mace → Ensemblue Robin",
+   "tag": "Going First",
+   "difficulty": "Menengah",
+   "starter": [
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Enabler (Angwitch / Dark Blade / Bone Party)"
+   ],
+   "butuh": [
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Angwitch"
+   ],
+   "skor_endboard": 4,
+   "end_board": "Lyrilusc - Ensemblue Robin (bounce saat lawan Special Summon) + Mementomictlan Tecuhtlica - Creation King + Mementoal Tecuhtlica - Combined Creation + Mementomictlan.",
+   "notes": "Line dibangun ulang v1.7 dari mekanisme terverifikasi dan LOLOS simulator — line lama v1.5 ilegal di langkah 2 (mau pakai efek ke-2 Angwitch padahal Angwitch masih di tangan, Normal Summon sudah dipakai Goblin, GY kosong). Kunci line baru: Goblin adalah starter (kirim Ghattic + Fusion), Mace naik ke field lewat Mementomictlan saat King dihancurkan (langkah 8), Goblin kembali lewat Bone Party (langkah 9) — dua monster Level 1 bertemu di field dan di-overlay jadi Robin. Angwitch di tangan dipakai sebagai material Fusion King ke-2 (langkah 11), jadi dia tetap 'enabler' seperti starter yang tertulis. Efek SS Mementomictlan hanya 1x per turn — dipakai sekali di langkah 8. Robin (WIND Rank 1, 1000 ATK dengan 2 material): saat lawan Special Summon monster, detach 1 material untuk mengembalikan monster itu ke tangan. Goblin & Mace masing-masing cuma 1x di deck ini.",
+   "steps": [
+    {
+     "judul": "Normal Summon Goblin, kirim Ghattic + Fusion ke GY",
+     "penjelasan": "Goblin di-Normal Summon, efeknya menghancurkan dirinya sendiri lalu mengirim 2 kartu Memento nama beda dari Deck ke GY: Ghattic + Mementotlan Fusion. Ghattic yang dikirim oleh efek monster Memento revive sendiri, lalu mengambil Fusion dari GY ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Twin Dragon (Ghattic + Goblin dari GY)",
+     "penjelasan": "Aktifkan Fusion. Goblin hancur oleh efek kartu turn ini, jadi Fusion boleh memakai monster Memento dari GY sebagai material: Ghattic dari field ke GY, Goblin dari GY di-shuffle kembali ke Deck. Twin Dragon (2 material).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin efek: hancurkan dirinya, add Shleepy + Tatsunootoshigo",
+     "penjelasan": "Twin menghancurkan dirinya sendiri, add 2 monster Memento nama beda dari Deck: Shleepy + Tatsunootoshigo.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Twin float: SS Ghattic dari GY",
+     "penjelasan": "Twin yang di-Fusion Summon lalu hancur memicu float-nya: Special Summon 1 monster Memento Level 6 atau lebih rendah dari GY — ambil Ghattic.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "SS Shleepy dari tangan, Fusion jadi Creation King",
+     "penjelasan": "Shleepy di-SS dari tangan (ada monster yang hancur oleh efek kartu turn ini). Efek Fusion-nya: pakai Tatsunootoshigo (tangan) + Shleepy + Ghattic (field) jadi Creation King (3 material).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King efek: kirim King ke-2 + Akihiron + Combined Creation ke GY",
+     "penjelasan": "King mengirim 3 kartu Memento dari Deck ke GY: 1 copy King lagi, Akihiron, dan Combined Creation (dia monster Main Deck — dikirim dari Deck, bukan Extra).",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "King ke-2 di GY: banish, add Mementomictlan, aktifkan",
+     "penjelasan": "Copy King di GY di-banish untuk mengambil Mementomictlan dari Deck, lalu aktifkan Field Spell itu.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion efek GY: banish, hancurkan King, add Bone Party — Akihiron + Mace naik",
+     "penjelasan": "Fusion di GY di-banish; hancurkan King, add Bone Party. King hancur memicu dua efek: Akihiron di GY Special Summon dirinya sendiri, dan Mementomictlan Special Summon 1 monster Memento Level lebih rendah dari tangan/GY — ambil Mace (Level 1) dari tangan. (Efek SS Mementomictlan hanya 1x per turn — sudah dipakai di sini, jangan dihitung dua kali.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Bone Party: hancurkan Akihiron, SS Goblin dari Deck; Akihiron ambil Fusion",
+     "penjelasan": "Bone Party menghancurkan Akihiron di field, lalu Special Summon 1 monster Memento nama beda dari Deck dalam Defense Position — ambil Goblin (yang tadi di-shuffle kembali ke Deck di langkah 2). Akihiron yang hancur oleh efek kartu mengambil Fusion yang ter-banish ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Xyz Summon Ensemblue Robin (Mace + Goblin)",
+     "penjelasan": "Overlay Mace + Goblin (keduanya Level 1) jadi Lyrilusc - Ensemblue Robin (Rank 1, 1000 ATK dengan 2 material). Simpan materialnya — efek bounce butuh detach 1 material.",
+     "kartu": [
+      {
+       "nama": "Lyrilusc - Ensemblue Robin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Creation King ke-2 (Angwitch + Ghattic + Tatsu dari GY)",
+     "penjelasan": "Aktifkan Fusion kedua dari tangan. Material: Angwitch (tangan) + Ghattic + Tatsunootoshigo (keduanya dari GY, di-shuffle ke Deck — boleh karena ada monster yang hancur oleh efek kartu turn ini). King ke-2 naik ke field.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "King ke-2 efek: kirim Dark Blade + Horned Dragon + Tatsunootoshigo ke GY",
+     "penjelasan": "King mengirim 3 kartu Memento dari Deck ke GY: Dark Blade, Horned Dragon, dan Tatsunootoshigo copy ke-2 — menimbun nama untuk Combined Creation.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation dari GY: shuffle Twin, Shleepy, Tatsu, Akihiron, Dark Blade",
+     "penjelasan": "Combined Creation di-SS dari GY (dia dikirim ke sana di langkah 6) dengan shuffle 5 monster Memento nama beda dari tangan dan/atau GY ke Deck: Twin Dragon, Shleepy, Tatsunootoshigo, Akihiron, Dark Blade. (Koreksi: Ghattic TIDAK bisa dipakai di sini — dia sudah di-shuffle kembali ke Deck sebagai material Fusion King ke-2 di langkah 11; Dark Blade yang dikirim King ke-2 di langkah 12 yang dipakai.)",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "End board: Robin + King + Combined Creation + Mementomictlan",
+     "penjelasan": "Board akhir: Robin (bounce saat lawan Special Summon) + Creation King (grind + cari Mementomictlan dari GY) + Combined Creation (revive Memento saat lawan aktifkan efek) + Mementomictlan. Tangan kosong — tidak ada kartu di-set, jadi jangan buang disruption sembarangan di giliran lawan.",
+     "kartu": [
+      {
+       "nama": "Lyrilusc - Ensemblue Robin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      }
+     ]
+    }
+   ],
+   "sumber": "Efek kartu resmi (line rebuilt v1.7, terverifikasi simulator)"
+  },
+  {
+   "id": "dugares-ensemblue-robin",
+   "nama": "Dugares → Ensemblue Robin — Going First (end board Robin + Combined Creation)",
+   "tag": "Going First",
+   "difficulty": "Sulit",
+   "starter": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party"
+   ],
+   "butuh": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party"
+   ],
+   "skor_endboard": 6,
+   "end_board": "Lyrilusc - Ensemblue Robin (bounce saat lawan Special Summon) + Mementoal Tecuhtlica - Combined Creation 5000/5000 (bisa SS Creation King dari GY saat lawan aktifkan efek) + Dugares the Timeless 1200 ATK (0 material, badan sisa) + Mementomictlan + set Mementotlan Fusion + set Mementotlan Cranium Burst.",
+   "notes": "Koreksi v1.7 ronde 2 (2026-12-02, ditemukan simulator): (1) langkah 6 dikoreksi — Twin Dragon add Tatsunootoshigo ke-2 (bukan Angwitch ke-2) supaya Angwitch ke-2 tetap di Deck untuk Bone Party langkah 10. (2) Mace naik ke field lewat Twin float (langkah 6), BUKAN lewat efek ke-2 Angwitch kedua — draf awal memakai efek ke-2 Angwitch 2x dalam satu turn, padahal efek itu HOPT per nama kartu (tidak bisa dipakai 2x walau oleh 2 copy berbeda). Karena itu King di langkah 7 memakai material Akihiron + Tatsu + Ghattic (Mace tetap di field), dan Dark Blade #1 di-SS Mementomictlan dari TANGAN di langkah 9. Koreksi v1.4.1 (2026-12-02): shuffle Combined Creation memakai Horned Dragon, bukan Tatsunootoshigo (Tatsunootoshigo sudah kembali ke Deck sebagai material Fusion; Goblin+Mace jadi material Robin). Seluruh 16 langkah sudah dicek simulator v1.7 lawan teks kartu resmi (db.yugioh-card.com) — line legal dan LOLOS sim, tapi tetap uji di game sebelum diandalkan. Dugares + Robin + Combined Creation memenuhi 3 zona monster Duel Links, jadi tidak ada I:P/S:P di turn 1; biaya line ini termasuk skip Main Phase 1 turn berikut (efek ke-2 Dugares). Perbedaan rute video IXIIE: Twin di-Fusion dulu baru King; Twin search Horned + Akihiron; endboard video I:P + Steelswarm Roach (tidak ada di Extra Deck user).",
+   "steps": [
+    {
+     "judul": "Normal Summon Angwitch, search Tatsunootoshigo",
+     "penjelasan": "Normal Summon Angwitch. Efek ke-1-nya: add 1 monster Memento dari Deck — ambil Tatsunootoshigo.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "SS Tatsunootoshigo dari tangan; efek hancurkan dirinya, kirim Mace + Goblin + Shleepy dari Deck ke GY",
+     "penjelasan": "Tatsunootoshigo di-SS dari tangan (tidak ada monster non-Memento di field). Efeknya: hancurkan dirinya sendiri (Level 5), kirim Mace (1) + Goblin (1) + Shleepy (3) = 5 dari Deck ke GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Angwitch efek ke-2: target Goblin di GY, hancurkan Angwitch, SS Goblin",
+     "penjelasan": "Angwitch efek ke-2: target Goblin (Level 1, di GY), hancurkan Angwitch sendiri, SS Goblin dari GY. (Satu-satunya pemakaian efek ke-2 Angwitch di line ini — efek ini HOPT per nama kartu, jadi tidak bisa dipakai 2x walau oleh 2 copy berbeda.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Goblin efek: hancurkan dirinya, kirim Ghattic + Akihiron dari Deck ke GY; Ghattic SS, add Shleepy (GY) ke tangan",
+     "penjelasan": "Goblin di field menghancurkan dirinya sendiri, kirim Ghattic + Akihiron dari Deck ke GY. Ghattic yang dikirim oleh efek monster Memento revive sendiri, lalu mengambil Shleepy dari GY ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Shleepy SS sendiri dari tangan; efek Fusion Summon Twin Dragon pakai Ghattic + Shleepy",
+     "penjelasan": "Shleepy di-SS dari tangan (ada monster yang hancur oleh efek kartu turn ini). Efek Fusion-nya: pakai Ghattic + Shleepy di field jadi Twin Dragon.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Twin Dragon: hancurkan DIRINYA, add Horned + Tatsunootoshigo; Twin float SS Mace dari GY; Akihiron SS sendiri",
+     "penjelasan": "Twin Dragon menghancurkan dirinya sendiri (bukan Dark Blade — itu draf lama), add Horned Dragon + Tatsunootoshigo ke-2 dari Deck. Twin yang hancur memicu float-nya: SS Mace (Level 1) dari GY — Mace naik ke field TANPA perlu efek ke-2 Angwitch kedua. Bersamaan dengan itu Akihiron di GY Special Summon dirinya sendiri. (Koreksi ronde 2: draf v1.7 lama memakai efek ke-2 Angwitch 2x dalam satu turn — ilegal, efek itu HOPT per nama kartu.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Twin Dragon",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion: Creation King (Akihiron field + Tatsu GY + Ghattic GY); King kirim King ke-2 + Cranium Burst + Combined Creation",
+     "penjelasan": "Aktifkan Fusion. Material: Akihiron (field) + Tatsunootoshigo (GY) + Ghattic (GY, di-shuffle ke Deck) jadi Creation King. Mace SENGAJA bukan material — dia harus tetap di field untuk Robin nanti. King mengirim 3 kartu Memento dari Deck/Extra ke GY: 1 copy King lagi, Cranium Burst, Combined Creation.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Creation King ke-2 di GY: banish, add Mementomictlan dari Deck; aktifkan Mementomictlan",
+     "penjelasan": "Copy King di GY di-banish untuk mengambil Mementomictlan, lalu aktifkan Field Spell itu.",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementomictlan",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Fusion di GY: banish, hancurkan Creation King, add Bone Party (copy ke-2); Akihiron SS sendiri; Mementomictlan SS Dark Blade #1 dari TANGAN",
+     "penjelasan": "Fusion di GY di-banish; hancurkan King di field; add Bone Party copy ke-2 dari Deck. King hancur memicu dua efek: Akihiron di GY Special Summon dirinya sendiri, dan Mementomictlan Special Summon 1 monster Memento Level lebih rendah dari tangan/GY — ambil Dark Blade #1 dari TANGAN (Twin tidak menghancurkannya kali ini, jadi dia masih di tangan).",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "revive"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Bone Party #1: hancurkan Akihiron di field, SS Angwitch #2 dari Deck; Akihiron ambil Fusion",
+     "penjelasan": "Bone Party menghancurkan Akihiron di field, lalu Special Summon Angwitch ke-2 dari Deck dalam Defense Position. Akihiron yang hancur oleh efek kartu mengambil Fusion yang ter-banish ke tangan.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Bone Party #2: hancurkan Angwitch #2 di field, SS Dark Blade #2 dari Deck",
+     "penjelasan": "Bone Party ke-2 menghancurkan Angwitch #2 di field, lalu Special Summon Dark Blade ke-2 dari Deck dalam Defense Position. (Angwitch #2 tidak dipakai efek ke-2-nya — sudah dipakai Angwitch #1 di langkah 3.)",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Overlay 2 Dark Blade -> Dugares",
+     "penjelasan": "Overlay Dark Blade #1 + Dark Blade #2 (keduanya Level 4) jadi Number 60: Dugares the Timeless.",
+     "kartu": [
+      {
+       "nama": "Number 60: Dugares the Timeless",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Dark Blade",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Dugares efek 2: detach 2, SS Goblin dari GY (Defense)",
+     "penjelasan": "Dugares efek ke-2: detach 2 material, skip Main Phase 1 turn berikut, Special Summon Goblin dari GY dalam Defense Position.",
+     "kartu": [
+      {
+       "nama": "Number 60: Dugares the Timeless",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Overlay Mace + Goblin -> Robin",
+     "penjelasan": "Overlay Mace + Goblin (keduanya Level 1) jadi Lyrilusc - Ensemblue Robin.",
+     "kartu": [
+      {
+       "nama": "Lyrilusc - Ensemblue Robin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Mace",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Goblin",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "SS Combined Creation dari GY (shuffle 5 nama)",
+     "penjelasan": "Combined Creation di-SS dari GY (dia dikirim ke sana di langkah 7) dengan shuffle 5 monster Memento nama beda dari tangan dan/atau GY ke Deck: Angwitch, Horned Dragon, Shleepy, Twin Dragon, Akihiron. (Ghattic TIDAK bisa dipakai — dia sudah di-shuffle kembali ke Deck sebagai material Fusion King di langkah 7.)",
+     "kartu": [
+      {
+       "nama": "Mementoal Tecuhtlica - Combined Creation",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Angwitch",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "kirim"
+      },
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "kirim"
+      }
+     ]
+    },
+    {
+     "judul": "Set Fusion; End Phase Mementomictlan set Cranium Burst dari GY",
+     "penjelasan": "Set Fusion dari tangan (face-down). Di End Phase, Mementomictlan men-Set Cranium Burst dari GY.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "set"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "sumber": "Efek kartu resmi (line DERIVED — terverifikasi simulator v1.7)"
+  },
+  {
+   "difficulty": "Menengah",
+   "end_board": "Creation King saja / Robin saja / set Cranium Burst + GY terisi nama-nama Memento — board minimal yang masih bisa diterima; GY yang terisi adalah modal untuk turn berikut.",
+   "id": "kalau-combo-diganggu-recovery",
+   "nama": "Kalau Combo Diganggu — Recovery",
+   "notes": "Ini panduan cabang, bukan combo linear: tiap langkah adalah keputusan 'kalau X, lakukan Y' sesuai gangguan yang kamu hadapi. Prioritasnya: jangan buang semua extender di langkah pertama — simpan 1 Bone Party / 1 extender untuk jalan kedua. Asumsi board turn-1 yang dipertahankan: King + S:P + Combined Creation + Mementomictlan + set Bone Party/Fusion/Cranium Burst (board baru v1.7). Bystial (Magnamhut/Druiswurm/Saronir) hanya bisa banish monster LIGHT/DARK dari GY. Yang BERISIKO: Angwitch (DARK 3), Dark Blade (DARK 4), Goblin (DARK 1), Mace (LIGHT 1), Ghattic (DARK 2), Horned Dragon (DARK 8), Twin Dragon (LIGHT 7). Yang AMAN: Tatsunootoshigo (EARTH), Shleepy (EARTH), Akihiron (WATER), Combined Creation (EARTH), Creation King (EARTH). Konsep 'Play Through Droll' (video Dueling Unlocked, 21:55): kalau Droll & Lock Bird resolve, semua efek yang add kartu dari Deck ke tangan mati turn itu — jangan pakai search (Angwitch/Mace/Twin); jalan lewat efek yang SS dari Deck/GY tanpa add ke tangan (Bone Party SS, Dark Blade SS dari Deck, Twin float, Mementomictlan SS, Ghattic revive). Langkah persis video tidak terverifikasi (transkrip tidak tersedia) — ini konsepnya saja. Perhatian timer: timer PvP Duel Links itu pool bersama (mulai ±180 detik, +20 detik di awal tiap turn, bukan reset penuh) — kalau recovery sudah makan waktu dan timer menipis, tutup dengan board minimal dan pass. Hitungan live (v1.8): panel Recovery di overlay menghitung dari GY gabungan — GY otomatis mengikuti langkah combo terakhir yang kamu ikuti, ditambah kartu yang kamu buang pakai Skill (Precious Cards of the Dark, maks 2x/Duel) dan kartu yang kamu tandai manual di panel pemilih (mode GY). Yang ditampilkan: jumlah nama Memento beda di GY (target 5 buat SS Combined Creation, 3+ buat SS Horned Dragon dari tangan) + daftar play yang BISA / CEK SYARAT / BELUM BISA. Play yang syaratnya bergantung riwayat duel (mis. Ghattic revive hanya kalau terkirim oleh efek monster Memento; Shleepy SS hanya kalau ada monster sendiri hancur oleh efek kartu turn ini) ditandai CEK SYARAT — overlay tidak tahu riwayatnya, jadi cek sendiri sebelum main.",
+   "starter": [
+    "Combo yang kena ganggu di tengah jalan (negate / Bystial / board breaker lawan)"
+   ],
+   "butuh": [],
+   "situasional": true,
+   "skor_endboard": 0,
+   "steps": [
+    {
+     "judul": "Berhenti & hitung ulang: apa yang masih ada?",
+     "penjelasan": "Sebelum klik apa pun, lihat apa yang masih ada di tangan, field, dan GY — dan choke point mana yang sudah lewat. Recovery yang bagus mulai dari inventaris, bukan dari panik. Board turn-1 yang dipertahankan di v1.7: King + S:P + Combined Creation + Mementomictlan + set Bone Party/Fusion/Cranium Burst.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Kalau Angwitch di-negate (Veiler/Imperm): jangan paksa ulang lewat Angwitch",
+     "penjelasan": "Efek search-nya hilang turn itu, tapi Angwitch tetap body di field. Lanjut pakai extender lain di tangan — Tatsunootoshigo, Bone Party, Goblin, atau Dark Blade — jangan buang kartu lain cuma untuk mengulang Angwitch.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Kalau Tatsunootoshigo di-negate / gagal kirim: dia tetap berguna sebagai body",
+     "penjelasan": "Tatsunootoshigo yang gagal kirim tetap ada di field — pakai sebagai material Fusion/Link, atau hancurkan via Bone Party untuk SS 1 Memento dari Deck.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "hancurkan"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      }
+     ]
+    },
+    {
+     "judul": "Kalau Bystial banish kartu penting dari GY: pindah ke nama lain",
+     "penjelasan": "Bystial hanya bisa banish monster LIGHT/DARK dari GY. Yang berisiko: Angwitch (DARK Level 3), Dark Blade (DARK Level 4), Goblin (DARK Level 1), Mace (LIGHT Level 1), Ghattic (DARK Level 2), Horned Dragon (DARK Level 8), Twin Dragon (LIGHT Level 7). Yang aman: Tatsunootoshigo (EARTH), Shleepy (EARTH), Akihiron (WATER), Combined Creation (EARTH), Creation King (EARTH). Kalau kartu penting kena banish, pindah ke nama lain yang masih ada — jangan paksa line yang butuh kartu itu.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Shleepy",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Akihiron",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Tatsunootoshigo",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "Kalau Mementotlan Fusion di-negate saat aktivasi: pakai efek GY-nya",
+     "penjelasan": "Spell yang ter-negate tetap masuk GY — dari sana Fusion bisa di-banish, hancurkan 1 Memento sendiri, lalu add 1 Spell/Trap Memento dari Deck. Ambil Fusion kedua, Bone Party, atau field spell untuk jalan kedua.",
+     "kartu": [
+      {
+       "nama": "Mementotlan Fusion",
+       "aksi": "banish"
+      },
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "cari"
+      }
+     ]
+    },
+    {
+     "judul": "Toolbox recovery — alat-alat yang bisa menyelamatkan combo",
+     "penjelasan": "Bone Party: hancurkan 1 monster 'Memento' di tangan/face-up field, SS 1 monster 'Memento' dari Deck (atau add ke tangan). Monster pengganti harus punya nama berbeda dari yang dihancurkan, dan SS-nya dalam Defense Position (atau boleh juga sekadar add ke tangan). Horned Dragon: SS dari tangan kalau GY ada 3+ nama Memento beda (body 2850 ATK; bukan jalan Fusion Summon — kalau dia dihancurkan oleh efek kartu, efeknya menghancurkan 3 kartu face-up di field). Ghattic: revive sendiri saat terkirim ke GY oleh efek monster 'Memento', lalu ambil 1 Memento dari GY. Mementomictlan: saat Memento hancur, SS Memento level lebih rendah dari tangan/GY. Combined Creation: SS dari tangan/GY dengan shuffle 5 monster 'Memento' LAIN nama beda dari tangan dan/atau GY ke Deck/Extra Deck (5000/5000).",
+     "kartu": [
+      {
+       "nama": "Mementotlan Bone Party",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Mementotlan-Horned Dragon",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Ghattic",
+       "aksi": "revive"
+      }
+     ]
+    },
+    {
+     "judul": "Kalau going second dan board lawan penuh disruption: bersihkan dulu, baru engine",
+     "penjelasan": "Jangan main engine ke board yang belum bersih. Pakai board breaker dulu — Forbidden Droplet, Cosmic Cyclone, atau Kaiju (Kumongous / Santa Claws) — baru mulai combo setelah jalan terbuka.",
+     "kartu": [
+      {
+       "nama": "Forbidden Droplet",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Cosmic Cyclone",
+       "aksi": "aktifkan"
+      },
+      {
+       "nama": "Kumongous, the Sticky String Kaiju",
+       "aksi": "summon"
+      }
+     ]
+    },
+    {
+     "judul": "End board minimal & pass: jangan paksakan board penuh",
+     "penjelasan": "Kalau sumber daya sudah tipis, tutup dengan apa yang ada — Creation King, Robin, atau set Cranium Burst dengan GY terisi — dan simpan GY untuk turn berikut. Board minimal yang hidup lebih baik daripada board penuh yang gagal. Kalau Droll & Lock Bird resolve, ingat: semua search mati turn itu — jalan lewat SS dari Deck/GY tanpa add ke tangan (Bone Party SS, Dark Blade SS dari Deck, Twin float, Mementomictlan SS, Ghattic revive).",
+     "kartu": [
+      {
+       "nama": "Mementomictlan Tecuhtlica - Creation King",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Lyrilusc - Ensemblue Robin",
+       "aksi": "summon"
+      },
+      {
+       "nama": "Mementotlan Cranium Burst",
+       "aksi": "set"
+      }
+     ]
+    }
+   ],
+   "sumber": "Efek kartu resmi + konsep 'Play Through Droll' (video Dueling Unlocked)",
+   "tag": "Recovery"
+  }
+ ],
+ "deck": "Memento",
+ "format_note": "Deck Mizar — Meta Weekly #451 (1st Place, Duel Links Meta). Urutan bisa disesuaikan dengan tangan dan gangguan lawan — jangan hafal buta, pahami kenapa tiap langkah dilakukan.",
+ "game": "Yu-Gi-Oh! Duel Links (Steam)"
+}

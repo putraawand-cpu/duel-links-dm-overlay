@@ -1,0 +1,3039 @@
+{
+ "angwitch-1-kartu-going-first": [
+  {
+   "hand": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Mace"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch",
+    "Mementotlan Mace"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Ghattic"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan-Horned Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Goblin"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Akihiron",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Akihiron",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Akihiron",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "dark-blade-1-kartu-going-first": [
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Dark Blade"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Dark Blade"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Dark Blade"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Mace"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch",
+    "Mementotlan Mace"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Ghattic"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan-Horned Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Goblin"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Akihiron",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Akihiron",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Akihiron",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "goblin-1-kartu-going-first": [
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin",
+    "Mementotlan Ghattic",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Dark Blade",
+    "Mementotlan Akihiron",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Dark Blade",
+    "Mementotlan Akihiron",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "banished": [
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Dark Blade",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "banished": [
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Dark Blade",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "banished": [
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Dark Blade",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Angwitch",
+    "Mementotlan Mace"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Dark Blade"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Fusion",
+    "Mementotlan Cranium Burst"
+   ],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Dark Blade",
+    "Mementotlan Mace"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion",
+    "Mementotlan Cranium Burst"
+   ],
+   "field": [
+    "Mementotlan Angwitch",
+    "Mementotlan-Horned Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Dark Blade",
+    "Mementotlan Mace"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion",
+    "Mementotlan Cranium Burst"
+   ],
+   "field": [
+    "S:P Little Knight"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Dark Blade",
+    "Mementotlan Mace",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Angwitch"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion",
+    "Mementotlan Cranium Burst"
+   ],
+   "field": [
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Dark Blade",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Angwitch"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Dark Blade",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Angwitch"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Akihiron",
+    "Mementotlan Dark Blade",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Angwitch"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "tatsunootoshigo-extender-2-kartu": [
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion",
+    "Mementotlan Goblin"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Goblin"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Goblin"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Goblin"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Akihiron",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Goblin",
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon"
+   ],
+   "field": [
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Dark Blade"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Dark Blade"
+   ],
+   "field": [
+    "Mementotlan Ghattic",
+    "Mementotlan-Horned Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Dark Blade"
+   ],
+   "field": [
+    "S:P Little Knight"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Mace",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Mace",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "S:P Little Knight",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Mace",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "otk-going-second-combined-creation": [
+  {
+   "hand": [
+    "Mementotlan Angwitch"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementotlan Mace"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Fusion"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch",
+    "Mementotlan Mace"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Ghattic"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Fusion",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Fusion",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementotlan Fusion",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Ghattic",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Shleepy",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Goblin",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Fusion",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Goblin",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Fusion",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Forbidden Droplet",
+    "Mementotlan Dark Blade",
+    "Mementotlan Cranium Burst",
+    "Mementotlan Goblin",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "giliran-lawan-disruption": [
+  {
+   "hand": [
+    "Chain Close"
+   ],
+   "field": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Akihiron",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Chain Close"
+   ],
+   "field": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan-Horned Dragon"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Akihiron"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Chain Close"
+   ],
+   "field": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Akihiron",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Chain Close"
+   ],
+   "field": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": true
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Akihiron",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Chain Close"
+   ],
+   "field": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": true
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Akihiron",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Chain Close"
+   ],
+   "field": [
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "S:P Little Knight"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Bone Party",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": true
+    }
+   ],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Dark Blade",
+    "Mementotlan Goblin",
+    "Mementotlan Mace",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Akihiron",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": []
+  }
+ ],
+ "goblin-mace-ensemblue-robin": [
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Goblin"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Fusion"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Ghattic",
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch",
+    "Mementotlan Shleepy",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Mace",
+    "Mementotlan Angwitch"
+   ],
+   "field": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Fusion",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementotlan Akihiron",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Akihiron",
+    "Mementotlan Mace"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Lyrilusc - Ensemblue Robin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Shleepy",
+    "Mementotlan Ghattic",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Lyrilusc - Ensemblue Robin",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Shleepy",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Lyrilusc - Ensemblue Robin",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Twin Dragon",
+    "Mementotlan Shleepy",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan Dark Blade",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Lyrilusc - Ensemblue Robin",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [],
+   "field": [
+    "Lyrilusc - Ensemblue Robin",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Fusion",
+    "Mementotlan-Horned Dragon"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "dugares-ensemblue-robin": [
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Mace",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Goblin"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Mace",
+    "Mementotlan Shleepy",
+    "Mementotlan Angwitch"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party",
+    "Mementotlan Shleepy"
+   ],
+   "field": [
+    "Mementotlan Ghattic"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Mace",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Akihiron"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Twin Dragon"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Mace",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Akihiron",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Fusion",
+    "Mementotlan Bone Party",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementotlan Akihiron"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Ghattic",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Bone Party",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Fusion",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "banished": []
+  },
+  {
+   "hand": [
+    "Mementotlan Dark Blade",
+    "Mementotlan Bone Party",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Akihiron",
+    "Mementotlan Fusion",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Bone Party",
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Bone Party"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementotlan Akihiron",
+    "Mementotlan Dark Blade"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Fusion"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Bone Party",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementotlan Dark Blade",
+    "Mementotlan Angwitch"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Mementotlan Dark Blade",
+    "Mementotlan Dark Blade"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Number 60: Dugares the Timeless"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Goblin",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Mementotlan Mace",
+    "Number 60: Dugares the Timeless",
+    "Mementotlan Goblin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan-Horned Dragon",
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Number 60: Dugares the Timeless",
+    "Lyrilusc - Ensemblue Robin"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Angwitch",
+    "Mementotlan Shleepy",
+    "Mementotlan Twin Dragon",
+    "Mementotlan Cranium Burst",
+    "Mementoal Tecuhtlica - Combined Creation",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Akihiron",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Tatsunootoshigo",
+    "Mementotlan Fusion"
+   ],
+   "field": [
+    "Number 60: Dugares the Timeless",
+    "Lyrilusc - Ensemblue Robin",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [],
+   "gy": [
+    "Mementotlan Cranium Burst",
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  },
+  {
+   "hand": [
+    "Mementotlan Tatsunootoshigo"
+   ],
+   "field": [
+    "Number 60: Dugares the Timeless",
+    "Lyrilusc - Ensemblue Robin",
+    "Mementoal Tecuhtlica - Combined Creation"
+   ],
+   "field_spell": "Mementomictlan",
+   "field_st": [
+    {
+     "name": "Mementotlan Fusion",
+     "face_up": false
+    },
+    {
+     "name": "Mementotlan Cranium Burst",
+     "face_up": false
+    }
+   ],
+   "gy": [
+    "Mementomictlan Tecuhtlica - Creation King",
+    "Mementotlan Bone Party",
+    "Mementotlan Angwitch",
+    "Mementotlan Bone Party"
+   ],
+   "banished": [
+    "Mementomictlan Tecuhtlica - Creation King"
+   ]
+  }
+ ],
+ "kalau-combo-diganggu-recovery": [
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  },
+  {
+   "hand": [],
+   "field": [],
+   "field_spell": null,
+   "field_st": [],
+   "gy": [],
+   "banished": []
+  }
+ ]
+}

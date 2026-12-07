@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+dm_android/.gradle/
+dm_android/build/
+dm_android/app/build/
+dm_android/.idea/
+*.iml

@@ -1,0 +1,325 @@
+SIMULASI LINE COMBO MEMENTO — Duel Links Overlay v1.7
+======================================================================
+Simulator: simulator.py (state: tangan/field/GY/Deck/banished/
+Extra, zona 3 monster + 3 S/T + 1 Field Zone terpisah, HOPT,
+flag hancur-efek-kartu).
+Deck: Mizar Meta Weekly #451 (Main 30, Extra 9).
+Tangan awal = HANYA kartu starter yang tertera di JSON.
+Status: LOLOS = semua langkah legal | ILEGAL = berhenti di
+langkah itu | VAGUE = langkah tidak spesifik / cabang,
+dilanjutkan dengan asumsi paling menguntungkan (dicatat).
+
+----------------------------------------------------------------------
+[LOLOS] Angwitch 1 Kartu — Going First (alur utama)
+id: angwitch-1-kartu-going-first
+  Langkah 1 [OK]: Normal Summon Angwitch, search Tatsunootoshigo
+  Langkah 2 [OK]: SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy
+  Langkah 3 [OK]: Angwitch efek 2: hancurkan dirinya, SS Mace dari GY
+  Langkah 4 [OK]: Mace efek: hancurkan dirinya, search Mementotlan Fusion
+  Langkah 5 [OK]: Fusion: Creation King (Tatsu + Mace + Angwitch dari GY)
+  Langkah 6 [OK]: King efek: kirim King ke-2 + Akihiron + Ghattic ke GY
+  Langkah 7 [OK]: Ghattic revive, ambil Shleepy dari GY
+  Langkah 8 [OK]: King ke-2 di GY: banish, add Mementomictlan, aktifkan
+  Langkah 9 [OK]: SS Shleepy dari tangan, Fusion jadi Twin Dragon
+  Langkah 10 [OK]: Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation
+  Langkah 11 [OK]: Chain: Twin revive Goblin, Akihiron SS sendiri
+  Langkah 12 [OK]: Fusion efek GY: banish, hancurkan Akihiron, add Bone Party
+  Langkah 13 [OK]: Chain: Mementomictlan revive Shleepy, Akihiron ambil Fusion
+  Langkah 14 [OK]: Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst
+  Langkah 15 [OK]: Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY
+  Langkah 16 [OK]: SS Horned Dragon dari tangan
+  Langkah 17 [OK]: Link Summon S:P Little Knight (Horned + Goblin)
+  Langkah 18 [OK]: SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade
+  Langkah 19 [OK]: Set Bone Party + Fusion
+  Langkah 20 [OK]: End Phase: Mementomictlan Set Cranium Burst dari GY
+  State akhir:
+  Field monster : Mementomictlan Tecuhtlica - Creation King, S:P Little Knight, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : Mementotlan Bone Party (set), Mementotlan Fusion (set), Mementotlan Cranium Burst (set)
+  Tangan        : -
+  GY (3 kartu, 3 nama beda): Mementotlan Akihiron, Mementotlan Tatsunootoshigo, Mementotlan-Horned Dragon
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 23 kartu | Extra sisa: 5 kartu
+  End board diklaim: Mementomictlan Tecuhtlica - Creation King + S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party + set Mementotlan Fusion + set Mementotlan Cranium Burst.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] Dark Blade 1 Kartu — Going First
+id: dark-blade-1-kartu-going-first
+  Langkah 1 [OK]: Normal Summon Dark Blade — JANGAN pakai efek discard-nya
+  Langkah 2 [OK]: Dark Blade efek 2: hancurkan dirinya, SS Angwitch dari Deck
+  Langkah 3 [OK]: Angwitch efek 1: search Tatsunootoshigo
+  Langkah 4 [OK]: SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy
+  Langkah 5 [OK]: Angwitch efek 2: hancurkan dirinya, SS Mace dari GY
+  Langkah 6 [OK]: Mace efek: hancurkan dirinya, search Mementotlan Fusion
+  Langkah 7 [OK]: Fusion: Creation King (Tatsu + Mace + Dark Blade dari GY)
+  Langkah 8 [OK]: King efek: kirim King ke-2 + Akihiron + Ghattic ke GY
+  Langkah 9 [OK]: Ghattic revive, ambil Shleepy dari GY
+  Langkah 10 [OK]: King ke-2 di GY: banish, add Mementomictlan, aktifkan
+  Langkah 11 [OK]: SS Shleepy dari tangan, Fusion jadi Twin Dragon
+  Langkah 12 [OK]: Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation
+  Langkah 13 [OK]: Chain: Twin revive Goblin, Akihiron SS sendiri
+  Langkah 14 [OK]: Fusion efek GY: banish, hancurkan Akihiron, add Bone Party
+  Langkah 15 [OK]: Chain: Mementomictlan revive Shleepy, Akihiron ambil Fusion
+  Langkah 16 [OK]: Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst
+  Langkah 17 [OK]: Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY
+  Langkah 18 [OK]: SS Horned Dragon dari tangan
+  Langkah 19 [OK]: Link Summon S:P Little Knight (Horned + Goblin)
+  Langkah 20 [OK]: SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Goblin, Dark Blade
+  Langkah 21 [OK]: Set Bone Party + Fusion
+  Langkah 22 [OK]: End Phase: Mementomictlan Set Cranium Burst dari GY
+  State akhir:
+  Field monster : Mementomictlan Tecuhtlica - Creation King, S:P Little Knight, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : Mementotlan Bone Party (set), Mementotlan Fusion (set), Mementotlan Cranium Burst (set)
+  Tangan        : -
+  GY (4 kartu, 4 nama beda): Mementotlan Akihiron, Mementotlan Angwitch, Mementotlan Tatsunootoshigo, Mementotlan-Horned Dragon
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 22 kartu | Extra sisa: 5 kartu
+  End board diklaim: Mementomictlan Tecuhtlica - Creation King + S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party + set Mementotlan Fusion + set Mementotlan Cranium Burst.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] Goblin 1 Kartu — Going First
+id: goblin-1-kartu-going-first
+  Langkah 1 [OK]: Normal Summon Goblin, kirim Ghattic + Fusion ke GY
+  Langkah 2 [OK]: Ghattic revive, ambil Fusion dari GY
+  Langkah 3 [OK]: Fusion: Twin Dragon (Ghattic + Goblin dari GY)
+  Langkah 4 [OK]: Twin efek: hancurkan dirinya, add Shleepy + Tatsunootoshigo
+  Langkah 5 [OK]: Twin float: SS Ghattic dari GY
+  Langkah 6 [OK]: SS Shleepy dari tangan, Fusion jadi Creation King
+  Langkah 7 [OK]: King efek: kirim Dark Blade + Akihiron + Combined Creation ke GY
+  Langkah 8 [OK]: Fusion efek GY: banish, hancurkan King, add Bone Party
+  Langkah 9 [OK]: Akihiron SS sendiri dari GY
+  Langkah 10 [OK]: King di GY: banish, add Mementomictlan, aktifkan
+  Langkah 11 [OK]: Bone Party: hancurkan Akihiron, SS Angwitch dari Deck
+  Langkah 12 [OK]: Chain: Mementomictlan SS Dark Blade, Angwitch search Horned, Akihiron ambil Fusion
+  Langkah 13 [OK]: Dark Blade efek 2: hancurkan dirinya, SS Mace dari Deck
+  Langkah 14 [OK]: Mace efek: hancurkan dirinya, add Cranium Burst
+  Langkah 15 [OK]: SS Horned Dragon dari tangan
+  Langkah 16 [OK]: Link Summon S:P Little Knight (Horned + Angwitch)
+  Langkah 17 [OK]: SS Combined Creation dari GY: shuffle Twin, Ghattic, Shleepy, Mace, Tatsu
+  Langkah 18 [OK]: Set Cranium Burst + Fusion
+  Langkah 19 [OK]: End Phase: Mementomictlan Set Bone Party dari GY
+  State akhir:
+  Field monster : S:P Little Knight, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : Mementotlan Cranium Burst (set), Mementotlan Fusion (set), Mementotlan Bone Party (set)
+  Tangan        : -
+  GY (4 kartu, 4 nama beda): Mementotlan Akihiron, Mementotlan Angwitch, Mementotlan Dark Blade, Mementotlan-Horned Dragon
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 22 kartu | Extra sisa: 6 kartu
+  End board diklaim: S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Cranium Burst + set Mementotlan Fusion + set Mementotlan Bone Party.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] Tatsunootoshigo 1 Kartu — Going First
+id: tatsunootoshigo-extender-2-kartu
+  Langkah 1 [OK]: Special Summon Tatsunootoshigo dari tangan
+  Langkah 2 [OK]: Tatsu efek: hancurkan dirinya, kirim Goblin + Mace + Ghattic; Ghattic revive, ambil Mace
+  Langkah 3 [OK]: Normal Summon Mace dari tangan
+  Langkah 4 [OK]: Mace efek: hancurkan Ghattic, search Fusion; Ghattic revive lagi, ambil Goblin
+  Langkah 5 [OK]: Fusion: Creation King (Ghattic + Mace + Tatsu dari GY)
+  Langkah 6 [OK]: King efek: kirim King ke-2 + Akihiron + Shleepy ke GY
+  Langkah 7 [OK]: King ke-2 di GY: banish, add Mementomictlan, aktifkan
+  Langkah 8 [OK]: Fusion efek GY: banish, hancurkan King, add Bone Party — Akihiron + Goblin naik
+  Langkah 9 [OK]: Bone Party: hancurkan Akihiron, SS Angwitch dari Deck; Akihiron ambil Fusion
+  Langkah 10 [OK]: Fusion: Twin Dragon (Angwitch + Goblin di field)
+  Langkah 11 [OK]: Twin efek: hancurkan dirinya, add Combined Creation + Dark Blade; Twin float SS Ghattic
+  Langkah 12 [OK]: SS Horned Dragon dari tangan
+  Langkah 13 [OK]: Link Summon S:P Little Knight (Horned + Ghattic)
+  Langkah 14 [OK]: SS Combined Creation: shuffle Twin, Shleepy, Goblin, Dark Blade, Akihiron
+  Langkah 15 [OK]: End Phase: Mementomictlan Set Bone Party dari GY
+  Langkah 16 [OK]: End board: S:P + Combined Creation + Mementomictlan + set Bone Party
+  State akhir:
+  Field monster : S:P Little Knight, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : Mementotlan Bone Party (set)
+  Tangan        : -
+  GY (6 kartu, 6 nama beda): Mementomictlan Tecuhtlica - Creation King, Mementotlan Angwitch, Mementotlan Fusion, Mementotlan Ghattic, Mementotlan Mace, Mementotlan-Horned Dragon
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 23 kartu | Extra sisa: 5 kartu
+  End board diklaim: S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + set Mementotlan Bone Party.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] OTK Going Second — Combined Creation + Akihiron Direct Attack
+id: otk-going-second-combined-creation
+  Langkah 1 [OK]: Board breaker dulu: Droplet buang Dark Blade (biaya), negate 1 efek monster lawan
+  Langkah 2 [OK]: Normal Summon Angwitch, search Tatsunootoshigo
+  Langkah 3 [OK]: SS Tatsunootoshigo, hancurkan dirinya, kirim Goblin + Mace + Shleepy
+  Langkah 4 [OK]: Angwitch efek 2: hancurkan dirinya, SS Mace dari GY
+  Langkah 5 [OK]: Mace efek: hancurkan dirinya, search Mementotlan Fusion
+  Langkah 6 [OK]: Fusion: Creation King (Tatsu + Mace + Angwitch dari GY)
+  Langkah 7 [OK]: King efek: kirim King ke-2 + Akihiron + Ghattic ke GY
+  Langkah 8 [OK]: Ghattic revive, ambil Shleepy dari GY
+  Langkah 9 [OK]: King ke-2 di GY: banish, add Mementomictlan, aktifkan
+  Langkah 10 [OK]: SS Shleepy dari tangan, Fusion jadi Twin Dragon
+  Langkah 11 [OK]: Twin efek: hancurkan dirinya, add Horned Dragon + Combined Creation
+  Langkah 12 [OK]: Chain: Twin revive Goblin, Akihiron SS sendiri
+  Langkah 13 [OK]: Fusion efek GY: banish, hancurkan Akihiron, add Bone Party
+  Langkah 14 [OK]: Chain: Mementomictlan revive Shleepy, Akihiron ambil Fusion
+  Langkah 15 [OK]: Goblin efek: hancurkan Shleepy, kirim Dark Blade + Cranium Burst
+  Langkah 16 [OK]: Shleepy hancur: kirim Tatsunootoshigo ke-2 ke GY
+  Langkah 17 [OK]: Bone Party: hancurkan Goblin di field, ADD Angwitch ke-2 ke tangan
+  Langkah 18 [OK]: Akihiron SS sendiri dari GY — direct attack aktif turn ini
+  Langkah 19 [OK]: SS Combined Creation: shuffle Twin, Ghattic, Shleepy, Dark Blade, Tatsu
+  Langkah 20 [OK]: Serang langsung: Combined Creation 5000 + King 3000 = 8000 (OTK)
+  State akhir:
+  Field monster : Mementomictlan Tecuhtlica - Creation King, Mementotlan Akihiron, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : -
+  Tangan        : Mementotlan-Horned Dragon, Mementotlan Fusion, Mementotlan Angwitch
+  GY (5 kartu, 5 nama beda): Forbidden Droplet, Mementotlan Bone Party, Mementotlan Cranium Burst, Mementotlan Dark Blade, Mementotlan Goblin
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 20 kartu | Extra sisa: 6 kartu
+  End board diklaim: Mementoal Tecuhtlica - Combined Creation (5000/5000) + Mementomictlan Tecuhtlica - Creation King menyerang langsung via Akihiron (8000 damage, OTK). Bukan end board bertahan — kalau OTK gagal, kamu harus punya sisa sumber daya untuk turn berikutnya.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] Giliran Lawan — Disruption (Cranium Burst, S:P, Creation King)
+id: giliran-lawan-disruption
+  Langkah 1 [OK]: S:P Little Knight banish 1 kartu lawan (S:P ikut ter-banish sampai End Phase)
+  Langkah 2 [OK]: Lawan aktifkan efek → Combined Creation revive Horned Dragon dari GY
+  Langkah 3 [OK]: King Quick Effect: hancurkan Horned + 1 kartu lawan
+  Langkah 4 [OK]: Cranium Burst: balik + negate efek monster lawan
+  Langkah 5 [OK]: Chain Close: kunci Spell/Trap lawan turn ini
+  Langkah 6 [OK]: End Phase: S:P kembali; simpan follow-up (Fusion + Bone Party set)
+  State akhir:
+  Field monster : Mementoal Tecuhtlica - Combined Creation, Mementomictlan Tecuhtlica - Creation King, S:P Little Knight
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : Mementotlan Bone Party (set), Mementotlan Fusion (set), Mementotlan Cranium Burst
+  Tangan        : Chain Close
+  GY (9 kartu, 9 nama beda): Mementotlan Akihiron, Mementotlan Angwitch, Mementotlan Dark Blade, Mementotlan Ghattic, Mementotlan Goblin, Mementotlan Mace, Mementotlan Shleepy, Mementotlan Tatsunootoshigo, Mementotlan-Horned Dragon
+  Banished      : -
+  Deck sisa     : 15 kartu | Extra sisa: 7 kartu
+  End board diklaim: S:P Little Knight banish 1 kartu lawan + Mementotlan Cranium Burst negate 1 efek monster + Chain Close kunci Spell/Trap lawan; board sendiri kembali utuh: Mementomictlan Tecuhtlica - Creation King + S:P Little Knight + Mementoal Tecuhtlica - Combined Creation + Mementomictlan + Mementotlan Cranium Burst (face-up).
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] Goblin + Mace → Ensemblue Robin
+id: goblin-mace-ensemblue-robin
+  Langkah 1 [OK]: Normal Summon Goblin, kirim Ghattic + Fusion ke GY
+  Langkah 2 [OK]: Fusion: Twin Dragon (Ghattic + Goblin dari GY)
+  Langkah 3 [OK]: Twin efek: hancurkan dirinya, add Shleepy + Tatsunootoshigo
+  Langkah 4 [OK]: Twin float: SS Ghattic dari GY
+  Langkah 5 [OK]: SS Shleepy dari tangan, Fusion jadi Creation King
+  Langkah 6 [OK]: King efek: kirim King ke-2 + Akihiron + Combined Creation ke GY
+  Langkah 7 [OK]: King ke-2 di GY: banish, add Mementomictlan, aktifkan
+  Langkah 8 [OK]: Fusion efek GY: banish, hancurkan King, add Bone Party — Akihiron + Mace naik
+  Langkah 9 [OK]: Bone Party: hancurkan Akihiron, SS Goblin dari Deck; Akihiron ambil Fusion
+  Langkah 10 [OK]: Xyz Summon Ensemblue Robin (Mace + Goblin)
+  Langkah 11 [OK]: Fusion: Creation King ke-2 (Angwitch + Ghattic + Tatsu dari GY)
+  Langkah 12 [OK]: King ke-2 efek: kirim Dark Blade + Horned Dragon + Tatsunootoshigo ke GY
+  Langkah 13 [OK]: SS Combined Creation dari GY: shuffle Twin, Shleepy, Tatsu, Akihiron, Dark Blade
+  Langkah 14 [OK]: End board: Robin + King + Combined Creation + Mementomictlan
+  State akhir:
+  Field monster : Lyrilusc - Ensemblue Robin, Mementomictlan Tecuhtlica - Creation King, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : -
+  Tangan        : -
+  GY (5 kartu, 5 nama beda): Mementomictlan Tecuhtlica - Creation King, Mementotlan Angwitch, Mementotlan Bone Party, Mementotlan Fusion, Mementotlan-Horned Dragon
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 23 kartu | Extra sisa: 4 kartu
+  End board diklaim: Lyrilusc - Ensemblue Robin (bounce saat lawan Special Summon) + Mementomictlan Tecuhtlica - Creation King + Mementoal Tecuhtlica - Combined Creation + Mementomictlan.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[LOLOS] Dugares → Ensemblue Robin — Going First (end board Robin + Combined Creation)
+id: dugares-ensemblue-robin
+  Langkah 1 [OK]: Normal Summon Angwitch, search Tatsunootoshigo
+  Langkah 2 [OK]: SS Tatsunootoshigo dari tangan; efek hancurkan dirinya, kirim Mace + Goblin + Shleepy dari Deck ke GY
+  Langkah 3 [OK]: Angwitch efek ke-2: target Goblin di GY, hancurkan Angwitch, SS Goblin
+  Langkah 4 [OK]: Goblin efek: hancurkan dirinya, kirim Ghattic + Akihiron dari Deck ke GY; Ghattic SS, add Shleepy (GY) ke tangan
+  Langkah 5 [OK]: Shleepy SS sendiri dari tangan; efek Fusion Summon Twin Dragon pakai Ghattic + Shleepy
+  Langkah 6 [OK]: Twin Dragon: hancurkan DIRINYA, add Horned + Tatsunootoshigo; Twin float SS Mace dari GY; Akihiron SS sendiri
+  Langkah 7 [OK]: Fusion: Creation King (Akihiron field + Tatsu GY + Ghattic GY); King kirim King ke-2 + Cranium Burst + Combined Creation
+  Langkah 8 [OK]: Creation King ke-2 di GY: banish, add Mementomictlan dari Deck; aktifkan Mementomictlan
+  Langkah 9 [OK]: Fusion di GY: banish, hancurkan Creation King, add Bone Party (copy ke-2); Akihiron SS sendiri; Mementomictlan SS Dark Blade #1 dari TANGAN
+  Langkah 10 [OK]: Bone Party #1: hancurkan Akihiron di field, SS Angwitch #2 dari Deck; Akihiron ambil Fusion
+  Langkah 11 [OK]: Bone Party #2: hancurkan Angwitch #2 di field, SS Dark Blade #2 dari Deck
+  Langkah 12 [OK]: Overlay 2 Dark Blade -> Dugares
+  Langkah 13 [OK]: Dugares efek 2: detach 2, SS Goblin dari GY (Defense)
+  Langkah 14 [OK]: Overlay Mace + Goblin -> Robin
+  Langkah 15 [OK]: SS Combined Creation dari GY (shuffle 5 nama)
+  Langkah 16 [OK]: Set Fusion; End Phase Mementomictlan set Cranium Burst dari GY
+  State akhir:
+  Field monster : Number 60: Dugares the Timeless, Lyrilusc - Ensemblue Robin, Mementoal Tecuhtlica - Combined Creation
+  Field Spell   : Mementomictlan (zona sendiri, bukan S/T)
+  Field S/T     : Mementotlan Fusion (set), Mementotlan Cranium Burst (set)
+  Tangan        : Mementotlan Tatsunootoshigo
+  GY (4 kartu, 3 nama beda): Mementomictlan Tecuhtlica - Creation King, Mementotlan Angwitch, Mementotlan Bone Party
+  Banished      : Mementomictlan Tecuhtlica - Creation King
+  Deck sisa     : 19 kartu | Extra sisa: 4 kartu
+  End board diklaim: Lyrilusc - Ensemblue Robin (bounce saat lawan Special Summon) + Mementoal Tecuhtlica - Combined Creation 5000/5000 (bisa SS Creation King dari GY saat lawan aktifkan efek) + Dugares the Timeless 1200 ATK (0 material, badan sisa) + Mementomictlan + set Mementotlan Fusion + set Mementotlan Cranium Burst.
+  End board cocok: YA
+
+----------------------------------------------------------------------
+[VAGUE] Kalau Combo Diganggu — Recovery
+id: kalau-combo-diganggu-recovery
+  Langkah 1 [VAGUE]: Berhenti & hitung ulang: apa yang masih ada?
+      -> combo ini panduan CABANG (keputusan 'kalau X, lakukan Y'), bukan urutan linear — tidak bisa disimulasikan sebagai satu line dari satu state awal
+  Langkah 2 [VAGUE]: Kalau Angwitch di-negate (Veiler/Imperm): jangan paksa ulang lewat Angwitch
+      -> cabang kondisional — tidak dieksekusi
+  Langkah 3 [VAGUE]: Kalau Tatsunootoshigo di-negate / gagal kirim: dia tetap berguna sebagai body
+      -> cabang kondisional — tidak dieksekusi
+  Langkah 4 [VAGUE]: Kalau Bystial banish kartu penting dari GY: pindah ke nama lain
+      -> cabang kondisional — tidak dieksekusi
+  Langkah 5 [VAGUE]: Kalau Mementotlan Fusion di-negate saat aktivasi: pakai efek GY-nya
+      -> cabang kondisional — tidak dieksekusi
+  Langkah 6 [VAGUE]: Toolbox recovery — alat-alat yang bisa menyelamatkan combo
+      -> cabang kondisional — tidak dieksekusi
+  Langkah 7 [VAGUE]: Kalau going second dan board lawan penuh disruption: bersihkan dulu, baru engine
+      -> cabang kondisional — tidak dieksekusi
+  Langkah 8 [VAGUE]: End board minimal & pass: jangan paksakan board penuh
+      -> cabang kondisional — tidak dieksekusi
+  State akhir:
+  Field monster : -
+  Field Spell   : - (zona sendiri, bukan S/T)
+  Field S/T     : -
+  Tangan        : -
+  GY (0 kartu, 0 nama beda): -
+  Banished      : -
+  Deck sisa     : 30 kartu | Extra sisa: 9 kartu
+  End board diklaim: Creation King saja / Robin saja / set Cranium Burst + GY terisi nama-nama Memento — board minimal yang masih bisa diterima; GY yang terisi adalah modal untuk turn berikut.
+  End board cocok: TIDAK TERCAPAI (combo tidak linear)
+
+======================================================================
+RINGKASAN: 8 LOLOS | 0 ILEGAL | 1 VAGUE (dari 9 combo)
+
+Catatan penting (v1.7 — rewrite):
+- Field Zone: Duel Links / Speed Duel punya 3 Main Monster Zone +
+  3 S/T Zone + 1 Field Zone TERPISAH — Mementomictlan TIDAK memakai
+  zona S/T, jadi endboard DLM (Mementomictlan + 3 set S/T) legal.
+  Sim v1.6 menaruh Field Spell di field_st (bug) — diperbaiki v1.7.
+- Angwitch / Dark Blade / Goblin 1-kartu: ditulis ulang dari tabel
+  DLM guide 'Introduction to Memento' (Tipstyshow_ / Wanderlust).
+  Koreksi typo DLM: 'Twin destroys King' -> 'Twin destroys itself'.
+- Tatsunootoshigo: line 1-kartu DERIVED dari teks kartu resmi
+  (bukan salinan video — transkrip video Dueling Unlocked 'Only
+  Tatsu Combo' tidak bisa diambil dari VM ini).
+- Robin: line rebuilt v1.7 (Goblin starter; Mace naik via
+  Mementomictlan saat King hancur; Goblin kembali via Bone Party).
+- Dugares -> Robin: langkah 6 diperbaiki (Twin add Tatsunootoshigo
+  #2, bukan Angwitch #2) sesuai temuan sim v1.6; ronde 2: Mace naik
+  lewat Twin float (langkah 6), BUKAN efek ke-2 Angwitch kedua —
+  efek itu HOPT per nama kartu, jadi tidak bisa dipakai 2x walau
+  oleh 2 copy berbeda. King langkah 7 pakai Akihiron+Tatsu+Ghattic.
+- Tatsu ronde 2: endboard awal mengklaim 'set Fusion', tapi
+  satu-satunya copy Fusion yang terjangkau sudah dipakai 2x dan
+  berakhir di GY — endboard yang benar hanya set Bone Party.
+- OTK ronde 2: Goblin harus dibuang dulu lewat Bone Party (mode
+  add) supaya Akihiron + Combined Creation muat di 3 zona monster.
+- Disruption ronde 2: S:P banish DULU (S:P ikut ter-banish sampai
+  End Phase, 1 zona kosong), baru Combined revive Horned; King
+  hancurkan Horned; Mementomictlan sengaja tidak dipakai supaya
+  S:P bisa kembali di End Phase.
+- Skill Precious Cards of the Dark TIDAK dimodelkan di sim —
+  tangan awal tetap starter saja (Skill hanya cara mencari starter).
+- Catatan lama v1.6 (temuan yang sudah diperbaiki v1.7):
+  Angwitch langkah 2 ilegal (kirim total Lv4 > Lv3 Angwitch);
+  Goblin langkah 3 ilegal (Fusion GY butuh monster di field);
+  Dugares langkah 10 ilegal (Angwitch #2 di dua tempat).
+  Akihiron: sim mengizinkan SS-diri 2x dalam satu turn (efeknya
+  tidak dicatat HOPT di brief) — kalau teks resmi ternyata HOPT,
+  line Dugares langkah 9 perlu dicek ulang.

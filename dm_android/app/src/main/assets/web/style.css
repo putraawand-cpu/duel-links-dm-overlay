@@ -1,0 +1,142 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: #141210;
+  color: #F5EFE8;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 13px;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.tabs {
+  display: flex;
+  gap: 4px;
+  padding: 6px 8px 0;
+  background: #141210;
+  border-bottom: 1px solid #332A21;
+}
+.tab-btn, .compact-btn {
+  background: #1E1A16;
+  color: #B8AFA3;
+  border: 1px solid #332A21;
+  border-bottom: none;
+  border-radius: 6px 6px 0 0;
+  padding: 6px 10px;
+  font-weight: 600;
+  font-size: 12px;
+}
+.tab-btn.active { background: #27211B; color: #FF8A3D; }
+.compact-btn { margin-left: auto; border-radius: 6px; border: 1px solid #332A21; margin-bottom: 4px; }
+.compact-btn.active { background: #FF8A3D; color: #2A1503; border-color: #FF8A3D; }
+
+.tab-pane { display: none; flex: 1; flex-direction: column; overflow: hidden; padding: 6px 8px; gap: 6px; }
+.tab-pane.active { display: flex; }
+
+.filter-row { display: flex; gap: 6px; }
+select {
+  background: #27211B;
+  color: #F5EFE8;
+  border: 1px solid #332A21;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 12px;
+  min-width: 0;
+}
+#skill-select { flex: 2; }
+#turn-select { flex: 1; }
+.full-select { width: 100%; }
+
+.scroll-body {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-right: 2px;
+}
+.card {
+  background: #1E1A16;
+  border: 1px solid #332A21;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.hidden { display: none !important; }
+.bold { font-weight: 700; }
+.small { font-size: 11.5px; line-height: 1.35; }
+.mt6 { margin-top: 6px; }
+.accent { color: #FF8A3D; }
+.muted { color: #B8AFA3; }
+.green { color: #3DDC84; }
+.yellow { color: #FFD166; }
+.gy { color: #B388FF; }
+.pink { color: #F78FB3; }
+
+.btn {
+  background: #27211B;
+  color: #F5EFE8;
+  border: 1px solid #332A21;
+  border-radius: 6px;
+  padding: 7px 10px;
+  font-weight: 600;
+  font-size: 12px;
+}
+.accent-btn { background: #FF8A3D; color: #2A1503; border: none; }
+.danger-btn { color: #FF6B5E; border-color: #FF6B5E; text-align: left; }
+.btn:disabled { opacity: 0.4; }
+.flex1 { flex: 1; }
+.full { width: 100%; }
+
+.picker-bar, .nav-bar, .mode-row { display: flex; gap: 6px; align-items: center; }
+.mode-btn {
+  background: #27211B; color: #B8AFA3; border: 1px solid #332A21;
+  border-radius: 5px; padding: 3px 8px; font-size: 11px; font-weight: 700;
+}
+.mode-btn.active-hand { border-color: #FF8A3D; color: #FF8A3D; }
+.mode-btn.active-gy { border-color: #B388FF; color: #B388FF; }
+
+.pick-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+.pick-item {
+  border: 2px solid transparent; border-radius: 5px; overflow: hidden;
+  background: #27211B; padding: 2px;
+}
+.pick-item.in-hand { border-color: #FF8A3D; }
+.pick-item.in-gy { border-color: #B388FF; background: #241A33; }
+.pick-item img { width: 100%; display: block; border-radius: 3px; }
+
+.bisa-btn {
+  text-align: left; width: 100%; background: #27211B; border-radius: 6px;
+  padding: 6px 8px; font-size: 11.5px; font-weight: 700; line-height: 1.3;
+  border: 1px solid #3DDC84; color: #3DDC84;
+}
+.bisa-btn.warn { border-color: #FFD166; color: #FFD166; }
+
+.step-title { font-size: 13.5px; font-weight: 700; line-height: 1.3; }
+.step-desc { font-size: 12px; line-height: 1.4; color: #F5EFE8; }
+.cards-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 4px 0; }
+.card-chip { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.card-chip img { width: 100%; max-width: 64px; border-radius: 4px; }
+.badge {
+  width: 100%; max-width: 64px; text-align: center; font-size: 9px; font-weight: 800;
+  border-radius: 3px; padding: 2px 3px; text-transform: uppercase;
+}
+
+.disrupt-tabs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 4px; margin: 4px 0; }
+.disrupt-tab {
+  background: #27211B; color: #B8AFA3; border: 1px solid #332A21;
+  border-radius: 5px; padding: 5px; font-size: 11px; font-weight: 700;
+}
+.disrupt-tab.active { background: #FF6B5E; color: #FFFFFF; border-color: #FF6B5E; }
+.dstep-box {
+  background: #27211B; border: 1px solid #332A21; border-radius: 6px;
+  padding: 6px; margin-top: 4px; display: flex; flex-direction: column; gap: 4px;
+}
+
+.deck-pre {
+  flex: 1; overflow: auto; background: #1E1A16; border: 1px solid #332A21;
+  border-radius: 8px; padding: 8px; font-family: monospace; font-size: 11px;
+  white-space: pre-wrap; color: #F5EFE8;
+}
