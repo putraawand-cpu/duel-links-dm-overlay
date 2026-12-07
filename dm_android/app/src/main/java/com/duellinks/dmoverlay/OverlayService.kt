@@ -134,8 +134,8 @@ class OverlayService : Service() {
     private fun panelSizeFor(idx: Int): Pair<Int, Int> {
         val dm = resources.displayMetrics
         return when (idx) {
-            0 -> Pair((dm.widthPixels * 0.94f).toInt(), minOf(dp(240), (dm.heightPixels * 0.34f).toInt()))
-            1 -> Pair(minOf(dp(320), (dm.widthPixels * 0.92f).toInt()), minOf(dp(380), (dm.heightPixels * 0.52f).toInt()))
+            0 -> Pair((dm.widthPixels * 0.94f).toInt(), minOf(dp(270), (dm.heightPixels * 0.38f).toInt()))
+            1 -> Pair(minOf(dp(320), (dm.widthPixels * 0.92f).toInt()), minOf(dp(390), (dm.heightPixels * 0.54f).toInt()))
             else -> Pair(minOf(dp(340), (dm.widthPixels * 0.94f).toInt()), minOf(dp(540), (dm.heightPixels * 0.76f).toInt()))
         }
     }
@@ -199,6 +199,8 @@ class OverlayService : Service() {
         header.addView(btnClose)
 
         val webView = WebView(this).apply {
+            isFocusable = true
+            isFocusableInTouchMode = true
             settings.javaScriptEnabled = true
             settings.domStorageEnabled = true
             settings.allowFileAccess = true

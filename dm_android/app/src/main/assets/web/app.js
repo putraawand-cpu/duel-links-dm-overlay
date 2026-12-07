@@ -211,19 +211,29 @@
 
   function refreshComboSelect() {
     const list = filteredCombos();
-    const sel = $("combo-select");
-    sel.innerHTML = "";
-    for (const c of list) {
-      const opt = document.createElement("option");
-      opt.value = c.id;
-      opt.textContent = c.nama;
-      sel.appendChild(opt);
-    }
     if (!currentCombo || !list.some((c) => c.id === currentCombo.id)) {
       currentCombo = list[0] || null;
       stepIdx = 0;
     }
-    if (currentCombo) sel.value = currentCombo.id;
+    $("btn-skill-pick").textContent = "Skill: " + skillFilter + " ▾";
+    $("btn-turn-pick").textContent = turnFilter + " ▾";
+    $("btn-combo-pick").textContent = (currentCombo ? currentCombo.nama : "Tidak ada combo") + " ▾";
+
+    const cm = $("combo-menu");
+    cm.innerHTML = "";
+    for (const c of list) {
+      const b = document.createElement("button");
+      b.className = "menu-opt" + (currentCombo && c.id === currentCombo.id ? " active" : "");
+      b.textContent = c.nama;
+      b.onclick = () => {
+        currentCombo = c;
+        stepIdx = 0;
+        cm.classList.add("hidden");
+        refreshComboSelect();
+        renderStep();
+      };
+      cm.appendChild(b);
+    }
   }
 
   function renderBisaJalan() {
@@ -414,20 +424,53 @@
     }
   }
 
-  // Init
-  const skSel = $("skill-select");
+  // Init custom dropdowns (aman di Android Service WebView tanpa native Spinner)
+  const sm = $("skill-menu");
   SKILL_OPTIONS.forEach((s) => {
-    const o = document.createElement("option");
-    o.value = s; o.textContent = s;
-    skSel.appendChild(o);
+    const b = document.createElement("button");
+    b.className = "menu-opt" + (s === skillFilter ? " active" : "");
+    b.textContent = s;
+    b.onclick = () => {
+      skillFilter = s;
+      sm.classList.add("hidden");
+      Array.from(sm.children).forEach((x) => x.classList.toggle("active", x.textContent === s));
+      refreshComboSelect();
+      renderBisaJalan();
+      renderStep();
+    };
+    sm.appendChild(b);
   });
-  skSel.value = skillFilter;
-  skSel.onchange = () => { skillFilter = skSel.value; refreshComboSelect(); renderBisaJalan(); renderStep(); };
 
-  $("turn-select").onchange = (e) => { turnFilter = e.target.value; refreshComboSelect(); renderBisaJalan(); renderStep(); };
-  $("combo-select").onchange = (e) => {
-    currentCombo = combos.find((c) => c.id === e.target.value) || currentCombo;
-    stepIdx = 0; renderStep();
+  const tm = $("turn-menu");
+  ["Semua", "Going 1st", "Going 2nd"].forEach((t) => {
+    const b = document.createElement("button");
+    b.className = "menu-opt" + (t === turnFilter ? " active" : "");
+    b.textContent = t;
+    b.onclick = () => {
+      turnFilter = t;
+      tm.classList.add("hidden");
+      Array.from(tm.children).forEach((x) => x.classList.toggle("active", x.textContent === t));
+      refreshComboSelect();
+      renderBisaJalan();
+      renderStep();
+    };
+    tm.appendChild(b);
+  });
+
+  $("btn-skill-pick").onclick = () => {
+    $("turn-menu").classList.add("hidden");
+    $("combo-menu").classList.add("hidden");
+    sm.classList.toggle("hidden");
+  };
+  $("btn-turn-pick").onclick = () => {
+    sm.classList.add("hidden");
+    $("combo-menu").classList.add("hidden");
+    tm.classList.toggle("hidden");
+  };
+  $("btn-combo-pick").onclick = () => {
+    sm.classList.add("hidden");
+    tm.classList.add("hidden");
+    $("combo-menu").classList.toggle("hidden");
   };
 
   $("btn-toggle-pick").onclick = () => $("pick-panel").classList.toggle("hidden");

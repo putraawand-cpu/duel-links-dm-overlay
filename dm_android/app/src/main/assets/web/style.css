@@ -34,18 +34,33 @@ body {
 .tab-pane.active { display: flex; }
 
 .filter-row { display: flex; gap: 6px; }
-select {
+.sel-btn {
   background: #27211B;
   color: #F5EFE8;
   border: 1px solid #332A21;
   border-radius: 6px;
   padding: 6px 8px;
-  font-size: 12px;
-  min-width: 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
-#skill-select { flex: 2; }
-#turn-select { flex: 1; }
+.flex2 { flex: 2; min-width: 0; }
 .full-select { width: 100%; }
+.menu-list { padding: 4px; gap: 3px; }
+.menu-opt {
+  background: #27211B;
+  color: #F5EFE8;
+  border: 1px solid #332A21;
+  border-radius: 5px;
+  padding: 6px 8px;
+  font-size: 11.5px;
+  text-align: left;
+  width: 100%;
+}
+.menu-opt.active { border-color: #FF8A3D; color: #FF8A3D; font-weight: 700; }
 
 .scroll-body {
   flex: 1;

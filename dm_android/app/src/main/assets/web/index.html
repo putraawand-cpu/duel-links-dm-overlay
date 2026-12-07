@@ -14,24 +14,23 @@
   </div>
 
   <div id="tab-combo" class="tab-pane active">
-    <div class="filter-row">
-      <select id="skill-select"></select>
-      <select id="turn-select">
-        <option value="Semua">Semua</option>
-        <option value="Going 1st">Going 1st</option>
-        <option value="Going 2nd">Going 2nd</option>
-      </select>
-    </div>
-
-    <select id="combo-select" class="full-select"></select>
-
-    <div id="skill-banner" class="card">
-      <div id="skill-name" class="accent bold"></div>
-      <div id="skill-cost" class="muted small"></div>
-      <div id="skill-picks" class="green bold small"></div>
-    </div>
-
     <div class="scroll-body">
+      <div class="filter-row">
+        <button id="btn-skill-pick" class="sel-btn flex2"></button>
+        <button id="btn-turn-pick" class="sel-btn flex1"></button>
+      </div>
+      <div id="skill-menu" class="card menu-list hidden"></div>
+      <div id="turn-menu" class="card menu-list hidden"></div>
+
+      <button id="btn-combo-pick" class="sel-btn full-select"></button>
+      <div id="combo-menu" class="card menu-list hidden"></div>
+
+      <div id="skill-banner" class="card">
+        <div id="skill-name" class="accent bold"></div>
+        <div id="skill-cost" class="muted small"></div>
+        <div id="skill-picks" class="green bold small"></div>
+      </div>
+
       <div class="picker-bar">
         <button id="btn-toggle-pick" class="btn flex1">Tandai Kartu Tangan (0)</button>
         <button id="btn-reset-hand" class="btn">Reset</button>
