@@ -30,8 +30,10 @@ class OverlayService : Service() {
     private lateinit var panelView: LinearLayout
     private lateinit var panelParams: WindowManager.LayoutParams
     private var isExpanded = false
-    private val alphas = floatArrayOf(0.95f, 0.80f, 0.65f)
+    private val alphas = floatArrayOf(0.95f, 0.78f, 0.58f)
     private var alphaIdx = 0
+    private val sizeLabels = arrayOf("Mini", "Sedang", "Besar")
+    private var sizeIdx = 0
 
     override fun onBind(intent: Intent?): IBinder? = null
 
@@ -129,11 +131,18 @@ class OverlayService : Service() {
         }
     }
 
+    private fun panelSizeFor(idx: Int): Pair<Int, Int> {
+        val dm = resources.displayMetrics
+        return when (idx) {
+            0 -> Pair((dm.widthPixels * 0.94f).toInt(), minOf(dp(240), (dm.heightPixels * 0.34f).toInt()))
+            1 -> Pair(minOf(dp(320), (dm.widthPixels * 0.92f).toInt()), minOf(dp(380), (dm.heightPixels * 0.52f).toInt()))
+            else -> Pair(minOf(dp(340), (dm.widthPixels * 0.94f).toInt()), minOf(dp(540), (dm.heightPixels * 0.76f).toInt()))
+        }
+    }
+
     @SuppressLint("SetJavaScriptEnabled", "ClickableViewAccessibility")
     private fun setupPanel() {
-        val dm = resources.displayMetrics
-        val wPx = minOf(dp(340), (dm.widthPixels * 0.90f).toInt())
-        val hPx = minOf(dp(540), (dm.heightPixels * 0.78f).toInt())
+        val (wPx, hPx) = panelSizeFor(sizeIdx)
 
         panelView = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -160,6 +169,15 @@ class OverlayService : Service() {
             layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
         }
 
+        val btnSize = makeHeaderBtn(sizeLabels[sizeIdx], "#3DDC84") { btn ->
+            sizeIdx = (sizeIdx + 1) % sizeLabels.size
+            val (nw, nh) = panelSizeFor(sizeIdx)
+            panelParams.width = nw
+            panelParams.height = nh
+            wm.updateViewLayout(panelView, panelParams)
+            btn.text = sizeLabels[sizeIdx]
+        }
+
         val btnAlpha = makeHeaderBtn("95%", "#B8AFA3") { btn ->
             alphaIdx = (alphaIdx + 1) % alphas.size
             panelView.alpha = alphas[alphaIdx]
@@ -175,6 +193,7 @@ class OverlayService : Service() {
         }
 
         header.addView(title)
+        header.addView(btnSize)
         header.addView(btnAlpha)
         header.addView(btnMin)
         header.addView(btnClose)
